@@ -1,0 +1,9 @@
+# Buddyfight · Duel Simulator
+
+An unofficial early Future Card Buddyfight simulator with the first five original English trial decks (TD01–TD05). Choose player and computer decks independently: Dominant Dragons, Savage Steel, Dragonic Force, Braves Explosion, or Ninja Onslaught. Each retail 52-card list supplies one flag and one chosen monster buddy outside the 50-card draw deck; remove that buddy copy from the retail monster quantities rather than adding an extra card. Preserve official printing statistics, effect text, scans, terminology, and original-era opening rules. Legacy saved fights remain loadable. This is a focused simulator, not a claim of complete TCG rules coverage.
+
+The current direction uses the publisher's unchanged official logo and card back, blue/red/white/gold branding, a matchup cover, and a full arena with corner HUDs. Preserve the reference board arrangement: gauge left, raised center and lower side monster zones, flag/item and buddy below, deck/drop right; rotate the entire opposing mat 180 degrees. Show original flag artwork rather than a placeholder.
+
+Provide full starting recipes with quantities, search, filters, setup cards, and card details, while keeping draw order hidden. Pause the computer during dialogs. Keep contextual actions near the hand, purposeful interruptible transitions, visible focus, and reduced-motion support.
+
+Plain HTML/CSS/JavaScript; no account, installation, paid service, or remote game backend. Save data stays in this browser. The 93 trial printing entries use original scans downloaded unchanged from publisher card-detail image URLs into local assets; do not substitute generated art. Older saved fights retain their legacy artwork references. Local official branding comes from the publisher media kit and remains unchanged.

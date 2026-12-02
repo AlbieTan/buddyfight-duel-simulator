@@ -1,0 +1,4 @@
+const http=require('node:http'),fs=require('node:fs'),path=require('node:path');
+const base=path.join(__dirname,'dist');
+const server=http.createServer((req,res)=>{const rel=decodeURIComponent(req.url.split('?')[0]);const file=path.resolve(base,'.'+(rel==='/'?'/index.html':rel));if(!file.startsWith(base+path.sep)){res.writeHead(403);return res.end();}fs.readFile(file,(err,data)=>{if(err){res.writeHead(404);return res.end('Not found');}res.setHeader('Content-Type',({'html':'text/html; charset=utf-8','css':'text/css','js':'text/javascript','png':'image/png','svg':'image/svg+xml','ttf':'font/ttf','woff2':'font/woff2'})[path.extname(file).slice(1)]||'application/octet-stream');res.end(data);});});
+const port=Number(process.env.PORT||4173);server.listen(port,'127.0.0.1',()=>console.log('Local: http://127.0.0.1:'+port));

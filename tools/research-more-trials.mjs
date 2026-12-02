@@ -1,0 +1,8 @@
+import fs from 'node:fs';
+const clean=s=>s.replace(/<br\s*\/?\s*>/gi,'\n').replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&[^;]+;/g,' ').trim();
+let data=JSON.parse(fs.readFileSync('tools/research/official-cards.json'));
+const counts={TD04:[2,2,3,2,4,3,4,2,3,2,2,3,2,4,3,3,3,2,2,1],TD05:[4,2,4,2,4,2,4,4,3,3,2,3,1,2,4,4,1,1,1,1]};
+const rows=Object.entries(counts).flatMap(([set,qty])=>qty.map((count,i)=>({count,no:set+'/'+String(i+1).padStart(4,'0')+'EN'})));
+for(let i=0;i<rows.length;i+=4){const batch=await Promise.all(rows.slice(i,i+4).map(async c=>{const url='https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno='+encodeURIComponent(c.no);const h=await(await fetch(url)).text();const fields={};for(const m of h.matchAll(/<th[^>]*>([\s\S]*?)<\/th>\s*<td[^>]*>([\s\S]*?)<\/td>/gi))fields[clean(m[1])]=clean(m[2]);const name=clean(h.match(/class="card_name">([\s\S]*?)<\/p>/)?.[1]||'');const image=h.match(/<img src="([^"]+)" alt="card"/)?.[1];if(!name||!image)throw Error(c.no);return {...c,name,fields,image:new URL(image,url).href,source:url};}));data.push(...batch);console.log('Fetched',data.length);}
+fs.writeFileSync('tools/research/official-cards.json',JSON.stringify(data,null,2));console.log(data.filter(c=>/^TD0[45]/.test(c.no)).map(c=>c.no+' '+c.name+' | '+c.fields['Ability/Effect']).join('\n'));
+fs.mkdirSync('dist/assets/trial-cards',{recursive:true});for(let i=0;i<data.length;i+=4){await Promise.all(data.slice(i,i+4).map(async c=>{const r=await fetch(c.image);if(!r.ok)throw Error(c.image+' '+r.status);fs.writeFileSync('dist/assets/trial-cards/'+c.no.replace('/','_')+'.png',Buffer.from(await r.arrayBuffer()));}));}console.log('Original images downloaded',data.length);

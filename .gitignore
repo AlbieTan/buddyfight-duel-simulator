@@ -1,0 +1,11 @@
+node_modules/
+artifacts/
+*.tar.gz
+
+.env
+.env.*
+!.env.example
+.openai/
+.impeccable/
+.codex/
+supabase/.temp/
