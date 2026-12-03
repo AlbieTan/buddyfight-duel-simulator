@@ -1,0 +1,26 @@
+[
+  {
+    "id": "flag-ancient",
+    "number": "PR/0022EN",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=PR%2F0022EN",
+    "original": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/PR_0022EN.png",
+    "image": "assets/flags/flag-ancient.png",
+    "rights": "© Bushiroad and credited artists. Original scan unchanged."
+  },
+  {
+    "id": "flag-legend",
+    "number": "PR/0043EN",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=PR%2F0043EN",
+    "original": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/PR_0043.png",
+    "image": "assets/flags/flag-legend.png",
+    "rights": "© Bushiroad and credited artists. Original scan unchanged."
+  },
+  {
+    "id": "flag-hero",
+    "number": "PR/0111EN",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=PR%2F0111EN",
+    "original": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/pr_0111.png",
+    "image": "assets/flags/flag-hero.png",
+    "rights": "© Bushiroad and credited artists. Original scan unchanged."
+  }
+]

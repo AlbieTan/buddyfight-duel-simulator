@@ -1,0 +1,26 @@
+import fs from 'node:fs';import{createRequire}from'node:module';import{specs}from'./season-specs.mjs';
+const require=createRequire(import.meta.url),baseline=[...Object.values(require('../dist/trial-data.js').cards),...Object.values(require('../dist/bt01-data.js').cards),...Object.values(require('../dist/cp01-data.js').cards)],sets=[['BT02','Cyber Ninja Squad'],['EB01','Immortal Entities'],['BT03',"Drum’s Adventures"],['EB02','Great Clash!! Dragon VS Danger'],['BT04','Darkness Fable'],['BT05','Break to the Future'],['PP01','Golden Buddy Pack ver.E']];
+const key=s=>s.normalize('NFKC').replace(/[“”]/g,'"').replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim().toLowerCase(),cards={},sources=[];
+const priorCards=new Map(baseline.map(c=>[key(c.name)+'|'+c.world,c]));
+for(const [code,name]of sets){
+ const records=JSON.parse(fs.readFileSync('tools/research/'+code.toLowerCase()+'-official.json')),products=JSON.parse(fs.readFileSync('tools/research/tcgplayer-'+code+'.json')).results;fs.mkdirSync('dist/assets/'+code.toLowerCase(),{recursive:true});
+ for(let start=0;start<records.length;start+=4)await Promise.all(records.slice(start,start+4).map(async r=>{
+  const f=r.fields,no=r.no,n=Number(no.slice(5,9)),id=code.toLowerCase()+String(n).padStart(4,'0'),product=products.find(p=>p.extendedData.some(x=>x.name==='Number'&&key(x.value)===key(no))&&!p.name.includes('(SP)'));
+  const world=(r.no==='BT04/0056EN'?'Legend World':f.World)||product?.extendedData.find(x=>x.name==='World')?.value||'',type=f['Card Type'],text=(f['Ability/Effect']||'').normalize('NFKC'),costText=text.match(/\[(?:Call|Cast|Equip)\s*Cost\]([^■]*)/)?.[1]||'',prior=priorCards.get(key(r.name)+'|'+world),spec=specs[code+'/'+n];
+  const simpleCost=costText.replace(/\[(?:Move|Double Attack|Triple Attack|Penetrate|Soulguard|Counterattack)\]/g,'').replace(/\([^)]*\)|（[^）]*）/g,'').replace(/Pay\s*\d+\s*(?:gauge|life)/gi,'').replace(/Put the top (?:(?:one|two|three|1|2|3) cards?|card) (?:from |of )?your deck into this (?:card|monster)'s soul/gi,'').replace(/[\s\[\]&.,]/g,'')==='';
+  let body=text.replace(/■?\s*\[(?:Call|Cast|Equip)\s*Cost\][^■]*/g,'').replace(/\[(?:Move|Double Attack|Triple Attack|Penetrate|Soulguard|Counterattack)\]/g,'').replace(/\([^)]*\)|（[^）]*）/g,'').replace(/[■\s.\-]/g,'');
+  const vanilla=['Monster','Item'].includes(type)&&simpleCost&&!body;
+  let original=product?.imageUrl.replace('_200w','_in_1000x1000')||new URL(r.image,r.source).href,image='assets/'+code.toLowerCase()+'/'+id+(product?'.jpg':'.png');
+  if(!fs.existsSync('dist/'+image)){let response=await fetch(original);if(!response.ok){original=new URL(r.image,r.source).href;response=await fetch(original);}if(!response.ok)throw Error(no+' artwork '+response.status);fs.writeFileSync('dist/'+image,Buffer.from(await response.arrayBuffer()));}
+  cards[id]={...(prior||{}),id,number:no,name:r.name,type,world,attribute:(f.Attribute||'').replace(/\s+/g,' ').trim(),size:f.Size==='-'?undefined:Number(f.Size),power:Number(f.Power)||0,defense:Number(f.Defense)||0,critical:Number(f.Critical)||0,cost:Number(costText.match(/Pay\s*(\d+) gauge/i)?.[1]||0),costLife:Number(costText.match(/Pay\s*(\d+) life/i)?.[1]||0),text,effect:prior?.effect||spec?.legacy||(spec?'expansion':''),counter:/\[Counter\]/.test(text),guard:/\[Soulguard\s*\]/.test(text),double:/\[Double Attack\]/.test(text),triple:/\[Triple Attack\]/.test(text),penetrate:/\[Penetrate\]/.test(text),move:/\[Move\]/.test(text),overlay:prior?.overlay||!!spec?.overlay,soul:/top (?:two|2) cards/.test(costText)?2:/top (?:three|3) cards/.test(costText)?3:/top card/.test(costText)?1:0,intrinsicCounterattack:/\[Counterattack\s*\]/.test(text),setSpell:/\[Set\]/.test(text),automation:prior?.automation??(prior||vanilla||spec?'ready':'pending'),rules:prior?.rules||spec||null,image,source:r.source};
+  sources.push({id,number:no,source:r.source,image,original,artworkSource:product?.url||r.source,rights:'© Bushiroad and credited artists. Original scan unchanged.'});
+ }));
+ // Same-name printings always share rules and copy limits, independent of set order.
+ for(const c of Object.values(cards).filter(c=>c.number.startsWith(code+'/')))if(!priorCards.has(key(c.name)+'|'+c.world))priorCards.set(key(c.name)+'|'+c.world,c);
+ console.log('Imported',code,records.length);
+}
+for(const c of Object.values(cards)){const first=priorCards.get(key(c.name)+'|'+c.world);if(first&&first!==c){c.effect=first.effect;c.rules=first.rules;c.automation=first.automation||'ready';}}
+fs.writeFileSync('dist/expansion-data.js',"(function(root){const cards="+JSON.stringify(cards)+",sets="+JSON.stringify(sets.map(([code,name])=>({code,name})))+";if(typeof module!=='undefined')module.exports={cards,sets};root.BuddyExpansions={cards,sets};})(typeof window!=='undefined'?window:globalThis);\n");
+fs.writeFileSync('tools/research/season-artwork-sources.json',JSON.stringify(sources,null,2));
+fs.writeFileSync('tools/research/season-rule-coverage.json',JSON.stringify(Object.values(cards).map(c=>({number:c.number,name:c.name,world:c.world,status:c.automation})),null,2));
+console.log('Total',Object.keys(cards).length,'ready',Object.values(cards).filter(c=>c.automation==='ready').length,'pending',Object.values(cards).filter(c=>c.automation==='pending').length);

@@ -15,3 +15,5 @@ Stage one adds browser-saved custom decks built from the existing seven trial-de
 Stage two adds the 105 numbered BT01 Dragon Chief cards (SP/parallel artwork is not a separate card pool entry). Builder set filtering includes BT01; shared rules support its new call/spell response windows, optional choices, set abilities and Checkmate. The seven trial presets remain unchanged, and saved custom recipes can mix compatible trial and booster cards.
 
 Stage three is released pack by pack. CP01 Burning Valor adds 45 numbered Dragon World printings; the rest of the original-season rollout remains listed in RELEASES.md. Original artwork, same-name copy limits, browser saves and server-authoritative private matches carry forward.
+
+The original-season collection now covers BT02, EB01, BT03, EB02, BT04, BT05 and PP01 alongside trials, BT01 and CP01. Cards use original scans, browser-saved recipes and the same authoritative multiplayer rules. Nine normal world flags and the printed item-buddy exception are supported. Refer to RELEASES.md and the per-printing rule coverage manifest.

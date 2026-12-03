@@ -13,3 +13,13 @@ supabase/.temp/
 # Reproducible raw publisher HTML cache; parsed verified records are versioned.
 tools/research/bt01/
 tools/research/cp01/
+
+# Raw expansion research caches (parsed records are versioned).
+tools/research/bt02/
+tools/research/bt03/
+tools/research/bt04/
+tools/research/bt05/
+tools/research/eb01/
+tools/research/eb02/
+tools/research/pp01/
+tools/research/*search*.html

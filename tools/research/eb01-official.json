@@ -1,0 +1,962 @@
+[
+  {
+    "no": "EB01/0001EN",
+    "name": "Sun Fist, Sunshine Impact",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0001EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Weapon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Equip Cost] [Pay 1 gauge]\n\n■ When this card link attacks with your Buddy Monster, for this turn, this card's power becomes ∞(infinite). (∞(infinite) is larger than any number even if a number is added or subtracted.)",
+      "Flavor Text": "A sun burns brightly in everyone's hearts.",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0001EN"
+  },
+  {
+    "no": "EB01/0002EN",
+    "name": "Duel Sieger \"Tempest Enforcer\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0002EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord",
+      "Size": "3",
+      "Defense": "12000",
+      "Critical": "3",
+      "Power": "12000",
+      "Ability/Effect": "■[Call Cost] [When a \"Duel Sieger \"Spartand\"\" on your field is destroyed, nullify the Life Link  of \"Duel Sieger \"Spartand\"\" & Pay 3 gauge]   \n\n[Penetrate] [Triple Attack] [Lifelink Lose]  (When this card leaves the field, you lose the game.)",
+      "Flavor Text": "His victory is assured, even when going up against the entire galaxy.",
+      "Illustrator": "タカヤマトシアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0002EN"
+  },
+  {
+    "no": "EB01/0003EN",
+    "name": "Dragon Knight, Richard",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0003EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■ \"King of Knights\" If you have four or more different 《Dragon Knight》 in the drop zone, this card gets power+4000 and defense+4000!",
+      "Flavor Text": "I can't stand peace.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0003EN"
+  },
+  {
+    "no": "EB01/0004EN",
+    "name": "Dimensional Demonic Dragon, Ladis the Tyrant",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0004EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Wild Dragon",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost] [Pay 3 gauge]\n\n■[Counter] 【Act】 You may discard a 《Wild Dragon》 from your hand. If you do, use one of the following abilities.\n\n・Pay 2 life, and during this turn, the next time this card would be destroyed, this card remains on the field!\n\n・Pay 2 gauge, and nullify your opponent's spell.\n\n[Double Attack]",
+      "Flavor Text": "",
+      "Illustrator": "KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0004EN"
+  },
+  {
+    "no": "EB01/0005EN",
+    "name": "Fortune Dragon, Forbolka",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0005EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Light",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "0",
+      "Power": "4000",
+      "Ability/Effect": "■【Act】If you have a size 3 monster on the field, you may discard this card from your hand. If you do, put two cards from the top of your deck into your gauge.\n\n[Lifelink 1]",
+      "Flavor Text": "Look up, and happiness shall descend upon you.",
+      "Illustrator": "叶之明"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0005EN"
+  },
+  {
+    "no": "EB01/0006EN",
+    "name": "Evil Crusher, Steel Dragon Barrage!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0006EN",
+      "Card Type": "Impact",
+      "World": "Ancient World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 3 gauge]\n\n■ You may only cast this card if you have a size 3 monster on your field, and your opponent has no monsters on the field.\n\n■ Deal 4 damage to your opponent!!",
+      "Flavor Text": "Down with injustice, destroy all evil! Powerless justice is just plain nonsense!",
+      "Illustrator": "タカヤマトシアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0006EN"
+  },
+  {
+    "no": "EB01/0007EN",
+    "name": "Divine Dragon Creation",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0007EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 life]\n\n■ Draw two cards. You may only cast \"Divine Dragon Creation\" once per turn.",
+      "Flavor Text": "Advice! Do not be afraid to pay life points! The power gained from the cards drawn shall be more valuable than the life points lost!",
+      "Illustrator": "KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0007EN"
+  },
+  {
+    "no": "EB01/0008EN",
+    "name": "Systemic Dagger \"Onca\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0008EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge & Put a card with \"Systemic Dagger\" in its card name from your drop zone into this card's soul]\n\n[Soulguard]  (If this card would leave the field, you may discard one soul to prevent it)",
+      "Flavor Text": "You will learn more from defeat than victory.",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0008EN"
+  },
+  {
+    "no": "EB01/0009EN",
+    "name": "Dragobulk Stormschlag",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0009EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Blue Dragon / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 6 gauge]\n\n■ You may only cast this card if you have eight or more 《Armordragon》 in the drop zone, and you do not have a monster in the center.\n\n■ Deal 5 damage to your opponent!",
+      "Flavor Text": "With the aid of noble spirits, strike the enemy with blasts of lightning!",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0009EN"
+  },
+  {
+    "no": "EB01/0010EN",
+    "name": "Evil Sins, Shumokuzame",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0010EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Skull Warrior",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost] [Pay 3 gauge]\n\n■ When this card enters the field, you may choose a 《Demon Way》 from your drop zone and put it into your hand. If you do, choose up to three cards from your opponent's drop zone, and put them on the bottom of your opponent's deck in any order.",
+      "Flavor Text": "",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0010EN"
+  },
+  {
+    "no": "EB01/0011EN",
+    "name": "Bandit Ninja, Goemon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0011EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "■ When this card deals damage to your opponent, you may pay 1 gauge. If you do, put a card from your opponent's gauge into the drop zone.",
+      "Flavor Text": "Even if the sands of time run out, ninjas will manage to survive.",
+      "Illustrator": "GOD TAIL"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0011EN"
+  },
+  {
+    "no": "EB01/0012EN",
+    "name": "Duel Sieger \"Spartand\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0012EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord",
+      "Size": "3",
+      "Defense": "8000",
+      "Critical": "3",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost] [When a \"Martial Arts Dragon Emperor, Duel Sieger\" on your field is destroyed, nullify the Life Link  of \"Martial Arts Dragon Emperor, Duel Sieger\" & Pay 3 gauge & Put a \"Martial Arts Dragon Emperor, Duel Sieger\" from your drop zone into this monster's soul]\n\n[Double Attack] [Soulguard] [Lifelink 5]",
+      "Flavor Text": "",
+      "Illustrator": "タカヤマトシアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0012EN"
+  },
+  {
+    "no": "EB01/0013EN",
+    "name": "Martial Arts Dragon Emperor, Duel Sieger",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0013EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "2",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost] [Pay 3 gauge & You may put up to two 《Dragon Lord》 from your hand into this card's soul]\n\n[Double Attack] [Soulguard] [Lifelink 5 ]",
+      "Flavor Text": "After the battle raged on for a few thousand years, that dragon became the embodiment of war.",
+      "Illustrator": "タカヤマトシアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0013EN"
+  },
+  {
+    "no": "EB01/0014EN",
+    "name": "Space Dragon Emperor, Galiazond",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0014EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost] [Pay 3 gauge & Put one \"Flame Dragon Emperor, Magmanova\", \"Ice Dragon Emperor, Glacies\", \"Rock Dragon Emperor, Vragos\" and \"Storm Dragon Emperor, Thundertornado\" from your drop zone into this card's soul]\n\n[Double Attack] [Soulguard] [Lifelink 8]",
+      "Flavor Text": "",
+      "Illustrator": "KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0014EN"
+  },
+  {
+    "no": "EB01/0015EN",
+    "name": "Flame Dragon Emperor, Magmanova",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0015EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Fire",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "3",
+      "Power": "4000",
+      "Ability/Effect": "■【Act】 \"Flame Shot\" If you have a size 3 monster on the field, you may discard this card from hand. If you do, deal 1 damage to your opponent.\n\n[Lifelink 1 ]",
+      "Flavor Text": "A living creature, spiraling energy, and also a deity.",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0015EN"
+  },
+  {
+    "no": "EB01/0016EN",
+    "name": "Dragon Emperor Legend",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0016EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Put the top card of your deck into your gauge, you gain 1 life, draw a card.\n\nYou may only cast \"Dragon Emperor Legend\" once per turn.",
+      "Flavor Text": "Advice! This is a powerful card among the cards of Buddyfight! If you have it, try putting it into your deck!",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0016EN"
+  },
+  {
+    "no": "EB01/0017EN",
+    "name": "Dragon Flame Cascade",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0017EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon / Fire Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 gauge]\n\n■[Counter] Destroy all monsters on your opponent's field with 2000 or less power or defense.",
+      "Flavor Text": "Advice! You can destroy all monsters with high power or defense with this one card!",
+      "Illustrator": "かにぱん"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0017EN"
+  },
+  {
+    "no": "EB01/0018EN",
+    "name": "Blow-hammer Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0018EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Golden Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]\n\n■ This monster cannot be called to the center.\n\n■ \"Fracture Press!\" When this card deals damage to your opponent, you may destroy an item or spell on your opponent's field.",
+      "Flavor Text": "",
+      "Illustrator": "チェロキー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0018.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0018EN"
+  },
+  {
+    "no": "EB01/0019EN",
+    "name": "Ironchain Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0019EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Blue Dragon",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■【Act】 \"Rhystic Chain\" You may pay 1 gauge. If you do, choose a card on the field, and for this turn, give it defense-3000!",
+      "Flavor Text": "It doesn't have to be the main character, it would be great to just become a reliable man.",
+      "Illustrator": "獅子猿"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0019.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0019EN"
+  },
+  {
+    "no": "EB01/0020EN",
+    "name": "Hundred Face Ninja, Muraku",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0020EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "1",
+      "Power": "1000",
+      "Ability/Effect": "■[Counter] 【Act】 You may discard a card from your hand. If you do, for this turn, add to this card the power, defense and critical of the card discarded with this ability. This ability may only be used once per turn.\n\n[Counterattack ]",
+      "Flavor Text": "",
+      "Illustrator": "ケロケロ齋藤"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0020.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0020EN"
+  },
+  {
+    "no": "EB01/0021EN",
+    "name": "Silver Dragon, Adelaide",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0021EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon / Land",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "[Lifelink 1] （When this card leaves the field, you take damage equal to the lifelink amount.）",
+      "Flavor Text": "Old legends--- fighting for man, the extinct Silver Dragons.",
+      "Illustrator": "NAKAGAWA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0021.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0021EN"
+  },
+  {
+    "no": "EB01/0022EN",
+    "name": "Storm Dragon Emperor, Thundertornado",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0022EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Wind",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■【Act】 \"Demonic Wind Strike\" If you have a size 3 monster on the field, you may discard this card from hand and pay 1 gauge. If you do, destroy an item or spell on the field.\n[Lifelink 1 ]",
+      "Flavor Text": "",
+      "Illustrator": "SHURIKEN"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0022.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0022EN"
+  },
+  {
+    "no": "EB01/0023EN",
+    "name": "Rock Dragon Emperor, Vragos",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0023EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Land",
+      "Size": "2",
+      "Defense": "7000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■【Act】 \"Earth Energy\" If you have a size 3 monster on the field, you may discard this card from hand. If you do, you gain 2 life.\n[Lifelink] 1",
+      "Flavor Text": "The deities of this world will take a swing at you directly if angered.",
+      "Illustrator": "猫えモン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0023.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0023EN"
+  },
+  {
+    "no": "EB01/0024EN",
+    "name": "Blue Dragon, Thunder Horn",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0024EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon / Wind",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n[Lifelink 1] （When this card leaves the field, you take damage equal to the lifelink amount.）",
+      "Flavor Text": "Ancient World. The land of old dragons and deities.",
+      "Illustrator": "lack"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0024.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0024EN"
+  },
+  {
+    "no": "EB01/0025EN",
+    "name": "Dragonverse",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0025EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Wild Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "[Set] （This card remains on the field.）\n■[Cast Cost] [Pay 1 gauge]\n■ When a monster with [Lifelink]  enters your field, you gain 1 life.\n■You may only Set  one \"Dragonverse\" on your field.",
+      "Flavor Text": "Powers of Dragon Deities reside here. Great to take root here. The world is you. Protect yourself. Protect the world.",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0025.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0025EN"
+  },
+  {
+    "no": "EB01/0026EN",
+    "name": "Dragonlution",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0026EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter] Choose a 《Dragon Lord》 in battle, and for this battle, give it power+2000, defense+2000 and you gain 1 life.",
+      "Flavor Text": "Advice! Use \"counter\" cards as much as possible during the opponent's turn. Why? Coz it's more powerful that way!",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0026.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0026EN"
+  },
+  {
+    "no": "EB01/0027EN",
+    "name": "Rise & Fall of Dragons",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0027EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 life]\n■[Counter] Put the top four cards of your deck into the gauge. You may only cast \"Rise & Fall of Dragons\" once per turn.",
+      "Flavor Text": "Advice! You may use more powerful Ancient World cards by paying life points! Do not be afraid to do so!",
+      "Illustrator": "久坂宗次"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0027.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0027EN"
+  },
+  {
+    "no": "EB01/0028EN",
+    "name": "Dragon Knight, Gilles de Rais",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0028EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "",
+      "Flavor Text": "",
+      "Illustrator": "douzen"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0028.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0028EN"
+  },
+  {
+    "no": "EB01/0029EN",
+    "name": "Dirge Drill Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0029EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Blue Dragon",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "[Penetrate] (If this card attacks and destroys your opponent's monster in the center, this card deals damage equal to its critical to your opponent.)",
+      "Flavor Text": "",
+      "Illustrator": "猫えモン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0029.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0029EN"
+  },
+  {
+    "no": "EB01/0030EN",
+    "name": "Dragon Knight, Socrates",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0030EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight / Genius",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■[Counter]  【Act】 \"Philosophical Beliefs\" If you are being attacked, you may discard a 《Dragon Knight》 and pay 1 life . If you do, nullify the attack.",
+      "Flavor Text": "Mankind is weak. Instead of the truth, he would rather listen to \"interesting lies\".",
+      "Illustrator": "かにぱん"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0030.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0030EN"
+  },
+  {
+    "no": "EB01/0031EN",
+    "name": "Dragonic Dash",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0031EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Choose a monster on your field, and for this turn, give it [Penetrate] .\n([Penetrate] : If this card attacks and destroys your opponent's monster in the center, this card deals damage equal to its critical to your opponent.)",
+      "Flavor Text": "\"Save the world, protect the destined youth.\"\nBelieving in the prophecy, he heads for the new world, Earth.",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0031.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0031EN"
+  },
+  {
+    "no": "EB01/0032EN",
+    "name": "Dragospeed",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0032EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 gauge]\n■Choose one of your size 2 or less 《Armordragon》 on the field, and for this turn, it can attack your opponent even if your opponent has a monster in the center.",
+      "Flavor Text": "There are no \"frontlines\" for an Armordragon.",
+      "Illustrator": "Pukkunn"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0032.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0032EN"
+  },
+  {
+    "no": "EB01/0033EN",
+    "name": "Sword Skill Bare Hand Intercept",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0033EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Ninja Arts / Body Blow",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card when your opponent is attacking your monster with a 《Weapon》.\n■[Counter] Nullify the attack and draw a card.",
+      "Flavor Text": "It was just a mere coincidence.",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0033.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0033EN"
+  },
+  {
+    "no": "EB01/0034EN",
+    "name": "Ninja Arts, Half-kill",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0034EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Ninja Arts",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card when your opponent's monster with Soulguard  is attacking.\n■[Counter] Nullify the attack and put all cards from the soul of the attacking monsters into the drop zone.",
+      "Flavor Text": "Does not look like half to me.",
+      "Illustrator": "増田幹生"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0034.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0034EN"
+  },
+  {
+    "no": "EB01/0035EN",
+    "name": "Gold Dragon, Abend",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0035EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon / Light",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge & Put the top card of your deck into this monster's soul]\n[Penetrate] [Soulguard] [Lifelink 3]",
+      "Flavor Text": "A proud clan with pure Deity bloodlines--- Wild Dragon.",
+      "Illustrator": "伊藤未生"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0035.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0035EN"
+  },
+  {
+    "no": "EB01/0036EN",
+    "name": "Ice Dragon, Knoke-isle",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0036EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon / Water",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "",
+      "Flavor Text": "Global warming? I'll put a stop to that!",
+      "Illustrator": "い～どぅ～"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0036.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0036EN"
+  },
+  {
+    "no": "EB01/0037EN",
+    "name": "Vitesse, Purple Diamond Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0037EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon / Land",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "",
+      "Flavor Text": "Moving at the speed of a shooting star, it swims through the caves.",
+      "Illustrator": "猫えモン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0037.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0037EN"
+  },
+  {
+    "no": "EB01/0038EN",
+    "name": "Ice Dragon Emperor, Glacies",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0038EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Water",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "3",
+      "Power": "3000",
+      "Ability/Effect": "■[Counter]  【Act】\"Freeze Shot\" During an attack on your opponent's turn, if you have a size 3 monster on the field, you may discard this card from hand, and pay 1 life. If you do, nullify the attack.\n[Lifelink 1]",
+      "Flavor Text": "",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0038.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0038EN"
+  },
+  {
+    "no": "EB01/0039EN",
+    "name": "Flame Fairy Dragon, Tialvette",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0039EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Fire",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "6000",
+      "Ability/Effect": "",
+      "Flavor Text": "Power shall be awarded to those who fear no pain!",
+      "Illustrator": "hippo"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0039.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0039EN"
+  },
+  {
+    "no": "EB01/0040EN",
+    "name": "Wind Fairy Dragon, Sufa",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0040EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Wind",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "5000",
+      "Ability/Effect": "",
+      "Flavor Text": "Lifelink. The brave symbol of fighting together.",
+      "Illustrator": "北熊"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0040.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0040EN"
+  },
+  {
+    "no": "EB01/0041EN",
+    "name": "Ice Fairy Dragon, Garbolette",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0041EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Water",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "",
+      "Flavor Text": "Power shall be awarded to those who share pain!",
+      "Illustrator": "hippo"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0041.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0041EN"
+  },
+  {
+    "no": "EB01/0042EN",
+    "name": "Feather Dragon, Talwar",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0042EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon / Wind",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "",
+      "Flavor Text": "It can be just one. Find something worth protecting. That will be your chance to shine.",
+      "Illustrator": "日田慶治"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0042.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0042EN"
+  },
+  {
+    "no": "EB01/0043EN",
+    "name": "Dies, Azurite Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0043EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon / Land",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "",
+      "Flavor Text": "Not for escape or pursuit. Just for the sake of speed.",
+      "Illustrator": "い～どぅ～"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0043.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0043EN"
+  },
+  {
+    "no": "EB01/0044EN",
+    "name": "Dragon Outlaw",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0044EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter] Choose a 《Dragon Lord》 in battle, and for this battle, give it power+3000, defense+3000 and [Counterattack] ! ([Counterattack] :  If this card is still on the field after an attack, choose a monster that attacked with defense less than or equal to this monster's power, and destroy it.)",
+      "Flavor Text": "Over an eternity, breaking the shell of living creatures, and achieving divinity…… That is a Dragon Lord.",
+      "Illustrator": "猫えモン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0044.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0044EN"
+  },
+  {
+    "no": "EB01/0045EN",
+    "name": "Bold Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0045EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter] Choose a 《Wild Dragon》 in battle, and for this battle, give it power+3000, defense+3000 and [Counterattack] ! ([Counterattack] :  If this card is still on the field after an attack, choose a monster that attacked with defense less than or equal to this monster's power, and destroy it.)",
+      "Flavor Text": "Half organic, half spell. \nUltimate primordial life. That is Wild Dragon.",
+      "Illustrator": "伊藤未生"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0045.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0045EN"
+  },
+  {
+    "no": "EB01/0046EN",
+    "name": "Dragon Dreams",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0046EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon / Recovery",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You gain 3 life.",
+      "Flavor Text": "Advice! Recovering life points while having lots of it will cause you to lose hand and cause your downfall! Best to use it after taking damage!",
+      "Illustrator": "KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0046.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0046EN"
+  },
+  {
+    "no": "EB01/0047EN",
+    "name": "Dragon Thunder",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0047EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon / Fire Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter] Destroy a monster on the field with 2000 or less power or defense!",
+      "Flavor Text": "Key points of using Ancient World!\n○Do not fear Lifelink! Gain is more than loss!\n○Place size 3 monsters in the center and fight! Not for defense, but fight with the resolution that you will be defeated along with it!",
+      "Illustrator": "lack"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/EB01_0047.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0047EN"
+  },
+  {
+    "no": "EB01/0048EN",
+    "name": "Thunder Knights, Drum Bunker Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "EB01/0048EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge & You may put a card with \"Thunder Knights\" in its card name from your hand into this card's soul]\n[Move] [Penetrate] [Soulguard]",
+      "Flavor Text": "",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=EB01%2F0048EN"
+  }
+]

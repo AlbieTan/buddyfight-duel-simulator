@@ -128,3 +128,5 @@ The Decks header entry and Build a deck cover action open a browser-only saved l
 BT01 extends the existing workbench rather than adding a second catalogue. The Card set selector includes Dragon Chief; print-equivalent cards keep shared quantities while that filter displays the original BT01 scan. Booster acts use the existing Field abilities control and response strip; optional choices stay in the battlefield response panel. Card inspection remains non-blocking.
 
 Original-season sets are registered through BuddySeason.sets. The workbench adds each released pack to its existing Card set selector and uses that pack’s original scan for equivalent printings. CP01 actions use the existing Field abilities menu and response strip; no separate booster navigation or new palette is introduced.
+
+Expansion filters reuse the existing catalogue controls. Large offscreen catalogue scans load lazily; the arena and card inspection retain immediate artwork loading. Multi-step game choices appear in the existing battlefield response area. Face-down Shikigami use the official card back and public fixed combat stats.

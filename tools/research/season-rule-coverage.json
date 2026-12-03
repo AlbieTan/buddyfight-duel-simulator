@@ -1,0 +1,3650 @@
+[
+  {
+    "number": "BT02/0001EN",
+    "name": "Super Armordragon, Galvanic Feather Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0002EN",
+    "name": "Center of the World, Mary Sue",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0003EN",
+    "name": "Great Spell, My Grandfather Clock",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0004EN",
+    "name": "Emperor Dragon, Gael Khan",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0005EN",
+    "name": "Superior Strength Ninja, Kotaro Fuma",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0006EN",
+    "name": "Nanomachine Ninja, Tsukikage",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0007EN",
+    "name": "Evil in Heart, Yamigitsune",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0008EN",
+    "name": "Secret Sword, Star Crusher",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0009EN",
+    "name": "Dragon Knight, Vlad Dracula",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0010EN",
+    "name": "Emigurette Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0011EN",
+    "name": "Witch of Destruction, Hearty the Devastator",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0012EN",
+    "name": "Great Duke, Astaroth",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0013EN",
+    "name": "Twin Horn Dragon, Ark Giraffa",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0014EN",
+    "name": "Nightflight Dragon, Rahal",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0015EN",
+    "name": "Extermination Ninja, Slashing Asura",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0016EN",
+    "name": "Tempest, Garo-oh",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0017EN",
+    "name": "Electron Ninja, Shiden",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0018EN",
+    "name": "Art of Explosive Hades Fall",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0019EN",
+    "name": "Demon Way, Karakurenai",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0020EN",
+    "name": "Secret Sword, Lethal Formation",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0021EN",
+    "name": "Psychic Knife Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0022EN",
+    "name": "Dragonic Paratrooper",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0023EN",
+    "name": "Victory Slash!",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0024EN",
+    "name": "Magic Knight of Darkness, Dunkelheit",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0025EN",
+    "name": "Magic Knight of Light, Licht",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0026EN",
+    "name": "Kosher",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0027EN",
+    "name": "Key of Solomon, First Volume",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0028EN",
+    "name": "Key of Solomon, Second Volume",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0029EN",
+    "name": "Armorknight Ifrit",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0030EN",
+    "name": "Armorknight Tiger",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0031EN",
+    "name": "Exorcist Stomp",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0032EN",
+    "name": "Armorknight Formation",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0033EN",
+    "name": "Sky Rush, Garyu-oh",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0034EN",
+    "name": "Flash Strike, Yamaihebi",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0035EN",
+    "name": "Cyber Onmyoji, Seimei",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0036EN",
+    "name": "Phantom Ninja, Kashinkoji",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0037EN",
+    "name": "Clear Serenity",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0038EN",
+    "name": "Shinobi Scrolls",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0039EN",
+    "name": "Return to the Underworld",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0040EN",
+    "name": "Elite Sword, Mikazuki Munechika",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0041EN",
+    "name": "Secret Sword, Moon Fang",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0042EN",
+    "name": "Secret Sword, Shooting Star",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0043EN",
+    "name": "Actor Knights the World",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0044EN",
+    "name": "Ultimate Buddy!",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0045EN",
+    "name": "Blaze Gauntlet Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0046EN",
+    "name": "Dragon Knight, Ryoma",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0047EN",
+    "name": "White Dragon Shield",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0048EN",
+    "name": "Dragonblade, Dragobreach",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0049EN",
+    "name": "Dandy Guy, Sitri",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0050EN",
+    "name": "Cloud-riding Hop Hob",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0051EN",
+    "name": "Demon Realm Computer, Vassago",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0052EN",
+    "name": "de Guaita Crush Knuckle!",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0053EN",
+    "name": "Holy Moly!",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0054EN",
+    "name": "Chillax!",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0055EN",
+    "name": "Bastin Caps",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0056EN",
+    "name": "Armorknight Trent",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0057EN",
+    "name": "Strong Horn Dragon, Diatlus",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0058EN",
+    "name": "Armorknight Wall Lizard",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0059EN",
+    "name": "Wandering Ninja, Tobikato",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0060EN",
+    "name": "Blood Knife, Kimensai",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0061EN",
+    "name": "Accelerate Ninja, Hayate",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0062EN",
+    "name": "Art of Item Blasting",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0063EN",
+    "name": "Art of Body Replacement",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0064EN",
+    "name": "Ninja Arts, Steel Ball",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0065EN",
+    "name": "Shooting Cross Knives, Right-hand",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0066EN",
+    "name": "Spinning Windmill Knives, Back-hand",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0067EN",
+    "name": "Demon Way, Geppakugiri",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0068EN",
+    "name": "Demon Way, Shienrekka",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0069EN",
+    "name": "Actor Knights Chariot",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0070EN",
+    "name": "Actor Knights High Priestess",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0071EN",
+    "name": "Actor Knights the Magician",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0072EN",
+    "name": "Fool Aims for the Wilderness",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0073EN",
+    "name": "Fool's Journey",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0074EN",
+    "name": "Burning Bow",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0075EN",
+    "name": "Thousand Rapier Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0076EN",
+    "name": "Raid Claw Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0077EN",
+    "name": "Dragon Knight, Shingen",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0078EN",
+    "name": "Force Return",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0079EN",
+    "name": "Dragobond",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0080EN",
+    "name": "Eastern Demon Sword Emperor, Baal",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0081EN",
+    "name": "Protector of Friendship, Barbados",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0082EN",
+    "name": "Black Demon Swordsman, Jace Aldis",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0083EN",
+    "name": "Finisher Bow, Leraje",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0084EN",
+    "name": "Gunrod, Martil",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0085EN",
+    "name": "Violent Dragon, Boralios",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0086EN",
+    "name": "Fire Manipulating Dragon, Volgaraid",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0087EN",
+    "name": "Mantis Dragon, Drantis",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0088EN",
+    "name": "Armorknight Chimera",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0089EN",
+    "name": "Armorknight Polar Bear",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0090EN",
+    "name": "Blade Tiger, Gurenenbu",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0091EN",
+    "name": "Mobile Ninja, Jiraiya",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0092EN",
+    "name": "Armed Priest Soldier, Benkei",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0093EN",
+    "name": "Sea-splitting Irukamaru",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0094EN",
+    "name": "Steel Wall, Beheading Crab",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0095EN",
+    "name": "Stealth Ninja, Kirikakure Saizo",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0096EN",
+    "name": "Steel Head, Helmet Bear",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0097EN",
+    "name": "Demon Way, Sakurafubuki",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0098EN",
+    "name": "Demon Way, Noroihikagami",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0099EN",
+    "name": "Ninja Blade, Kurogachi",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0100EN",
+    "name": "Actor Knights Hermit",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0101EN",
+    "name": "Actor Knights the Fool",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0102EN",
+    "name": "Actor Knights Lovers",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0103EN",
+    "name": "Gambit",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0104EN",
+    "name": "Castling",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT02/0105EN",
+    "name": "Martial Arts Dragon Emperor, Duel Sieger",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0001EN",
+    "name": "Sun Fist, Sunshine Impact",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0002EN",
+    "name": "Duel Sieger \"Tempest Enforcer\"",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0003EN",
+    "name": "Dragon Knight, Richard",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0004EN",
+    "name": "Dimensional Demonic Dragon, Ladis the Tyrant",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0005EN",
+    "name": "Fortune Dragon, Forbolka",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0006EN",
+    "name": "Evil Crusher, Steel Dragon Barrage!",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0007EN",
+    "name": "Divine Dragon Creation",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0008EN",
+    "name": "Systemic Dagger \"Onca\"",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0009EN",
+    "name": "Dragobulk Stormschlag",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0010EN",
+    "name": "Evil Sins, Shumokuzame",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0011EN",
+    "name": "Bandit Ninja, Goemon",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0012EN",
+    "name": "Duel Sieger \"Spartand\"",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0013EN",
+    "name": "Martial Arts Dragon Emperor, Duel Sieger",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0014EN",
+    "name": "Space Dragon Emperor, Galiazond",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0015EN",
+    "name": "Flame Dragon Emperor, Magmanova",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0016EN",
+    "name": "Dragon Emperor Legend",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0017EN",
+    "name": "Dragon Flame Cascade",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0018EN",
+    "name": "Blow-hammer Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0019EN",
+    "name": "Ironchain Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0020EN",
+    "name": "Hundred Face Ninja, Muraku",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0021EN",
+    "name": "Silver Dragon, Adelaide",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0022EN",
+    "name": "Storm Dragon Emperor, Thundertornado",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0023EN",
+    "name": "Rock Dragon Emperor, Vragos",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0024EN",
+    "name": "Blue Dragon, Thunder Horn",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0025EN",
+    "name": "Dragonverse",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0026EN",
+    "name": "Dragonlution",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0027EN",
+    "name": "Rise & Fall of Dragons",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0028EN",
+    "name": "Dragon Knight, Gilles de Rais",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0029EN",
+    "name": "Dirge Drill Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0030EN",
+    "name": "Dragon Knight, Socrates",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0031EN",
+    "name": "Dragonic Dash",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0032EN",
+    "name": "Dragospeed",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0033EN",
+    "name": "Sword Skill Bare Hand Intercept",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0034EN",
+    "name": "Ninja Arts, Half-kill",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0035EN",
+    "name": "Gold Dragon, Abend",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0036EN",
+    "name": "Ice Dragon, Knoke-isle",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0037EN",
+    "name": "Vitesse, Purple Diamond Dragon",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0038EN",
+    "name": "Ice Dragon Emperor, Glacies",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0039EN",
+    "name": "Flame Fairy Dragon, Tialvette",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0040EN",
+    "name": "Wind Fairy Dragon, Sufa",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0041EN",
+    "name": "Ice Fairy Dragon, Garbolette",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0042EN",
+    "name": "Feather Dragon, Talwar",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0043EN",
+    "name": "Dies, Azurite Dragon",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0044EN",
+    "name": "Dragon Outlaw",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0045EN",
+    "name": "Bold Dragon",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0046EN",
+    "name": "Dragon Dreams",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0047EN",
+    "name": "Dragon Thunder",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "EB01/0048EN",
+    "name": "Thunder Knights, Drum Bunker Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0001EN",
+    "name": "Jackknife \"Beistand\"",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0002EN",
+    "name": "Thunder Knights Leader, Kommandeur Fahne",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0003EN",
+    "name": "Dragon Knight, Kondou",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0004EN",
+    "name": "Dragowizard, Qinus Axia",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0005EN",
+    "name": "Wanderer, the Gold",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0006EN",
+    "name": "Demon Lord, Gagnar",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0007EN",
+    "name": "Legendary Brave, Tasuku",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0008EN",
+    "name": "Dragonblade Wielding Sheila Vanna",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0009EN",
+    "name": "Super Armordragon, Vulverize Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0010EN",
+    "name": "Thunder Knights, Bastard-sword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0011EN",
+    "name": "Dragon Knight, Soushi",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0012EN",
+    "name": "Barbarish Anger-!",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0013EN",
+    "name": "Magical Secretary, Genjuro Saki",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0014EN",
+    "name": "Mana Booster, Melerqim",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0015EN",
+    "name": "Undefeatable, Setsujishi",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0016EN",
+    "name": "Sky Ninja, Yamigarasu",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0017EN",
+    "name": "Bladewing Phoenix",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0018EN",
+    "name": "Dancing Magician, Tetsuya",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0019EN",
+    "name": "Dungeon Explosion",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0020EN",
+    "name": "Brave Equipment, Glory Seeker",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0021EN",
+    "name": "Super Armordragon, Daring Armor Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0022EN",
+    "name": "Million Rapier Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0023EN",
+    "name": "Thunder Knights, Battle Axe Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0024EN",
+    "name": "Thunder Knights, Drum Bunker Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0025EN",
+    "name": "Awl Pike Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0026EN",
+    "name": "Thunder Knights, Dragoarcher",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0027EN",
+    "name": "Dragon Barrier",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0028EN",
+    "name": "Thunder Knights Formation!",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0029EN",
+    "name": "Thunder Knights Blade, Dragobreaker",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0030EN",
+    "name": "Dragowizard, Magician Drum",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0031EN",
+    "name": "Great Spell, Deus EX Machina",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0032EN",
+    "name": "Power Ray Maximum",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0033EN",
+    "name": "Gotcha!",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0034EN",
+    "name": "Five Heavenly Swords, Onimaru",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0035EN",
+    "name": "Guardian Dragon of the Ruins, Meteor Rain",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0036EN",
+    "name": "Brave, Drum",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0037EN",
+    "name": "Magical Fortress, Orser Kleinz",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0038EN",
+    "name": "Mimic with a Prize",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0039EN",
+    "name": "Missile Magician, Addrick",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0040EN",
+    "name": "Evil-Break",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0041EN",
+    "name": "Continue!",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0042EN",
+    "name": "Mission Card \"Rest at Nazaro Hot Springs!\"",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0043EN",
+    "name": "Brave's Sword, Soma Sword",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0044EN",
+    "name": "Actor Knights Emperor",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0045EN",
+    "name": "Tail Sword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0046EN",
+    "name": "Thunder Knights, Sword-shield Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0047EN",
+    "name": "Tuck Sword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0048EN",
+    "name": "Dragon Knight, Hijikata",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0049EN",
+    "name": "Wolf of Mibu",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0050EN",
+    "name": "Dragonblade, Dragoseele",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0051EN",
+    "name": "Gospel of the White Dragon Deity",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0052EN",
+    "name": "Flame Master, Ganzack \"Dva\"",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0053EN",
+    "name": "Dragowizard, Tempest Wing",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0054EN",
+    "name": "Dragowizard, Burning Wand",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0055EN",
+    "name": "You the Man!",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0056EN",
+    "name": "Magic Arm, Burning Fist",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0057EN",
+    "name": "Sniping Ninja, Yoichi",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0058EN",
+    "name": "Secret Arts, Dance of the Guardian Swords",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0059EN",
+    "name": "Ninja Arts, Snake Gaze",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0060EN",
+    "name": "Dark Ninja Technique, Poison Mist Formation",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0061EN",
+    "name": "Final Showdown on the Great Gojo Bridge",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0062EN",
+    "name": "Tosa Hound, Cobalt",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0063EN",
+    "name": "Thunder Spartis",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0064EN",
+    "name": "One-eyed Demon Lord, Keith Wanaid",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0065EN",
+    "name": "Big Surprise Pandora",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0066EN",
+    "name": "Cecilia's Spell Disarm",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0067EN",
+    "name": "Dangerous Fuse",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0068EN",
+    "name": "Divine Protection of Shalsana",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0069EN",
+    "name": "Demon Lord's Dungeon",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0070EN",
+    "name": "Dragon Vanquishing Sword, Dragonslayer",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0071EN",
+    "name": "Dominion Rod",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0072EN",
+    "name": "Actor Knights High Priest",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0073EN",
+    "name": "Actor Knights Hanged Man",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0074EN",
+    "name": "Justice Hammer",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0075EN",
+    "name": "Bardiche Drake",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0076EN",
+    "name": "Shadow Shamshir Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0077EN",
+    "name": "Dragon Knight, Kagekiyo",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0078EN",
+    "name": "Aroi Lance Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0079EN",
+    "name": "Blade Chakram Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0080EN",
+    "name": "Thunder Knights, Broadsword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0081EN",
+    "name": "Dragon Knight, Saitou",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0082EN",
+    "name": "Thunder Knights, Main-gauche Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0083EN",
+    "name": "Thunder Knights, Iron-fist Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0084EN",
+    "name": "Bucket Arm Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0085EN",
+    "name": "Dragon Knight, Nagakura",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0086EN",
+    "name": "Thunder Knights, Brass-shield Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0087EN",
+    "name": "Leather Buckler Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0088EN",
+    "name": "Dragogenius",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0089EN",
+    "name": "Magical Fighter, Seijuro Mado",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0090EN",
+    "name": "Dragowizard, Rainbow Horn",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0091EN",
+    "name": "Todo of the Unseen Hands",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0092EN",
+    "name": "Bye Bye Later!",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0093EN",
+    "name": "Aftermath, Gagaku",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0094EN",
+    "name": "Fire Streak Ninja, Gokuen",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0095EN",
+    "name": "Leaping Ninja, Sarutobi",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0096EN",
+    "name": "Skull Golem, Mazubaha",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0097EN",
+    "name": "Doberman, Cobalt",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0098EN",
+    "name": "Gummy Slime",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0099EN",
+    "name": "Scout, Criticizing Kirwa",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0100EN",
+    "name": "Fate Skeleton",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0101EN",
+    "name": "Staff of Monster Master, Alerta",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0102EN",
+    "name": "Actor Knights Justice",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0103EN",
+    "name": "Actor Knights Empress",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0104EN",
+    "name": "Emperor Shield",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT03/0105EN",
+    "name": "Armorknight Cerberus \"A\"",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0001EN",
+    "name": "Jackknife \"Savior\"",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0002EN",
+    "name": "Armorknight Bahamut",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0003EN",
+    "name": "Blue Sky Knights Leader, Crimson Arrow Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0004EN",
+    "name": "Blue Sky Knights, Drum Bunker Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0005EN",
+    "name": "Raging Dragon, Zagararis",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0006EN",
+    "name": "Fighting Dragon Emperor, Demongodol Ark",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0007EN",
+    "name": "Armorknight Asmodai",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0008EN",
+    "name": "Dirk Shotel Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0009EN",
+    "name": "Dragonic Barrage",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0010EN",
+    "name": "Super Dragonblade, Dragoeternal",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0011EN",
+    "name": "Dragon Strike Arts, Dual Movingforce",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0012EN",
+    "name": "Overlord Dragon, Valfares Blood",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0013EN",
+    "name": "Armorknight Cerberus \"A\"",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0014EN",
+    "name": "Demon Slay Slash",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0015EN",
+    "name": "Fanged Dragon Declaration",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0016EN",
+    "name": "Explosive Axe, Ricdeau Demon Slay",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0017EN",
+    "name": "Ultimate Battle Skill, MEGA Demon Slay",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0018EN",
+    "name": "Blue Sky Knights, Slash Eagle Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0019EN",
+    "name": "Fracture Head Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0020EN",
+    "name": "Dragonic Medic",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0021EN",
+    "name": "Dense Forest Dragon, Radica",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0022EN",
+    "name": "Armorknight Sphinx",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0023EN",
+    "name": "Armorknight Gargoyle \"A\"",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0024EN",
+    "name": "Demon Break Slash",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0025EN",
+    "name": "Demon Slay Resurrection",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0026EN",
+    "name": "Bold Retaliation",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0027EN",
+    "name": "Demon Slay Barrier",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0028EN",
+    "name": "Dragon Knight, Kenshin",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0029EN",
+    "name": "Dragon Knight, Lawrence",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0030EN",
+    "name": "Blue Sky Knights, Deomedia Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0031EN",
+    "name": "Blue Sky Knights, Slenje Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0032EN",
+    "name": "War Hammer Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0033EN",
+    "name": "Blue Sky Knights, Iron Wing Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0034EN",
+    "name": "Blue Sky Knights, Seeker Penguin Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0035EN",
+    "name": "Flying Dragon Shield",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0036EN",
+    "name": "Dragonblade Dragowing",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0037EN",
+    "name": "Armorknight Griffin \"A\"",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0038EN",
+    "name": "Raging Dragon, Zald",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0039EN",
+    "name": "Armorknight Lizardman",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0040EN",
+    "name": "Spined Dragon, Spike Vine",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0041EN",
+    "name": "Armorknight Kaari",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0042EN",
+    "name": "Armorknight Goblin",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0043EN",
+    "name": "Battle Spirit Infusion",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0044EN",
+    "name": "Dimensional Demon Slay Slash",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0045EN",
+    "name": "Phoenix Wall",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0046EN",
+    "name": "Final Battle Skill, MAJI Demon Slay",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0047EN",
+    "name": "Demonic Spear, Swirling Darkness",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "EB02/0048EN",
+    "name": "Death Dragon, Deathgaze Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0001EN",
+    "name": "Super Armordragon, Gargantua Blade Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0002EN",
+    "name": "Jackknife \"Gold Ritter\"",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0003EN",
+    "name": "Demon Wolf, Fenrir",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0004EN",
+    "name": "Great Magician, Merlin",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0005EN",
+    "name": "Sword of the King, Excalibur",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0006EN",
+    "name": "Black Dragon, Maveltaker",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0007EN",
+    "name": "Devil Stigma",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0008EN",
+    "name": "Slow Pain Fall",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0009EN",
+    "name": "Dragon Knight, Napoleon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0010EN",
+    "name": "Jackknife \"Berserker\"",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0011EN",
+    "name": "Jackknife \"Burn Energy\"",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0012EN",
+    "name": "Gorgon Three Sisters, Euryale",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0013EN",
+    "name": "Knights of the Round Table, King Arthur",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0014EN",
+    "name": "King of Forest, Zlatorog",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0015EN",
+    "name": "Wind Fairy, Sylph",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0016EN",
+    "name": "Symbel Gard",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0017EN",
+    "name": "Death Ruler, Curse",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0018EN",
+    "name": "Death Wizard Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0019EN",
+    "name": "Judgement Day",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0020EN",
+    "name": "Nightmare Despair",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0021EN",
+    "name": "Jackknife \"Jaeger\"",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0022EN",
+    "name": "Twin Horned King of Knights, Alexander",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0023EN",
+    "name": "Gargantua Blade, Black Smasher",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0024EN",
+    "name": "Roaring Slash!! Gargantua Punisher!!",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0025EN",
+    "name": "Colossal Sea Monster, Cetus",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0026EN",
+    "name": "Demonic Beast, Grendel",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0027EN",
+    "name": "Armored Dragon, Cuelebre",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0028EN",
+    "name": "Golden Blade, Chrysaor",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0029EN",
+    "name": "Gorgon Three Sisters, Medusa",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0030EN",
+    "name": "Spring Heeled Jack",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0031EN",
+    "name": "Ice Blade, Joker",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0032EN",
+    "name": "Great Spell, Ragnarok",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0033EN",
+    "name": "Great Spell, Thunder of Zeus",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0034EN",
+    "name": "Decree of Dullahan",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0035EN",
+    "name": "Breathen Gard",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0036EN",
+    "name": "Immortal Sword, Durandal",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0037EN",
+    "name": "Divine Protection, Prydwen",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0038EN",
+    "name": "Bloody Moon Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0039EN",
+    "name": "Death Dragon, Deathgaze Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0040EN",
+    "name": "Death Ruler, Gallows",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0041EN",
+    "name": "Death Grip",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0042EN",
+    "name": "Abyss Symphony",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0043EN",
+    "name": "Evil Death Scythe",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0044EN",
+    "name": "Arcana Flash",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0045EN",
+    "name": "Destroy Hammer Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0046EN",
+    "name": "Spike Shoulder \"Blazing\"",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0047EN",
+    "name": "Dragonic Counter",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0048EN",
+    "name": "Jackknife Gift",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0049EN",
+    "name": "Dragonic Force Field",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0050EN",
+    "name": "Corpse Swallower, Hraesvelgr",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0051EN",
+    "name": "Waweldrache",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0052EN",
+    "name": "Frost Giant, Hrimthurs",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0053EN",
+    "name": "Knights of the Round Table, Gawain",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0054EN",
+    "name": "Furious Unicorn",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0055EN",
+    "name": "Knights of the Round Table, Galahad",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0056EN",
+    "name": "Dragon Vanquishing Emperor, Beowulf",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0057EN",
+    "name": "Knights of the Round Table, Gareth",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0058EN",
+    "name": "Ainsel's Damage Rebound",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0059EN",
+    "name": "Great Spell, Fimbulwinter",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0060EN",
+    "name": "Elixir of Aesculapius",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0061EN",
+    "name": "Shield of Achilles",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0062EN",
+    "name": "Dragon Vanquishing Sword, Balmung",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0063EN",
+    "name": "Rune Staff",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0064EN",
+    "name": "Death Ruler, Pain",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0065EN",
+    "name": "Death Ruler, Executei",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0066EN",
+    "name": "Black Dragon, Fundula",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0067EN",
+    "name": "Death Ruler, Cremation",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0068EN",
+    "name": "Black Dragon, Cold Blade",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0069EN",
+    "name": "Death Ruler, Burial",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0070EN",
+    "name": "Death Shield",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0071EN",
+    "name": "Guillotine Cutter",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0072EN",
+    "name": "Lunatic",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0073EN",
+    "name": "Dark Energy",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0074EN",
+    "name": "Actor Knights Fortune",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0075EN",
+    "name": "Forbidden Edge Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0076EN",
+    "name": "Thunder Knights, Pallasch Sword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0077EN",
+    "name": "Dragon Knight, Musashi",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0078EN",
+    "name": "Left Sword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0079EN",
+    "name": "Right Sword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0080EN",
+    "name": "Center Sword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0081EN",
+    "name": "Viking Sword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0082EN",
+    "name": "Enchant Wand Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0083EN",
+    "name": "Iron Dragon, Tarasque",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0084EN",
+    "name": "Knights of the Round Table, Percival",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0085EN",
+    "name": "Getters Cursed Dragon",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0086EN",
+    "name": "Gorgon Three Sisters, Stheno",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0087EN",
+    "name": "Divine Stallion, Pegasus",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0088EN",
+    "name": "Power of Mythology",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0089EN",
+    "name": "Heroic Spirit",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0090EN",
+    "name": "The Wydar Sarkal",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0091EN",
+    "name": "Berserk Gard",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0092EN",
+    "name": "Gleipnir",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0093EN",
+    "name": "Holy Grail",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0094EN",
+    "name": "Divine Armor, Aegis",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0095EN",
+    "name": "Famous Sword, Hrunting",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0096EN",
+    "name": "Death Ruler, Soulbreaker",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0097EN",
+    "name": "Black Dragon, Death Hang",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0098EN",
+    "name": "Death Ruler, Atihima",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0099EN",
+    "name": "Dark Stalker Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0100EN",
+    "name": "Black Dragon, Needle Fang",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0101EN",
+    "name": "Black Dragon Shield",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0102EN",
+    "name": "Demonic Talon, Vampire Claw",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0103EN",
+    "name": "Actor Knights Devil",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0104EN",
+    "name": "Fortune-shield",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT04/0105EN",
+    "name": "Purgatory Knights Leader, Demios Sword Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0001EN",
+    "name": "Super Armordragon,  General Boldness",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0002EN",
+    "name": "Super Armordragon,  Drum Breaker Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0003EN",
+    "name": "Venom Harpe Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0004EN",
+    "name": "Cavalry Dragon, Hyperion",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0005EN",
+    "name": "Artificial Angel, Virginie Casta",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0006EN",
+    "name": "Super Lethal Formation",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0007EN",
+    "name": "Death Ruler, Thirteen",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0008EN",
+    "name": "Black Dragon of Demise, Death Tallica",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0009EN",
+    "name": "Great Evil Dragon, Samael Apocalypse",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0010EN",
+    "name": "Purgatory Knights, Gairahm Lance Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0011EN",
+    "name": "Dragon Knight, Spartax",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0012EN",
+    "name": "Dragon Knight, Tomoe",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0013EN",
+    "name": "Gauntlet Sword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0014EN",
+    "name": "Tomahawk Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0015EN",
+    "name": "Street Racer, Eligos",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0016EN",
+    "name": "Great Spell, Devil's Rock 'n Roll",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0017EN",
+    "name": "White Dragon Hermit, Nanase",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0018EN",
+    "name": "Cat Shadow, Aoihime",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0019EN",
+    "name": "Electric Speed Ninja, Inazuma",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0020EN",
+    "name": "Treachery, Jakikarasu",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0021EN",
+    "name": "Death Ruler, Gruen",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0022EN",
+    "name": "Black Dragon, Spinechiller",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0023EN",
+    "name": "Purgatory Knights, Sword Breaker Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0024EN",
+    "name": "Purgatory Knights, Crossbow Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0025EN",
+    "name": "Purgatory Knights, Forever",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0026EN",
+    "name": "Zweihander Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0027EN",
+    "name": "Dragon Knight, Motonari",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0028EN",
+    "name": "Dragon Knight, Mitsuhide",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0029EN",
+    "name": "Missile Bunker Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0030EN",
+    "name": "Dragon Trust",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0031EN",
+    "name": "Demon Sommelier, Zagan",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0032EN",
+    "name": "Magic Artist, Andy",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0033EN",
+    "name": "No Pain No Gain",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0034EN",
+    "name": "Overstand!",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0035EN",
+    "name": "Check It Out!",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0036EN",
+    "name": "Solomon's Great Barrier",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0037EN",
+    "name": "Magic School, Sephirot",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0038EN",
+    "name": "Gunrod, Del Gesu",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0039EN",
+    "name": "Martial Artist, Osumi",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0040EN",
+    "name": "Lock Ninja, Setsui",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0041EN",
+    "name": "Diversion Troublemaker, Bakemujina",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0042EN",
+    "name": "Secret Sword, Comet",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0043EN",
+    "name": "Secret Sword, Morning Star",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0044EN",
+    "name": "Divine Demon Slayer, Amenoohabari",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0045EN",
+    "name": "Lamenting Black Steel, Balomdahl",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0046EN",
+    "name": "Purgatory Knights Leader, Demios Sword Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0047EN",
+    "name": "Death Ruler, Mastermind",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0048EN",
+    "name": "Death Ruler, Averia",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0049EN",
+    "name": "Purgatory Knights, Knuckleduster Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0050EN",
+    "name": "Death Astray",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0051EN",
+    "name": "Nightmare Revive",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0052EN",
+    "name": "Crush that Body, and Sustain Mine",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0053EN",
+    "name": "Distortion Punisher!!",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0054EN",
+    "name": "Brutal Disaster!",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0055EN",
+    "name": "Actor Knights Judgement",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0056EN",
+    "name": "Ultimate Sword Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0057EN",
+    "name": "Great Labrys Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0058EN",
+    "name": "Dragon Knight, Bokuden",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0059EN",
+    "name": "Twin Brudess Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0060EN",
+    "name": "One-to-one",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0061EN",
+    "name": "Dragon Cavalry Arts, The Glorious Legacy",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0062EN",
+    "name": "57th Generation Great Magician Merlin, Unryu Togetsu",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0063EN",
+    "name": "Demon Realm Architect, Gamigin",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0064EN",
+    "name": "Warrior, Halphas",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0065EN",
+    "name": "Gentleman, Malphas",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0066EN",
+    "name": "Epic Fail!",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0067EN",
+    "name": "Disperser of Conflagration, Shiromizuchi",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0068EN",
+    "name": "Art of Heat Haze",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0069EN",
+    "name": "Water Technique, Minawagakushi",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0070EN",
+    "name": "Elite Sword, Juzumaru",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0071EN",
+    "name": "Secret Sword, Glittering Star",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0072EN",
+    "name": "Purgatory Knight, Mad Halbert Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0073EN",
+    "name": "Black Knight, Goldred",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0074EN",
+    "name": "Purgatory Knight, Cruel Command",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0075EN",
+    "name": "Shooter of Magic Bullets, Gaspard",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0076EN",
+    "name": "Purgatory Flame that Resides Within the Body",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0077EN",
+    "name": "Dead Scream",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0078EN",
+    "name": "Death Game",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0079EN",
+    "name": "Death Counter",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0080EN",
+    "name": "Accel End",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0081EN",
+    "name": "Redupsion Blood",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0082EN",
+    "name": "Life Dwells in the Flames of Hades Too",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0083EN",
+    "name": "Pain Field",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0084EN",
+    "name": "Black Agenda",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0085EN",
+    "name": "Purgatory Sword, Fatal",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0086EN",
+    "name": "Actor Knights Death",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0087EN",
+    "name": "Celtic Cross Spread",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0088EN",
+    "name": "One Oracle",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0089EN",
+    "name": "Blade of Athame",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0090EN",
+    "name": "Behemoth Claymore Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0091EN",
+    "name": "Dragon Knight, Hartman",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0092EN",
+    "name": "Dragon Knight, Crazy Horse",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0093EN",
+    "name": "Blue Sky Knights, Bonblade Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0094EN",
+    "name": "Diamond-shield Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0095EN",
+    "name": "Separate Whip Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0096EN",
+    "name": "Knight Counter",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0097EN",
+    "name": "Dragonic Survey",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0098EN",
+    "name": "Gold Dragon Shield",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0099EN",
+    "name": "Dragon Arms, Dragoｋeeper",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0100EN",
+    "name": "Sky Poet, Amon",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0101EN",
+    "name": "Dragowizard, Gan Alchimia",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0102EN",
+    "name": "Dragowizard, Mitschuler",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0103EN",
+    "name": "Demon Realm Scholar, Purson",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0104EN",
+    "name": "Bestie!",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0105EN",
+    "name": "Fang Style Ninja, Kibashachi",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0106EN",
+    "name": "Perfect Beauty, Hyoshi Shirasagi",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0107EN",
+    "name": "Runaway Female Ninja, Yukishiro",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0108EN",
+    "name": "Loud Laugh Ninja Fugumaru",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0109EN",
+    "name": "Striking with the Back of My Sword！",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0110EN",
+    "name": "Demon Way, Kiribusuma",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0111EN",
+    "name": "Water Technique, Shinotsukuame",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0112EN",
+    "name": "Demon Swordsman, Deathstorm",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0113EN",
+    "name": "Death Ruler, Skull",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0114EN",
+    "name": "Demonic Dark Emperor, Grobius",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0115EN",
+    "name": "Obsidian Mane, Grieva",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0116EN",
+    "name": "Purgatory Knight, Blood Axe Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0117EN",
+    "name": "Black Knight, Hell Rapier",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0118EN",
+    "name": "Purgatory Knight, Silver Staff Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0119EN",
+    "name": "Hand of Muramasa, Katsukiyo",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0120EN",
+    "name": "Thirsting Creature, Zanzara",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0121EN",
+    "name": "Purgatory Knights, Iron Gerd Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0122EN",
+    "name": "Unfulfilled Desire, Greedy Beak",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0123EN",
+    "name": "Death Ruler, Deathcusion",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0124EN",
+    "name": "Hades Knight, Goldba",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0125EN",
+    "name": "Death Ruler, Asphyxia",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0126EN",
+    "name": "Death Ruler, Gespenst",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0127EN",
+    "name": "Bloody Dance",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0128EN",
+    "name": "Black Armor",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0129EN",
+    "name": "Crisis Field",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0130EN",
+    "name": "Purgatory Hyme, \"The Cursed Being of the Faraway Homeland\"",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0131EN",
+    "name": "Actor Knights Strength",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0132EN",
+    "name": "Actor Knights Tower",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0133EN",
+    "name": "Actor Knights Temperance",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0134EN",
+    "name": "Burn Ship Soul",
+    "world": "Generic",
+    "status": "ready"
+  },
+  {
+    "number": "BT05/0135EN",
+    "name": "Card Burn",
+    "world": "Hero World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0001EN",
+    "name": "Skyblue Dragon, Crystal Saber",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0002EN",
+    "name": "Drop Arms Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0003EN",
+    "name": "Colichemarde Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0004EN",
+    "name": "Dragon Knight, Sanosuke",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0005EN",
+    "name": "Dragon Knight, Selim",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0006EN",
+    "name": "Disturb Hand Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0007EN",
+    "name": "Heavy-Armor Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0008EN",
+    "name": "Dragon Knight, Slayman",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0009EN",
+    "name": "Armorknight Lethal Drake",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0010EN",
+    "name": "Wasp Blast Dragon, Gigabeera",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0011EN",
+    "name": "Skeleton Armored Dragon, Medrogirus",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0012EN",
+    "name": "Armorknight Eagle “A”",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0013EN",
+    "name": "Demon Realm Knights Leader, Sabnac",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0014EN",
+    "name": "Chain Magic Master, Link",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0015EN",
+    "name": "Reminiscing the Homeland Marcosius",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0016EN",
+    "name": "Magic Power Researcher, Ren Kogasaki",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0017EN",
+    "name": "Breakthrough Ninja, Rasenmaru",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0018EN",
+    "name": "Defiant, Sabifukuro",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0019EN",
+    "name": "Agent Ninja, Mamiya",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0020EN",
+    "name": "Moss Wall, Fudogame",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0021EN",
+    "name": "Ghoul Dragon Emperor, Adil Diablos",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0022EN",
+    "name": "Emerald Dragon Emperor, Jedaflight",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0023EN",
+    "name": "Seek Dragon Emperor, Azludea",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0024EN",
+    "name": "Sky Dragon, Japerrot",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0025EN",
+    "name": "Guardian Dragon of Demon Lord Castle, Deukruzar",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0026EN",
+    "name": "Jade Golem Shaytan",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0027EN",
+    "name": "Young Pope, Alex",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0028EN",
+    "name": "One Gauge Demon",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0029EN",
+    "name": "First Tribulation, Gold Lion of Nemea",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0030EN",
+    "name": "Glacier Dragon, Zilant",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0031EN",
+    "name": "Panther Robed Knight, Tariel",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0032EN",
+    "name": "Valkyrie, All-knowing Alwidol",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0033EN",
+    "name": "Graveyard of Demonic Swords, Graybard",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0034EN",
+    "name": "Eternal Silence, Orbit",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0035EN",
+    "name": "Extreme Prison, Zwinger",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0036EN",
+    "name": "Infectious Malevolence, Yuberium",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0037EN",
+    "name": "Death Ruler, Manifile",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0038EN",
+    "name": "Death Ruler, Galkheight",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0039EN",
+    "name": "Purgatory Knights, Eval Grebe Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0040EN",
+    "name": "Purgatory Knights, Lunacy Wand Dragon",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0041EN",
+    "name": "Jackknife \"Aggressor\"",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0042EN",
+    "name": "Drum Bunker Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0043EN",
+    "name": "Dragon Knight, El Quixote",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0044EN",
+    "name": "Armorknight Demon",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0045EN",
+    "name": "Fighting Dragon, Demongodol",
+    "world": "Danger World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0046EN",
+    "name": "Center of the World, Mary Sue",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0047EN",
+    "name": "Demon Lord, Asmodai",
+    "world": "Magic World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0048EN",
+    "name": "Nanomachine Ninja, Tsukikage",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0049EN",
+    "name": "Evil in Heart, Yamigitsune",
+    "world": "Katana World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0050EN",
+    "name": "Duel Sieger \"Tempest Enforcer\"",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0051EN",
+    "name": "Duel Sieger \"Spartand\"",
+    "world": "Ancient World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0052EN",
+    "name": "Bladewing Phoenix",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0053EN",
+    "name": "Legendary Brave, Tasuku",
+    "world": "Dungeon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0054EN",
+    "name": "Wind Fairy, Sylph",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0055EN",
+    "name": "Immortal Sword, Durandal",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0056EN",
+    "name": "Demonic Demise Dragon, Azi Dahaka",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0057EN",
+    "name": "Death Ruler, Gallows",
+    "world": "Darkness Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0058EN",
+    "name": "Captain Answer",
+    "world": "Hero World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0059EN",
+    "name": "Drum Bunker Dragon \"Dual Wield\"",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0060EN",
+    "name": "Boomerang Dragon",
+    "world": "Dragon World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0061EN",
+    "name": "Ice Blade \"Astralkus\"",
+    "world": "Legend World",
+    "status": "ready"
+  },
+  {
+    "number": "PP01/0062EN",
+    "name": "Stallion of the Divine King, Sleipnir",
+    "world": "Legend World",
+    "status": "ready"
+  }
+]

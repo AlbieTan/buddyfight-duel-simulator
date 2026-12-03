@@ -1,0 +1,2102 @@
+[
+  {
+    "no": "BT03/0001EN",
+    "name": "Jackknife \"Beistand\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0001EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge & Put this card on top of a monster on your field with \"Jackknife\" in its card name]\n■When this card enters the field, put a card with \"Dragon Shield\" in its card name from your drop zone into your hand.\n[Soulguard]",
+      "Flavor Text": "Dragon Shields are the thoughts of our ancestors that are constantly protecting us.",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0001EN"
+  },
+  {
+    "no": "BT03/0002EN",
+    "name": "Thunder Knights Leader, Kommandeur Fahne",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0002EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Golden Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■ All cards with \"Thunder Knights\" on your field get critical+1,and [Move].",
+      "Flavor Text": "Announce our arrival! Show them our pride! Raise the flag of the Thunder Knights!",
+      "Illustrator": "タカヤマトシアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0002EN"
+  },
+  {
+    "no": "BT03/0003EN",
+    "name": "Dragon Knight, Kondou",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0003EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight / Shinsengumi",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■ All 《Shinsengumi》 on your field get critical+1. (This monster also gets critical+1!)",
+      "Flavor Text": "",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0003EN"
+  },
+  {
+    "no": "BT03/0004EN",
+    "name": "Dragowizard, Qinus Axia",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0004EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■ When this card enters the field, deal 1 damage to yourself or your opponent!",
+      "Flavor Text": "I'm an elite because I dare to dream. Ah, where could my prince be!?",
+      "Illustrator": "夕霧"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0004EN"
+  },
+  {
+    "no": "BT03/0005EN",
+    "name": "Wanderer, the Gold",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0005EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Warrior / Ninja",
+      "Size": "3",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]\n■ \"Cherry Blossom Storm\" When this card attacks a monster, this card attacks all of the opponent's monsters instead!\n■ \"Remote Punishment\" If this card attacks and destroys your opponent's monster, this card deals damage equal to the number of monsters destroyed to your opponent.",
+      "Flavor Text": "",
+      "Illustrator": "チェロキー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0005EN"
+  },
+  {
+    "no": "BT03/0006EN",
+    "name": "Demon Lord, Gagnar",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0006EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Demon Lord",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "4",
+      "Power": "9000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]\n■ \"Dark Vortex\" When this card enters the field, return all cards from your gauge into your deck, shuffle your deck, and put the top three cards from your deck into your gauge.\n[Lifelink 2]",
+      "Flavor Text": "Challengers won't even come to a place like this, let's just head off to Iron-claw's place for some fun.",
+      "Illustrator": "イトウヨウイチ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0006EN"
+  },
+  {
+    "no": "BT03/0007EN",
+    "name": "Legendary Brave, Tasuku",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0007EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Brave",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]\n■ When this card link attacks with another 《Adventurer》, for this turn, one of the cards in the link attack and this card gets [Penetrate].\n■ Put this card into the drop zone at the end of turn.",
+      "Flavor Text": "That's right. I'm going along with you.",
+      "Illustrator": "Quily"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0007EN"
+  },
+  {
+    "no": "BT03/0008EN",
+    "name": "Dragonblade Wielding Sheila Vanna",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0008EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Soldier",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■ If a 《Dungeon Enemy》 is on your field, this card gets critical+2.\n■ If another 《Adventurer》 is on your field, this card gets [Penetrate].",
+      "Flavor Text": "Dragons and humans, a silver knight who draws blood from both races.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0008EN"
+  },
+  {
+    "no": "BT03/0009EN",
+    "name": "Super Armordragon, Vulverize Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0009EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "2",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost] [Pay 3 gauge]\n■ \"High-frequency Pulse Arm\" When this card attacks a monster, put a card from the soul of your opponent's monster under attack into the drop zone.\n[Double Attack]",
+      "Flavor Text": "I will put my heart and soul into this strike!!",
+      "Illustrator": "デザイン：ノ霧/イラスト：なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0009EN"
+  },
+  {
+    "no": "BT03/0010EN",
+    "name": "Thunder Knights, Bastard-sword Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0010EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]\n[Move] [Double Attack]",
+      "Flavor Text": "Head of Thunder Knights, Bastard-sword at your service!",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0010EN"
+  },
+  {
+    "no": "BT03/0011EN",
+    "name": "Dragon Knight, Soushi",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0011EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight / Shinsengumi",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■[Act] \"Triple Thrust\" If another 《Shinsengumi》 is on your field, you may [Rest] this card. If you do, destroy a monster on the field!",
+      "Flavor Text": "Young, passionate, and following the flow of time.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0011EN"
+  },
+  {
+    "no": "BT03/0012EN",
+    "name": "Barbarish Anger-!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0012EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 3 gauge]\n■ You may only cast this card if your opponent has 3 life or less, neither you nor your opponent has a monster in the center, and you have an item equipped.\n■ Deal 3 damage to your opponent!!",
+      "Flavor Text": "",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0012EN"
+  },
+  {
+    "no": "BT03/0013EN",
+    "name": "Magical Secretary, Genjuro Saki",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0013EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■ \"Spell Assist\" The [Cast Cost] of each of your  spells is reduced by 1 gauge.",
+      "Flavor Text": "I intended to accompany you till my break……",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0013EN"
+  },
+  {
+    "no": "BT03/0014EN",
+    "name": "Mana Booster, Melerqim",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0014EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard / Magic Power",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■ When this monster enters the field, put a card from the top of your deck into the gauge, and your opponent puts two cards from the top of his or her deck into the gauge.\n■ This card cannot be returned to hand from the field.",
+      "Flavor Text": "What I am studying is the cause rather than effect. In other words how magic power is formed.",
+      "Illustrator": "坂井結城"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0014EN"
+  },
+  {
+    "no": "BT03/0015EN",
+    "name": "Undefeatable, Setsujishi",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0015EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Skull Warrior",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■ This card cannot be called to the center.\n■ \"Next Reincarnation\" At the end of your turn, you may choose any number of 《Skull Warrior》 on your field, and put those cards into your gauge.",
+      "Flavor Text": "Consuming even death, an absolute force to be reckoned with.",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0015EN"
+  },
+  {
+    "no": "BT03/0016EN",
+    "name": "Sky Ninja, Yamigarasu",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0016EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "■ \"Tengu's Airshot\" When your opponent's monster in front of this card becomes [Rest], deal 1 damage to your opponent.\n[Move]",
+      "Flavor Text": "The skies are so clear in this world, so why is everyone looking at the ground when they walk?",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0016EN"
+  },
+  {
+    "no": "BT03/0017EN",
+    "name": "Bladewing Phoenix",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0017EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Construct",
+      "Size": "2",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n[Double Attack]",
+      "Flavor Text": "Dungeon World is a world filled with adventure! It's also the world with the most challengers!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0017EN"
+  },
+  {
+    "no": "BT03/0018EN",
+    "name": "Dancing Magician, Tetsuya",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0018EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Wizard",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■ \"Def, lyric!\" When this card link attacks with another 《Adventurer》, choose a card in the link attack, and for this turn, give that card [Double Attack]. This ability can only be used once per turn.",
+      "Flavor Text": "YO! Let's get it on, YO!",
+      "Illustrator": "Quily"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0018.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0018EN"
+  },
+  {
+    "no": "BT03/0019EN",
+    "name": "Dungeon Explosion",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0019EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Destruction",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 life & Pay 3 gauge. If you do not have a 《Demon Lord》 on the field, pay another 4 gauge]\n[Counter]Destroy all monsters on your opponent's field.",
+      "Flavor Text": "Mm ha ha ha ha! Adventurers, prepare to perish with this maze! With the push of a button.",
+      "Illustrator": "真時未砂"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0019.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0019EN"
+  },
+  {
+    "no": "BT03/0020EN",
+    "name": "Brave Equipment, Glory Seeker",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0020EN",
+      "Card Type": "Item",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Weapon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■[Equip Cost] [Discard a card from your hand]\n■ \"Miracle Revival\" If your life would become 0, put this card into the drop zone, reveal the top card of your deck, and discard it. If that card is a spell, your life becomes 3!",
+      "Flavor Text": "Those with no objective can never grasp glory.",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0020.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0020EN"
+  },
+  {
+    "no": "BT03/0021EN",
+    "name": "Super Armordragon, Daring Armor Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0021EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "3",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] [Pay 4 gauge & Put the top card of your deck into this card's soul]\n[Double Attack] [Soulguard]",
+      "Flavor Text": "Ancient Super Armor--- an unknown existence unexplainable by modern science.",
+      "Illustrator": "NINNIN"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0021.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0021EN"
+  },
+  {
+    "no": "BT03/0022EN",
+    "name": "Million Rapier Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0022EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / White Dragon",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge & You may put a \"Thousand Rapier Dragon\" from your drop zone into this monster's soul]\n■ If there is one or more cards in this monster's soul, this monster gets [Double Attack].\n[Soulguard]",
+      "Flavor Text": "Highly-skilled godspeed thrusts. Almost impossible to catch with the naked eye.",
+      "Illustrator": "マツモトミツアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0022.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0022EN"
+  },
+  {
+    "no": "BT03/0023EN",
+    "name": "Thunder Knights, Battle Axe Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0023EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "4",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]",
+      "Flavor Text": "Honor and wounds are the same. They are the symbol of trying to protect something with your life.",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0023.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0023EN"
+  },
+  {
+    "no": "BT03/0024EN",
+    "name": "Thunder Knights, Drum Bunker Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0024EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge & You may put a card with \"Thunder Knights\" in its card name from your hand into this card's soul]\n[Move] [Penetrate] [Soulguard]",
+      "Flavor Text": "I have no weak points after joining the Thunder Knights!",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0024.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0024EN"
+  },
+  {
+    "no": "BT03/0025EN",
+    "name": "Awl Pike Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0025EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n[Penetrate]",
+      "Flavor Text": "Not slash, but pierce. Armor will be meaningless then.",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0025.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0025EN"
+  },
+  {
+    "no": "BT03/0026EN",
+    "name": "Thunder Knights, Dragoarcher",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0026EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■ When this card enters the field, if you have another card on the field with \"Thunder Knights\" in its card name, draw a card.",
+      "Flavor Text": "Heading off to the demon realm, not wanting to lose to the Purgatory Knights.",
+      "Illustrator": "い～どぅ～"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0026.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0026EN"
+  },
+  {
+    "no": "BT03/0027EN",
+    "name": "Dragon Barrier",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0027EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Defense",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Counter] For this turn, the next time a size 2 or greater monster on your field would be destroyed, that monster remains on the field.(Advice! \"The next time\" may be stated, but the main point is to use it as a counter after a monster looks like it is about to be destroyed. Try not to panic!))",
+      "Flavor Text": "What are you doing?",
+      "Illustrator": "久坂宗次"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0027.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0027EN"
+  },
+  {
+    "no": "BT03/0028EN",
+    "name": "Thunder Knights Formation!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0028EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "[Set] (This card remains on the field.)\n■ If your monster with \"Thunder Knights\" in its card name [Move] during your opponent's turn, put the top card of your deck into the gauge.\n■[Act]\"True Thunder Formation!\" At the beginning of your final phase, you may destroy this card and all monsters on your field, and pay 4 gauge. If you do, reveal the top three cards of your deck, and put them into the drop zone. Call up to three cards with \"Thunder Knights\" in its card name from among them by paying the [Call Cost], and you get another attack phase.",
+      "Flavor Text": "",
+      "Illustrator": "タカヤマトシアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0028.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0028EN"
+  },
+  {
+    "no": "BT03/0029EN",
+    "name": "Thunder Knights Blade, Dragobreaker",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0029EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Weapon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Equip Cost] [Pay 2 gauge]\n■ If you have a monster with \"Thunder Knights\" in its card name on your field, this card gets critical+1!",
+      "Flavor Text": "Breaker… \"Destroyer\"",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0029.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0029EN"
+  },
+  {
+    "no": "BT03/0030EN",
+    "name": "Dragowizard, Magician Drum",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0030EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard / Fire Power",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■[Act] \"Megablast Bunker-!!\" If you have 5 life or less, you may pay 6 gauge. If you do, destroy your opponent's monster in the center, and deal 4 damage to your opponent!!",
+      "Flavor Text": "I didn't know I had magical potential. Shows you that you wouldn't know until you try.",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0030.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0030EN"
+  },
+  {
+    "no": "BT03/0031EN",
+    "name": "Great Spell, Deus EX Machina",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0031EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Magic Power / Fire Power",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 gauge]\n■ You may only cast this card if you have six or more 《Wizard》 in your drop zone.\n■ Destroy all cards on the field!",
+      "Flavor Text": "Worried about where the story is headed, just try blowing up the Earth.",
+      "Illustrator": "七六"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0031.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0031EN"
+  },
+  {
+    "no": "BT03/0032EN",
+    "name": "Power Ray Maximum",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0032EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Magic Power / Fire Power",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 gauge]\n■ Destroy all defense 6000 or less monsters on your opponent's field.",
+      "Flavor Text": "Wisdom is required to avoid conflict. However, it does not mean that you do not fight.",
+      "Illustrator": "叶之明"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0032.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0032EN"
+  },
+  {
+    "no": "BT03/0033EN",
+    "name": "Gotcha!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0033EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Magic Power",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 gauge]\n■ You may only cast this card if you have 5 life or less.\n■ For this turn, the next time you would pay gauge for a monster's [Act] on your field, you may pay from both your gauge and your opponent's gauge.\n(Advice! That means that you may use the opponent's gauge to pay the costs of \"Ganzack Dva\" or \"Magician Drum\"!)",
+      "Flavor Text": "I have you now!",
+      "Illustrator": "久坂宗次"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0033.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0033EN"
+  },
+  {
+    "no": "BT03/0034EN",
+    "name": "Five Heavenly Swords, Onimaru",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0034EN",
+      "Card Type": "Item",
+      "World": "Katana World",
+      "Attribute": "Japanese Blade / Weapon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "■[Equip Cost] [Pay 1 gauge]\n■ When you equip this card, put the top two cards of your deck into this card's soul.\n■ At the end of your turn, if this card is [Rest], put a card from this card's soul into the drop zone. If you cannot, destroy this card.",
+      "Flavor Text": "Five Heavenly Swords are the cream of the crop out of the many countless blades.",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0034.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0034EN"
+  },
+  {
+    "no": "BT03/0035EN",
+    "name": "Guardian Dragon of the Ruins, Meteor Rain",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0035EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Dungeon Master",
+      "Size": "3",
+      "Defense": "4000",
+      "Critical": "3",
+      "Power": "10000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge & Put the top two cards of your deck into this monster's soul]\n■[Counter][Act]\"Burning Meteor\" You may discard two 《Dungeon Enemy》 from your hand. If you do, destroy a monster on the opponent's field.\n[Penetrate] [Soulguard] [Lifelink 3]",
+      "Flavor Text": "",
+      "Illustrator": "茶壱"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0035.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0035EN"
+  },
+  {
+    "no": "BT03/0036EN",
+    "name": "Brave, Drum",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0036EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Brave",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge & Put the top card of your deck into this card's soul]\n■ \"Junk Drill\" When this card attacks your opponent's monster in the center, play \"Rock-Paper-Scissors\" with your opponent. If you win, for this turn, this card gets [Penetrate].\n[Soulguard]",
+      "Flavor Text": "Let me show you the power I've gained from training in Dungeon World!",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0036.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0036EN"
+  },
+  {
+    "no": "BT03/0037EN",
+    "name": "Magical Fortress, Orser Kleinz",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0037EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■[Act] You may put an 《Adventurer》 and a 《Dungeon Enemy》 from your drop zone on the bottom of your deck in any order. If you do, put the top card of your deck into the gauge, and draw a card. This ability may only be used once per turn.",
+      "Flavor Text": "A body covered with layers of heavy ceremonial seals. It truly is a castle filled with magic power.",
+      "Illustrator": "村瀬倫太郎"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0037.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0037EN"
+  },
+  {
+    "no": "BT03/0038EN",
+    "name": "Mimic with a Prize",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0038EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■ When this card is destroyed, put the top card of each player's deck into the drop zone. If the card put into the drop zone is a monster card, that player takes 1 damage. If the card put into the drop zone is not a monster card, that player gains 1 life.",
+      "Flavor Text": "Beware of black treasure chests. It could cost you your life.",
+      "Illustrator": "Pukkunn"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0038.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0038EN"
+  },
+  {
+    "no": "BT03/0039EN",
+    "name": "Missile Magician, Addrick",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0039EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Wizard / Team GM",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "■ \"Bolt Arrow\" When this card link attacks with another 《Adventurer》, deal 1 damage to your opponent!",
+      "Flavor Text": "My magic bullets will always hit. Let's try a shot at your behind.",
+      "Illustrator": "hippo"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0039.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0039EN"
+  },
+  {
+    "no": "BT03/0040EN",
+    "name": "Evil-Break",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0040EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■ When this card enters the field, search your deck for a 《Staff》, put it into your hand, and shuffle your deck.",
+      "Flavor Text": "A consolidation of evil magic powers. It is said that there are cursed items hidden inside.",
+      "Illustrator": "チェロキー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0040.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0040EN"
+  },
+  {
+    "no": "BT03/0041EN",
+    "name": "Continue!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0041EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Dungeon Enemy",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 1 gauge]\n■ Call a size 2 or less 《Adventurer》 and a size 2 or less 《Dungeon Enemy》 from your drop zone by paying their [Call Cost].",
+      "Flavor Text": "With 1 coi…... No, with 1 gauge I shall carry on---!!",
+      "Illustrator": "イトウヨウイチ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0041.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0041EN"
+  },
+  {
+    "no": "BT03/0042EN",
+    "name": "Mission Card \"Rest at Nazaro Hot Springs!\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0042EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Recovery",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "[Set] (This card remains on the field.)\n■[Cast Cost] [Pay 1 gauge]\n■ When your 《Adventurer》 is destroyed by an attack, put up to two 《Adventurer》 from your drop zone into your hand. Then, put this card into the drop zone.",
+      "Flavor Text": "Inn Town Nazaro is a great resting place for adventurers tired from dungeon exploration. \"Well, shall we try heading for one more level?\"",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0042.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0042EN"
+  },
+  {
+    "no": "BT03/0043EN",
+    "name": "Brave's Sword, Soma Sword",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0043EN",
+      "Card Type": "Item",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Weapon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Equip Cost] [Pay 2 gauge]\n■ When this card link attacks with another 《Adventurer》, for this turn, this card gets [Penetrate].",
+      "Flavor Text": "A divine sword which reaches full potential with the power of allies.",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0043.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0043EN"
+  },
+  {
+    "no": "BT03/0044EN",
+    "name": "Actor Knights Emperor",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0044EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Tarot",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■ If you do not have another 《Tarot》 card on your field, this card cannot attack.",
+      "Flavor Text": "There is no one left to stand in our way. But, is that really for the best?",
+      "Illustrator": "かにぱん"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0044.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0044EN"
+  },
+  {
+    "no": "BT03/0045EN",
+    "name": "Tail Sword Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0045EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "1",
+      "Power": "9000",
+      "Ability/Effect": "",
+      "Flavor Text": "He always forgets to bring weapons, but to a dragon, the claws, fangs and tail are all excellent weapons.",
+      "Illustrator": "津島直人"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0045.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0045EN"
+  },
+  {
+    "no": "BT03/0046EN",
+    "name": "Thunder Knights, Sword-shield Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0046EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Blue Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "3000",
+      "Ability/Effect": "■ If you have another card with \"Thunder Knights\" in its card name on the field, this card gets [Move].",
+      "Flavor Text": "Speed, power and teamwork. That is the ideal image of Armordragons.",
+      "Illustrator": "い～どぅ～"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0046.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0046EN"
+  },
+  {
+    "no": "BT03/0047EN",
+    "name": "Tuck Sword Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0047EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Blue Dragon",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "5000",
+      "Ability/Effect": "[Penetrate] (If this card attacks and destroys your opponent's monster in the center, this card deals damage equal to its critical to your opponent.)",
+      "Flavor Text": "It's easy to just relate a sword to slashing. Try opening your mind to more ideas.",
+      "Illustrator": "辻野芳輝"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0047.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0047EN"
+  },
+  {
+    "no": "BT03/0048EN",
+    "name": "Dragon Knight, Hijikata",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0048EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight / Shinsengumi",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■ When this card enters the field, you may pay 1 gauge. If you do, put a \"Wolf of Mibu\" from your drop zone into your hand.",
+      "Flavor Text": "I am the fence, anyone crossing it will be slashed.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0048.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0048EN"
+  },
+  {
+    "no": "BT03/0049EN",
+    "name": "Wolf of Mibu",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0049EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight / Enhance",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Counter] Choose a 《Shinsengumi》 in battle, and for this battle, give it power+5000, defense+5000, and [Counterattack]. (Counterattack: If this monster is still on the field after an attack, choose a monster that attacked with defense less than or equal to this monster's power, and destroy it.)",
+      "Flavor Text": "They live under the flag known as \"Truth\".",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0049.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0049EN"
+  },
+  {
+    "no": "BT03/0050EN",
+    "name": "Dragonblade, Dragoseele",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0050EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Weapon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "1",
+      "Power": "5000",
+      "Ability/Effect": "■[Equip Cost] [Pay 1 life]\n■ If this card's attack is not a link attack, this card's attack cannot be nullified.",
+      "Flavor Text": "Seele…\"soul\"",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0050.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0050EN"
+  },
+  {
+    "no": "BT03/0051EN",
+    "name": "Gospel of the White Dragon Deity",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0051EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 4 gauge]\n■ You may only cast this card when your opponent casts an impact during your opponent's final phase, and if you have six or more 《Armordragon》 in the drop zone.\n■[Counter]Nullify that impact, and deal 2 damage to your opponent!!",
+      "Flavor Text": "Your own evil has polluted your mind.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0051.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0051EN"
+  },
+  {
+    "no": "BT03/0052EN",
+    "name": "Flame Master, Ganzack \"Dva\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0052EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard / Fire Power",
+      "Size": "3",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "■[Act]\"Burning Wave\" If you have a card with \"Ganzack\" in its card name in your drop zone, you may pay 5 gauge. If you do, deal 3 damage to your opponent!!",
+      "Flavor Text": "This is what it truly means to hone one's skill!",
+      "Illustrator": "萩谷薫"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0052.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0052EN"
+  },
+  {
+    "no": "BT03/0053EN",
+    "name": "Dragowizard, Tempest Wing",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0053EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]\n■[Act] You may discard a 《Wizard》 from your hand. If you do, put a monster from the field into its owner's gauge!\n[Double Attack]",
+      "Flavor Text": "Dragons are in fact, a magical existance.",
+      "Illustrator": "douzen"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0053.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0053EN"
+  },
+  {
+    "no": "BT03/0054EN",
+    "name": "Dragowizard, Burning Wand",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0054EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard / Fire Power",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■[Act]\"Burning Wand\" You may [Rest] this card. If you do, deal 1 damage to your opponent! You may only use \"Burning Wand\" once per turn.",
+      "Flavor Text": "It's so old-fashioned to breath fire.",
+      "Illustrator": "KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0054.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0054EN"
+  },
+  {
+    "no": "BT03/0055EN",
+    "name": "You the Man!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0055EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Magic Power",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Counter] Choose a 《Wizard》 in battle, and for this battle, give it power+3000, defense+3000, and [Counterattack]! (Counterattack: If this monster is still on the field after an attack, choose a monster that attacked with defense less than or equal to this monster's power, and destroy it.)",
+      "Flavor Text": "Brains and brawn! Both are required for a healthy body.",
+      "Illustrator": "ぴよ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0055.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0055EN"
+  },
+  {
+    "no": "BT03/0056EN",
+    "name": "Magic Arm, Burning Fist",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0056EN",
+      "Card Type": "Item",
+      "World": "Magic World",
+      "Attribute": "Fire Power / Weapon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■[Equip Cost] [Pay 1 life]\n■ This card can attack even if there is a monster in your center.",
+      "Flavor Text": "Fly high with my rage! Iron fist of flames!",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0056.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0056EN"
+  },
+  {
+    "no": "BT03/0057EN",
+    "name": "Sniping Ninja, Yoichi",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0057EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■ \"Ninja Arts, Snipe Skill\" When an opponent's monster in front of this card becomes [Rest], deal 1 damage to your opponent.",
+      "Flavor Text": "…...did you just move?!",
+      "Illustrator": "イシバシヨウスケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0057.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0057EN"
+  },
+  {
+    "no": "BT03/0058EN",
+    "name": "Secret Arts, Dance of the Guardian Swords",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0058EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Ninja Arts",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 4 gauge]\n■ You may only cast this card when an opponent's monster attacks you, and if you have a 《Weapon》 equipped.\n■[Counter]Destroy all monsters on your opponent's field.",
+      "Flavor Text": "Wide slashes! Lots of bodies falling over! That is the true beauty of the orients.",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0058.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0058EN"
+  },
+  {
+    "no": "BT03/0059EN",
+    "name": "Ninja Arts, Snake Gaze",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0059EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Spell / Ninja Arts",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 1 life]\n■[Counter] [Rest] a monster on your opponent's field.",
+      "Flavor Text": "Rest there…... you'll be at peace soon.",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0059.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0059EN"
+  },
+  {
+    "no": "BT03/0060EN",
+    "name": "Dark Ninja Technique, Poison Mist Formation",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0060EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Ninja Arts",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "[Set] (This card remains on the field.)\n■[Cast Cost] [Pay 2 gauge]\n■ At the beginning of your main phase, deal 1 damage to your opponent.",
+      "Flavor Text": "Nice air, isn't it? I have been breathing it since young, as part of my training.",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0060.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0060EN"
+  },
+  {
+    "no": "BT03/0061EN",
+    "name": "Final Showdown on the Great Gojo Bridge",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0061EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Ninja Arts / Terrain",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "[Set] (This card remains on the field.)\n■[Cast Cost] [Pay 1 gauge]\n■ Monsters on the left and right cannot be attacked by both players or their monsters.",
+      "Flavor Text": "As a side note, \"small but deadly\" is a beautiful thing in the east.",
+      "Illustrator": "GOD TAIL"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0061.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0061EN"
+  },
+  {
+    "no": "BT03/0062EN",
+    "name": "Tosa Hound, Cobalt",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0062EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge & Put a card from your drop zone with \"Cobalt\" in its card name into this monster's soul]\n[Penetrate] [Soulguard]",
+      "Flavor Text": "Feel the wrath of the Cobalt Clan! Bow wow!",
+      "Illustrator": "イトウヨウイチ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0062.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0062EN"
+  },
+  {
+    "no": "BT03/0063EN",
+    "name": "Thunder Spartis",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0063EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Demonic Beast",
+      "Size": "2",
+      "Defense": "9000",
+      "Critical": "2",
+      "Power": "8000",
+      "Ability/Effect": "[Lifelink 2]",
+      "Flavor Text": "The terrors and despair of dungeons manifests in that manner.",
+      "Illustrator": "津島直人"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0063.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0063EN"
+  },
+  {
+    "no": "BT03/0064EN",
+    "name": "One-eyed Demon Lord, Keith Wanaid",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0064EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Demon Lord",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■ When this card is destroyed, if this card is on the left or right, you may discard a 《Dungeon Enemy》 from your hand. If you do, this card remains on the field.\n[Penetrate] [Lifelink 2]",
+      "Flavor Text": "",
+      "Illustrator": "添田一平"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0064.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0064EN"
+  },
+  {
+    "no": "BT03/0065EN",
+    "name": "Big Surprise Pandora",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0065EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■ When this monster is destroyed, play \"Rock-Paper-Scissors\" with your opponent only once! Deal 1 damage to the player who does not win! (In other words, if it is a draw, both players will be dealt 1 damage.)",
+      "Flavor Text": "Hey mister, there's something wonderful inside～",
+      "Illustrator": "イトウヨウイチ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0065.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0065EN"
+  },
+  {
+    "no": "BT03/0066EN",
+    "name": "Cecilia's Spell Disarm",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0066EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Destruction",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 gauge]\n■ Destroy a spell or item on the field.",
+      "Flavor Text": "Magic Deity of Knowledge, Cecilia.\nThat knowledge has been known to cleanse anything.",
+      "Illustrator": "日暮央"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0066.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0066EN"
+  },
+  {
+    "no": "BT03/0067EN",
+    "name": "Dangerous Fuse",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0067EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Draw / Trap",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■ Look at the top two cards of your deck, reveal one card to your opponent. Return the cards face down, shuffle them, and your opponent picks a card at random from the two cards. If the card chosen by your opponent has the same card name as the card revealed with this effect, put the two cards into your hand. If it is not, put the two cards into your gauge. You may only cast \"Dangerous Fuse\" once per turn..",
+      "Flavor Text": "Either way, Kabooom-♪",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0067.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0067EN"
+  },
+  {
+    "no": "BT03/0068EN",
+    "name": "Divine Protection of Shalsana",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0068EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Defense",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 1 gauge]\n■ You may cast this during an attack on your opponent's turn.\n■[Counter]Nullify the attack and you gain 1 life.",
+      "Flavor Text": "Goddess of Light, Shalsana.\nProtect us with your divine shield of light.",
+      "Illustrator": "日暮央"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0068.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0068EN"
+  },
+  {
+    "no": "BT03/0069EN",
+    "name": "Demon Lord's Dungeon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0069EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Demon Lord",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "[Set] (This card remains on the field.)\n■ You may only cast this card if you have a 《Demon Lord》 on your field.\n■ At the beginning of your turn, you may pay the [Call Cost] and call a size 1 or less 《Dungeon Enemy》 from your drop zone.",
+      "Flavor Text": "Come forth, adventurers. If you think that you can conquer my dungeon! Wah ha ha ha ha ha!......yes, it's actually so entertaining, you won't be able to stop after being Demon Lord for a day.",
+      "Illustrator": "真時未砂"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0069.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0069EN"
+  },
+  {
+    "no": "BT03/0070EN",
+    "name": "Dragon Vanquishing Sword, Dragonslayer",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0070EN",
+      "Card Type": "Item",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Weapon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "3",
+      "Power": "4000",
+      "Ability/Effect": "■[Equip Cost] [Pay 2 gauge]\n■ When this card attacks a card with \"Dragon\" attribute, for this turn, this card gets power+4000. (This monster is strong when attacking Armordragons!)",
+      "Flavor Text": "Dragonslayer... \"Vanquisher of Dragons\"\"",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0070.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0070EN"
+  },
+  {
+    "no": "BT03/0071EN",
+    "name": "Dominion Rod",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0071EN",
+      "Card Type": "Item",
+      "World": "Dungeon World",
+      "Attribute": "Demon Lord / Staff / Weapon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "■[Equip Cost] [Pay 1 gauge]\n■ All 《Dungeon Enemy》 on your field get power+1000, defense+1000.",
+      "Flavor Text": "With this, you can be a Demon Lord too! 1 gauge for a limited time only!",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0071.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0071EN"
+  },
+  {
+    "no": "BT03/0072EN",
+    "name": "Actor Knights High Priest",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0072EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Tarot",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "0",
+      "Power": "1000",
+      "Ability/Effect": "■ When you call a 《Tarot》 monster other than \"Actor Knights High Priest\", you gain 1 life. This ability can only be used once per turn.",
+      "Flavor Text": "People often refer to those with no confidence in themselves as fools.",
+      "Illustrator": "はやかわ村長"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0072.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0072EN"
+  },
+  {
+    "no": "BT03/0073EN",
+    "name": "Actor Knights Hanged Man",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0073EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Tarot",
+      "Size": "0",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]",
+      "Flavor Text": "I always assumed the fault was with others. Turns out I was wrong.",
+      "Illustrator": "ぴよ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0073.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0073EN"
+  },
+  {
+    "no": "BT03/0074EN",
+    "name": "Justice Hammer",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0074EN",
+      "Card Type": "Spell",
+      "World": "Generic",
+      "Attribute": "Tarot / Magic Power",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 4 gauge]\n■ You may choose not to pay the [Cast Cost] of this card if you have 2 or more 《Tarot》 on the field.\n■ Destroy a card on the field!!",
+      "Flavor Text": "When all else fails, boom!",
+      "Illustrator": "あんべよしろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0074.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0074EN"
+  },
+  {
+    "no": "BT03/0075EN",
+    "name": "Bardiche Drake",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0075EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Golden Dragon",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "",
+      "Flavor Text": "Attacking is the key to battle. Defense should be kept to a bare minimum.",
+      "Illustrator": "猫えモン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0075.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0075EN"
+  },
+  {
+    "no": "BT03/0076EN",
+    "name": "Shadow Shamshir Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0076EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / White Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "7000",
+      "Ability/Effect": "",
+      "Flavor Text": "Let's celebrate your demise along with the approaching twilight.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0076.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0076EN"
+  },
+  {
+    "no": "BT03/0077EN",
+    "name": "Dragon Knight, Kagekiyo",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0077EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■ If this card would be destroyed, you may put this card into the gauge instead of putting it into the drop zone.",
+      "Flavor Text": "Let's just end the enmity and hatred right here.",
+      "Illustrator": "士基軽太"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0077.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0077EN"
+  },
+  {
+    "no": "BT03/0078EN",
+    "name": "Aroi Lance Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0078EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Black Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "4000",
+      "Ability/Effect": "",
+      "Flavor Text": "Spear and shield made of super alloy. Unrivaled in both offense and defense.",
+      "Illustrator": "douzen"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0078.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0078EN"
+  },
+  {
+    "no": "BT03/0079EN",
+    "name": "Blade Chakram Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0079EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Blue Dragon",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "6000",
+      "Ability/Effect": "",
+      "Flavor Text": "The seasoned user seems to waltz right into the battlefield.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0079.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0079EN"
+  },
+  {
+    "no": "BT03/0080EN",
+    "name": "Thunder Knights, Broadsword Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0080EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Blue Dragon",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■ This card cannot be called to the center.",
+      "Flavor Text": "Latest and oldest technology. Only those with both are allowed in the Knights.",
+      "Illustrator": "村瀬倫太郎"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0080.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0080EN"
+  },
+  {
+    "no": "BT03/0081EN",
+    "name": "Dragon Knight, Saitou",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0081EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight / Shinsengumi",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "1",
+      "Power": "5000",
+      "Ability/Effect": "",
+      "Flavor Text": "What's important comes after the slash. There are other customers waiting after all.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0081.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0081EN"
+  },
+  {
+    "no": "BT03/0082EN",
+    "name": "Thunder Knights, Main-gauche Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0082EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "■ If you have another card with \"Thunder Knights\" in its card name on your field, this card gets [Move].",
+      "Flavor Text": "Finishing off the enemy is not a shortcut to success.",
+      "Illustrator": "Pukkunn"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0082.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0082EN"
+  },
+  {
+    "no": "BT03/0083EN",
+    "name": "Thunder Knights, Iron-fist Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0083EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■ If you have another card with \"Thunder Knights\" in its card name on the field, this card gets [Move].",
+      "Flavor Text": "Limitless offense and defense. Mobility is the speed of decisiveness.",
+      "Illustrator": "猫えモン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0083.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0083EN"
+  },
+  {
+    "no": "BT03/0084EN",
+    "name": "Bucket Arm Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0084EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■ When this card enters the field, you may choose up to two cards from your opponent's drop zone, and put them on the bottom of your opponent's deck in any order. (Advice! Use this to foil combos which require a number of certain cards in the drop zone!)",
+      "Flavor Text": "It's been a while since I forgot the original intended purpose.",
+      "Illustrator": "夕霧"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0084.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0084EN"
+  },
+  {
+    "no": "BT03/0085EN",
+    "name": "Dragon Knight, Nagakura",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0085EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight / Shinsengumi",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■ If another 《Shinsengumi》 is on your field, this card gets power+2000, defense+2000!",
+      "Flavor Text": "He who lives the longest, wins.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0085.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0085EN"
+  },
+  {
+    "no": "BT03/0086EN",
+    "name": "Thunder Knights, Brass-shield Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0086EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Blue Dragon",
+      "Size": "1",
+      "Defense": "6000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "",
+      "Flavor Text": "Purgatory Knights, the heroes who saved the world hundreds of years ago. The Thunder Knights were formed to honor that spirit.",
+      "Illustrator": "久坂宗次"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0086.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0086EN"
+  },
+  {
+    "no": "BT03/0087EN",
+    "name": "Leather Buckler Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0087EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "1000",
+      "Ability/Effect": "",
+      "Flavor Text": "Steel and leather have their own unique characteristics.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0087.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0087EN"
+  },
+  {
+    "no": "BT03/0088EN",
+    "name": "Dragogenius",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0088EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 gauge]\n■ You may only cast this card if you have 5 life or less.\n■ Draw two cards. \"Dragogenius\" may only be cast once per turn.",
+      "Flavor Text": "Different logic, different cultures. Overcome that, and new ideas shall spring forth.",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0088.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0088EN"
+  },
+  {
+    "no": "BT03/0089EN",
+    "name": "Magical Fighter, Seijuro Mado",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0089EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard / Fire Power",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "",
+      "Flavor Text": "Spirit is the key to magic powers!",
+      "Illustrator": "ぴよ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0089.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0089EN"
+  },
+  {
+    "no": "BT03/0090EN",
+    "name": "Dragowizard, Rainbow Horn",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0090EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "",
+      "Flavor Text": "Transfer students from the world of dragons to the world of magic. They are the Dragowizards.",
+      "Illustrator": "長崎裕子"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0090.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0090EN"
+  },
+  {
+    "no": "BT03/0091EN",
+    "name": "Todo of the Unseen Hands",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0091EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard / Magic Power",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■[Counter][Act]\"Energy Press\" During an attack on your opponent's turn, you may pay 2 gauge. If you do, nullify that attack if it is not a link attack.",
+      "Flavor Text": "Secret Arts, Remote Grasp! My magic powers originate from my muscles.",
+      "Illustrator": "ぴよ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0091.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0091EN"
+  },
+  {
+    "no": "BT03/0092EN",
+    "name": "Bye Bye Later!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0092EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Magic Power",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■ Put a size 2 or less monster from the field into the gauge! (Your monster goes to your gauge, and your opponent's monster goes to your opponent's gauge!)",
+      "Flavor Text": "A star, no, he became a gauge…",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0092.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0092EN"
+  },
+  {
+    "no": "BT03/0093EN",
+    "name": "Aftermath, Gagaku",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0093EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Skull Warrior",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "7000",
+      "Ability/Effect": "■ At end of turn, destroy this card.",
+      "Flavor Text": "Aftermath…...after the battle, what is left of the surroundings.",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0093.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0093EN"
+  },
+  {
+    "no": "BT03/0094EN",
+    "name": "Fire Streak Ninja, Gokuen",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0094EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■[Counter][Act]\"Flame Barrier\" You may discard a 《Ninja》 from your hand. If you do, for this turn, this card gets defense+3000.",
+      "Flavor Text": "Surviving is my job!",
+      "Illustrator": "GOD TAIL"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0094.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0094EN"
+  },
+  {
+    "no": "BT03/0095EN",
+    "name": "Leaping Ninja, Sarutobi",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0095EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■[Act] You may pay 1 gauge and put this card into the drop zone. If you do, put one spell on the field into the drop zone.",
+      "Flavor Text": "You should try jumping sometimes. It's a great view!",
+      "Illustrator": "永田杏子（動画工房）"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0095.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0095EN"
+  },
+  {
+    "no": "BT03/0096EN",
+    "name": "Skull Golem, Mazubaha",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0096EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Construct",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "",
+      "Flavor Text": "Construct Monster. Something which is created.",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0096.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0096EN"
+  },
+  {
+    "no": "BT03/0097EN",
+    "name": "Doberman, Cobalt",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0097EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "",
+      "Flavor Text": "Tosa Hound Cobalt…...leave this to me",
+      "Illustrator": "イトウヨウイチ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0097.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0097EN"
+  },
+  {
+    "no": "BT03/0098EN",
+    "name": "Gummy Slime",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0098EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■ \"Stuck\" All opponent monsters on the field cannot [Move], or return to hand.",
+      "Flavor Text": "It's classified as a fruit despite the appearance. Seems to be edible.",
+      "Illustrator": "イトウヨウイチ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0098.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0098EN"
+  },
+  {
+    "no": "BT03/0099EN",
+    "name": "Scout, Criticizing Kirwa",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0099EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Thief / Team GM",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■ \"Back Slash\" When this card link attacks with another 《Adventurer》, put a card from the soul of your opponent's monster under attack into the drop zone.",
+      "Flavor Text": "The criticizing role of Team GM. Being able to criticize just makes his day.",
+      "Illustrator": "hippo"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0099.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0099EN"
+  },
+  {
+    "no": "BT03/0100EN",
+    "name": "Fate Skeleton",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0100EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Undead",
+      "Size": "0",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "",
+      "Flavor Text": "Those individual skeletons had their own stories.",
+      "Illustrator": "藤沢孝"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0100.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0100EN"
+  },
+  {
+    "no": "BT03/0101EN",
+    "name": "Staff of Monster Master, Alerta",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0101EN",
+      "Card Type": "Item",
+      "World": "Dungeon World",
+      "Attribute": "Staff",
+      "Size": "",
+      "Defense": "",
+      "Critical": "0",
+      "Power": "0",
+      "Ability/Effect": "■[Equip Cost] [Pay 2 gauge]\n■[Counter][Act]You may [Rest] this card. If you do, choose a 《Dungeon Enemy》 in battle, and for this battle, give it power+2000, defense+2000, and [Counterattack].",
+      "Flavor Text": "My underlings, let's have a big welcome for those ignorant fools!",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0101.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0101EN"
+  },
+  {
+    "no": "BT03/0102EN",
+    "name": "Actor Knights Justice",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0102EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Tarot",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "",
+      "Flavor Text": "Not everyone will believe in your sense of justice. That's why we need law and order.",
+      "Illustrator": "あんべよしろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0102.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0102EN"
+  },
+  {
+    "no": "BT03/0103EN",
+    "name": "Actor Knights Empress",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0103EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Tarot",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "",
+      "Flavor Text": "No conflict, greed or bias. A beautiful and balanced world. However, that was just an illusion created by the Empress.",
+      "Illustrator": "百鬼丸"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0103.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0103EN"
+  },
+  {
+    "no": "BT03/0104EN",
+    "name": "Emperor Shield",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0104EN",
+      "Card Type": "Spell",
+      "World": "Generic",
+      "Attribute": "Tarot / Magic Power",
+      "Size": "",
+      "Defense": "",
+      "Critical": "",
+      "Power": "",
+      "Ability/Effect": "■[Cast Cost] [Pay 5 gauge]\n■ If you have two or more 《Tarot》 on the field, you may choose not to pay the [Cast Cost] of this card.\n■ You may only cast this card when your opponent casts an impact.\n■[Counter]Nullify the impact cast by your opponent. (Gargantua Punisher!! cannot be nullified, so it will not work!)",
+      "Flavor Text": "Now both parties have nothing left, it all boils down to a fist fight!",
+      "Illustrator": "かにぱん"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bt_03_0104.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0104EN"
+  },
+  {
+    "no": "BT03/0105EN",
+    "name": "Armorknight Cerberus \"A\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "BT03/0105EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■[Act] If you have 5 life or less, you may put this card from the field into the soul of your 《Weapon》.\n■ If this card is in the soul of your 《Weapon》, that 《Weapon》 gets critical+2.\n■[Act]\"Roaring Charge!\" If this card is in the soul of your 《Weapon》, you may pay 3 gauge. If you do, for this turn, that 《Weapon》 gets critical+3.",
+      "Flavor Text": "",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT03%2F0105EN"
+  }
+]
