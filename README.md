@@ -53,3 +53,26 @@ Run `npm test`. Engine rules tests include 200 complete simulated fights with ca
 - [Official media kit](https://en.fc-buddyfight.com/business/media/)
 
 All card artwork, names, card designs and related properties belong to Bushiroad and their respective illustrators. This is an unofficial personal fan recreation, with no affiliation or endorsement. Original illustrations are displayed unchanged. Barlow Condensed is by Jeremy Tribby, licensed under the SIL Open Font License; license included in `dist/assets/OFL.txt`.
+
+## Online multiplayer
+
+The public source repository is https://github.com/AlbieTan/buddyfight-duel-simulator.
+
+Choose **Play with a friend**, enter a fighter name, and create a room. Copy its invite link to your friend. Both fighters choose one of TD01–TD05 and press **Ready to duel**. The first turn is selected by the server. Both players see their own side facing them. Guest identities and the last room are saved in the browser; use **Rejoin last room** after a refresh. Clearing browser data loses that guest seat. **Concede** ends a match; **Duel again** returns both players to deck selection and requires both to ready again.
+
+Supabase stores the authoritative match in `duel_rooms`. Its rows are inaccessible to browser roles. `duel_room_members` grants each signed-in guest read access only to their own membership. The `duel` Edge Function verifies the user token with Supabase Auth on every request, validates room membership and turn ownership, and runs the same rules used by computer matches. The gateway JWT check is disabled because authentication is performed inside the function, supporting the project's signing-key format.
+
+Every move includes a room version and an idempotency ID. Database writes use a compare-and-swap RPC, so simultaneous requests cannot overwrite one another. Realtime uses private, membership-authorized channels to send revision notifications; the browser then fetches its own filtered view. A five-second resync also handles missed notifications. Neither deck order, opponent hands, gauge identities, nor opponent hidden souls are sent to the client. Search choices are sorted to avoid exposing shuffled deck order.
+
+### Supabase setup for another deployment
+
+1. Create a dedicated Supabase project and enable **Anonymous sign-ins** in Authentication → Sign In / Providers. The game uses guest sign-in, without collecting email addresses.
+2. Apply the SQL migration under `supabase/migrations/`. It creates the two tables, room-write RPC, and Realtime authorization policy. No client may directly write authoritative match state.
+3. Set the project URL and **publishable** key in `dist/multiplayer-config.js`. These are public connection settings. Never put a secret key or service-role key in browser code, GitHub files, or that config.
+4. Run `npm ci` and `npm run build`. The build generates the browser client and the server rules bundle from the same source rules.
+5. Deploy the `duel` function with its `duel/index.ts`, `duel/deno.json`, and `_shared` dependencies. Keep `verify_jwt = false` as configured; the function's own Auth verification is mandatory.
+6. Serve `dist/` over HTTPS, then verify two separate browser identities can create/join, select decks, take turns, reconnect, and rematch. The automated tests run without a live Supabase account.
+
+The current project is **Random Games! / Buddyfight Simulator**, reference `cheufffmfxlyazytyjcy`. The checked-in configuration contains only its publishable client key. Supabase manages the server credentials used by the Edge Function; they are never included in the repository.
+
+Run `npm test` for rules, controller, privacy, authorization, idempotency, seat projection, and online-adapter checks. GitHub Actions runs tests and builds on pushes and pull requests. Multiplayer is not considered verified for play until the live guest sign-in and two-player checks succeed.

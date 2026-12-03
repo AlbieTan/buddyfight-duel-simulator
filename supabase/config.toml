@@ -1,0 +1,3 @@
+[functions.duel]
+verify_jwt = false
+# The function verifies the user token with Supabase Auth before every operation.

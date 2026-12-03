@@ -79,3 +79,7 @@ The deck viewer follows the current lobby selections or active fight recipes. Ea
 - Do keep original scans prominent and details readable in dialogs.
 - Don't count the separate flag and buddy inside the 50-card draw deck.
 - Don't reveal draw order or replace original artwork with generated art.
+
+## Multiplayer surfaces
+
+The title offers Play computer and Play with a friend. Online setup is a full page with a fighter name, Create room and Join room. Room setup pairs the two fighters, their buddy artwork, independent deck selectors and ready states. The invite link is a readonly field with Copy link. Once the server starts the duel, each player sees themselves on the lower mat; their friend is on the rotated upper mat. Keep the existing arena geometry and colors. Online status is quiet text; actions wait for server confirmation. Small screens stack entry forms and keep fighter previews side by side. Error text stays near the attempted action.
