@@ -8,24 +8,24 @@ Play online at https://buddyfight-duel-simulator.vercel.app/.
 
 Open `dist/index.html` in a browser, or run `npm start` and open http://127.0.0.1:4173. No dependency installation is needed. Save data stays in this browser's local storage. In restricted environments the server may need ordinary host network permission.
 
-Choose each side’s deck from the native selectors and preview its setup before starting. Resume saved duel loads the existing fight, including legacy saves. Select a hand card to inspect it. Charge & draw once, call monsters / equip / cast in Main, select field attackers and targets in Attack, then cast an impact or end the turn in Final. Multiple attackers make a link attack. Counter and Soulguard responses appear below your hand. Help and Decks are available in the top bar; the battle log opens from the arena tools.
+Choose each side’s deck from the native selectors and preview its setup before starting. Resume saved duel loads the existing fight, including legacy saves. Select a hand card to inspect it. Charge & draw once, call monsters / equip / cast in Main, select field attackers and targets in Attack, then cast an impact or end the turn in Final. Multiple attackers make a link attack. Counter and Soulguard responses appear below your hand. Help and Decks are available in the top bar; the latest three battle actions appear on the left without text truncation.
 
 ## Arena and deck viewer
 
-A matchup cover leads into a flat white, black, logo-red and blue arena with corner player HUDs, phase display, and a bottom hand dock. During a duel, only the logo remains from the page header. Click a hand card for immediate read-only details; close X to use its selected-card actions on the battlefield. The left phase rail is vertical, and the larger hand floats over the arena. Exit fight is on the right (online exit concedes; offline exit preserves the save). The user-supplied original-series logo and official card back are local, unchanged assets. The mat keeps gauge left, a raised center and lower side hexagons, actual flag/item and buddy below, and drop/deck right. The entire opponent mat rotates 180 degrees. Zones and piles are interactive; details and battle history open in dialogs.
+A matchup cover leads into a flat white, black, logo-red and blue arena with corner player HUDs, phase display, and a bottom hand dock. During a duel, only the logo remains from the page header. Click a hand card for immediate read-only details; continue playing directly while the non-modal details inspector is open. The left phase rail is vertical, and the larger hand floats over the arena. Exit fight is on the right (online exit concedes; offline exit preserves the save). The user-supplied original-series logo and official card back are local, unchanged assets. The mat keeps gauge left, a raised center and lower side hexagons, actual flag/item and buddy below, and drop/deck right. The entire opponent mat rotates 180 degrees. Zones and piles are interactive; details and battle history open in dialogs.
 
-Choose **Decks** or either deck pile to inspect the current lobby selections or active fight’s 52-card setups: a complete 50-card starting recipe plus a flag and buddy separated from the retail list. Copy counts, type totals, search, filters, and card details are available. Hidden draw order and identities of remaining hidden cards are never exposed. Dialogs pause the computer; closing them resumes it. Arrow keys switch deck tabs.
+Choose either deck pile to inspect the current lobby selections or active fight’s 52-card setups: a complete 50-card starting recipe plus a flag and buddy separated from the retail list. Copy counts, type totals, search, filters, and card details are available. Hidden draw order and identities of remaining hidden cards are never exposed. Dialogs pause the computer; closing them resumes it. Arrow keys switch deck tabs.
 
 Card motion follows stable identities; interrupted dialog transitions continue from their current presentation. Reduced motion skips movement. Contextual actions remain near the hand, including on mobile. Original scans remain unchanged.
 
-CSS loads in order: style.css, playmat.css, then authoritative arena.css overrides. The active board is dist/assets/arena-mat.svg; official-logo.png and official-cardback.png are stored locally. The 93 trial scans, including each world flag, are local files under dist/assets/trial-cards, downloaded unchanged from publisher card-detail image URLs. Legacy saved fights retain the older artwork references.
+CSS loads in order: style.css, playmat.css, arena.css, brand.css, duel.css, then builder.css. The active board is dist/assets/arena-mat.svg; official-logo.png and official-cardback.png are stored locally. The 130 trial scans, including each world flag, are local files under dist/assets/trial-cards, downloaded unchanged from publisher card-detail image URLs. Legacy saved fights retain the older artwork references.
 
 ## Scope and rules
 
 - Early opening rules: 10 life, 6 cards in hand, 2 gauge; first player skips the first normal draw and has one attack with no linking. Normal charge and draw is still allowed.
 - Buddy gift once per game; size limit 3; overcalls and explicit size-overflow choices; center protection; item attacks; link power and critical; deck-out loss.
 - Trial-card effects are implemented through dist/trial-engine.js, including effect choices, movement, Adventurer missions, and hidden Secret Swords. Printed effects and statistics are preserved in dist/trial-data.js.
-- Counter windows are provided during attacks. Free timing counters outside the supported response events, voluntary Soulguard on overcall, deck building, multiplayer, and the full card catalogue are not implemented.
+- Counter windows are provided during attacks. Free timing counters outside the supported response events, voluntary Soulguard on overcall and the full booster card catalogue are not implemented.
 - AI uses only its own hand, deck, and public field state. It does not inspect the player's hidden hand or gauge. It is an introductory opponent, not a competitive search engine.
 
 This remains a focused simulator; it does not implement every TCG timing window or claim complete rules coverage.
@@ -41,7 +41,7 @@ This remains a focused simulator; it does not implement every TCG timing window 
 - **TD06 · Dark Pulse** — buddy: Death Ruler, Abriel. [Publisher product](https://en.fc-buddyfight.com/products/td06/). [Quantity verification](https://buddyfight.fandom.com/wiki/Trial_Deck_6%3A_Dark_Pulse).
 - **TD07 · Tomorrow! Asmodai** — buddy: Let’s Play! Asmodai. [Publisher product](https://en.fc-buddyfight.com/products/td07/). [Quantity verification](https://buddyfighttheory.blogspot.com/2015/06/trial-decks.html).
 
-TD01–TD03 quantities come from official product recipes; TD04–TD05 quantities were verified against the linked Wiki lists. All 93 printing entries use publisher card-detail pages for card statistics, text, and image origins. Per-printing sources are recorded in artwork-sources.json.
+TD01–TD03 quantities come from official product recipes; TD04–TD05 quantities were verified against the linked Wiki lists. All 130 printing entries use publisher card-detail pages for card statistics, text, and image origins. Per-printing sources are recorded in artwork-sources.json.
 
 ## Theme and motion
 
@@ -89,3 +89,11 @@ The current project is **Random Games! / Buddyfight Simulator**, reference `cheu
 Run `npm test` for rules, controller, privacy, authorization, idempotency, seat projection, and online-adapter checks. GitHub Actions runs tests and builds on pushes and pull requests. Live verification passed on 3 December 2026: separate guest sessions, room creation/joining, independent deck selection, private card views, turn and stale-move rejection, private Realtime updates, reconnecting, concession, and rematches. Browser checks also covered a two-player attack and response. Run `node tools/verify-live-multiplayer.mjs` to repeat the live backend checks; this creates guest accounts and room records in the configured project.
 
 The detail viewer uses 123 larger original TCGplayer scans, matched by printing number via cached [TCGCSV metadata](https://tcgcsv.com/docs); source dimensions are still modest. The remaining seven retain their original publisher images. No generated card text or artificial reconstruction is used. Scans remain unchanged.
+
+## Browser-saved deck builder
+
+Choose **Build a deck** on the cover or **Decks** in the header. Copy a trial deck, name it, choose a flag and buddy, and add/remove cards using the catalogue or recipe controls. Search names, attributes and effect text; filter by world, type and trial set. Different printings are combined by name for copy limits. Drafts may be saved before they are legal; only valid saved decks appear in computer and multiplayer selectors. Both sides of a computer match can use saved decks.
+
+Draw decks require 50 or more cards, with a separate flag and monster buddy. The four-copy limit excludes the separate buddy; My Buddy! has its printed one-copy and fewer-than-four-buddies restrictions. This builder restricts recipes to cards playable with the chosen flag, even though the original rules permit off-world cards that cannot be played. Rules source: https://en.fc-buddyfight.com/wordpress/wp-content/uploads/BF_Rule_EN.pdf.
+
+Recipes and the current draft are stored under buddyfight-custom-decks-v1 and buddyfight-builder-draft-v1 in this browser. Storage failures are reported; clearing site data loses these saves. No accounts or cloud deck library are included in this stage. Active fights carry a recipe snapshot, so later edits do not change the fight or its rematch. For online play, the server validates a submitted recipe, locks it when play begins, shuffles authoritatively and keeps the opponent recipe and hidden cards private. The room stores only the selected match recipes, not the player’s saved library.

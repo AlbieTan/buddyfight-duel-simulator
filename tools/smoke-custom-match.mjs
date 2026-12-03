@@ -1,0 +1,12 @@
+// Opt-in integration check: creates two disposable guest seats and one finished room.
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';import {createRequire} from 'node:module';import {createClient} from '@supabase/supabase-js';
+if(process.env.RUN_LIVE_TESTS!=='1')throw Error('Set RUN_LIVE_TESTS=1 to create a live test match.');
+const config={window:{}};vm.runInNewContext(fs.readFileSync('dist/multiplayer-config.js','utf8'),config);const {url,publishableKey}=config.window.BUDDYFIGHT_ONLINE;
+const require=createRequire(import.meta.url),{DECKS}=require('../dist/cards.js');
+const seats=await Promise.all(['A','B'].map(async name=>{const client=createClient(url,publishableKey,{auth:{persistSession:false,autoRefreshToken:false}}),r=await client.auth.signInAnonymously();if(r.error)throw r.error;return {name,token:r.data.session.access_token};}));
+async function request(seat,body){const r=await fetch(url+'/functions/v1/duel',{method:'POST',headers:{apikey:publishableKey,Authorization:'Bearer '+seat.token,'Content-Type':'application/json'},body:JSON.stringify(body)}),data=await r.json();if(!r.ok)throw Error(data.error);return data;}
+const recipe={...structuredClone(DECKS.td03),id:'custom-smoke',name:'Custom deck integration check'};
+let a=await request(seats[0],{action:'create',name:'Deckbuilder check A',deck:recipe}),b=await request(seats[1],{action:'join',name:'Deckbuilder check B',room:a.id});
+const room=a.id;let version=b.version;
+async function command(seat,method,args=[]){const v=await request(seats[seat],{action:'command',room,command:{id:crypto.randomUUID(),version,method,args}});version=v.version;return v;}
+try{const bad=structuredClone(recipe);bad.recipe[0].count=99;await assert.rejects(()=>command(1,'deck',[bad]),/whole numbers/);await command(0,'ready',[true]);b=await command(1,'ready',[true]);a=await request(seats[0],{action:'view',room});assert.ok(a.game.players[0].deckDefinition.recipe.length);assert.equal(b.game.players[1].deckDefinition.recipe,undefined);assert.ok(b.game.players[1].hand.every(c=>c.id===null));assert.ok(a.game.players.every(p=>p.deck.every(c=>c.id===null)));const active=a.game.active===0?0:1;await command(active,'charge',[null]);await command(0,'resign');console.log(JSON.stringify({room,status:'passed',checks:['custom recipe persisted','invalid quantities rejected','two seats ready','hidden recipe and card privacy','authoritative charge','finished match']}));}catch(e){try{await command(0,'resign');}catch{}throw e;}

@@ -1,4 +1,4 @@
-import {Duel,C,DECKS} from './rules.mjs';
+import {Duel,C,DECKS,DeckRules} from './rules.mjs';
 export {Duel,C,DECKS};
 const clone=value=>JSON.parse(JSON.stringify(value));
 const integer=(n,min=0,max=Number.MAX_SAFE_INTEGER)=>Number.isSafeInteger(n)&&n>=min&&n<=max;
@@ -6,7 +6,7 @@ const check=(test,message,status=400)=>{if(!test){const e=new Error(message);e.s
 export function cleanName(value){return String(value||'Fighter').replace(/[\u0000-\u001f\u007f]/g,'').trim().slice(0,24)||'Fighter';}
 export function secureRandom(){const n=new Uint32Array(1);crypto.getRandomValues(n);return n[0]/4294967296;}
 export function newRoom(user,id,name,deck='td01'){
- check(DECKS[deck],'Choose an available trial deck.');return {id,host_id:user,guest_id:null,host_name:cleanName(name),guest_name:'Friend',host_deck:deck,guest_deck:'td03',host_ready:false,guest_ready:false,status:'waiting',version:0,state:null,operations:[],created_at:new Date().toISOString()};
+ const definition=DeckRules.resolve(deck);return {id,host_id:user,guest_id:null,host_name:cleanName(name),guest_name:'Friend',host_deck:definition.custom?definition.base:deck,host_recipe:definition.custom?definition:null,guest_recipe:null,guest_deck:'td03',host_ready:false,guest_ready:false,status:'waiting',version:0,state:null,operations:[],created_at:new Date().toISOString()};
 }
 export function seatOf(room,user){if(room.host_id===user)return 0;if(room.guest_id===user)return 1;return -1;}
 export function joinRoom(room,user,name){const next=clone(room);check(next.status==='waiting'||seatOf(next,user)>=0,'This room has already started.',409);if(seatOf(next,user)>=0)return next;check(!next.guest_id,'This room already has two players.',409);next.guest_id=user;next.guest_name=cleanName(name);next.guest_ready=false;return next;}
@@ -15,8 +15,8 @@ function mapOwners(value,seat){if(!value||typeof value!=='object')return value;c
 export function applyCommand(room,user,command,random=secureRandom){
  const seat=seatOf(room,user);check(seat>=0,'You do not have a seat in this room.',403);check(command&&typeof command==='object','Invalid command.');check(typeof command.id==='string'&&/^[0-9a-f-]{36}$/i.test(command.id),'Invalid command ID.');if((room.operations||[]).includes(command.id))return {room:clone(room),duplicate:true};check(integer(command.version)&&command.version===room.version,'The match changed. Refreshing the latest position.',409);
  const next=clone(room),method=command.method,args=Array.isArray(command.args)?clone(command.args):[];check(args.length<=4,'Invalid command arguments.');
- if(method==='deck'){check(next.status==='waiting','Decks are locked once the duel starts.',409);check(DECKS[args[0]],'Choose an available trial deck.');next[seat?'guest_deck':'host_deck']=args[0];next[seat?'guest_ready':'host_ready']=false;
- }else if(method==='ready'){check(next.status==='waiting','The duel has already started.',409);check(typeof args[0]==='boolean','Invalid ready state.');next[seat?'guest_ready':'host_ready']=args[0];if(next.host_ready&&next.guest_ready&&next.guest_id){const g=new Duel({decks:[next.host_deck,next.guest_deck],first:random()<.5?0:1,random});g.p(0).name=next.host_name;g.p(1).name=next.guest_name;next.state=g.toJSON();next.status='playing';}
+ if(method==='deck'){check(next.status==='waiting','Decks are locked once the duel starts.',409);const definition=DeckRules.resolve(args[0]);next[seat?'guest_deck':'host_deck']=definition.custom?definition.base:args[0];next[seat?'guest_recipe':'host_recipe']=definition.custom?definition:null;next[seat?'guest_ready':'host_ready']=false;
+ }else if(method==='ready'){check(next.status==='waiting','The duel has already started.',409);check(typeof args[0]==='boolean','Invalid ready state.');next[seat?'guest_ready':'host_ready']=args[0];if(next.host_ready&&next.guest_ready&&next.guest_id){const g=new Duel({decks:[next.host_recipe||next.host_deck,next.guest_recipe||next.guest_deck],first:random()<.5?0:1,random});g.p(0).name=next.host_name;g.p(1).name=next.guest_name;next.state=g.toJSON();next.status='playing';}
  }else if(method==='rematch'){check(next.status==='finished','Finish the duel before requesting a rematch.');next.status='waiting';next.state=null;next.host_ready=false;next.guest_ready=false;
  }else if(method==='resign'){check(next.status==='playing','There is no active duel.');const g=Duel.restore(next.state);g.winner=1-seat;g.pending=null;g.queue=[];g.say(g.p(seat).name+' conceded.');next.state=g.toJSON();next.status='finished';
  }else{
@@ -44,10 +44,11 @@ export function applyCommand(room,user,command,random=secureRandom){
  next.version=room.version+1;next.operations=[...(room.operations||[]),command.id].slice(-64);return {room:next,duplicate:false};
 }
 const hidden=()=>({id:null,uid:null,rest:false,souls:[],hidden:true});
+function publicDeck(d){return {id:d.id,name:d.name,world:d.world,flag:d.flag,buddy:d.buddy,custom:!!d.custom,code:d.custom?'Saved':d.code};}
 export function projectRoom(room,user){
- const seat=seatOf(room,user);check(seat>=0,'You do not have access to this room.',403);const result={id:room.id,version:room.version,status:room.status,seat,host:seat===0,players:[{name:room.host_name,deck:room.host_deck,ready:room.host_ready,joined:true},{name:room.guest_name,deck:room.guest_deck,ready:room.guest_ready,joined:!!room.guest_id}].map((_,i,a)=>a[seat?1-i:i]),game:null,choices:{spells:{},evolutions:{}}};
+ const seat=seatOf(room,user);check(seat>=0,'You do not have access to this room.',403);const result={id:room.id,version:room.version,status:room.status,seat,host:seat===0,players:[{name:room.host_name,deck:room.host_deck,selection:room.host_recipe?.id||room.host_deck,deckInfo:publicDeck(room.host_recipe||DECKS[room.host_deck]),ready:room.host_ready,joined:true},{name:room.guest_name,deck:room.guest_deck,selection:room.guest_recipe?.id||room.guest_deck,deckInfo:publicDeck(room.guest_recipe||DECKS[room.guest_deck]),ready:room.guest_ready,joined:!!room.guest_id}].map((_,i,a)=>a[seat?1-i:i]),game:null,choices:{spells:{},evolutions:{}}};
  if(!room.state)return result;const g=Duel.restore(room.state),state=clone(room.state),own=g.p(seat),opponent=1-seat;
- state.players=[state.players[seat],state.players[opponent]];for(let i=0;i<2;i++){const p=state.players[i];p.deck=p.deck.map(hidden);p.gauge=p.gauge.map(hidden);if(i===1)p.hand=p.hand.map(hidden);p.field=p.field.map(c=>c?{...c,souls:c.souls.map(hidden)}:null);if(p.item)p.item.souls=p.item.souls.map(hidden);if(i===1)for(const set of p.sets||[]){set.souls=set.souls.map(hidden);delete set.searchChoice;}}
+ state.players=[state.players[seat],state.players[opponent]];for(let i=0;i<2;i++){const p=state.players[i];if(i===1&&p.deckDefinition)p.deckDefinition=publicDeck(p.deckDefinition);p.deck=p.deck.map(hidden);p.gauge=p.gauge.map(hidden);if(i===1)p.hand=p.hand.map(hidden);p.field=p.field.map(c=>c?{...c,souls:c.souls.map(hidden)}:null);if(p.item)p.item.souls=p.item.souls.map(hidden);if(i===1)for(const set of p.sets||[]){set.souls=set.souls.map(hidden);delete set.searchChoice;}}
  state.active=seat?1-state.active:state.active;state.first=seat?1-state.first:state.first;if(state.winner!==null&&state.winner!==-1)state.winner=seat?1-state.winner:state.winner;state.pending=mapOwners(state.pending,seat);if(state.pending?.owner===1&&state.pending.options)state.pending.options=[];state.queue=[];delete state.nextUid;state.online=true;
  // Only legal, owner-visible choices are projected. Neither deck order is transmitted.
  for(const c of own.hand){const legal=g.canSpell(c.uid,seat);result.choices.spells[c.uid]={legal,options:legal?mapOwners(g.spellOptions(c.uid,seat),seat).sort((a,b)=>String(a.key).localeCompare(String(b.key))):[]};}
