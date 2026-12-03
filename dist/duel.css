@@ -20,3 +20,17 @@ body.in-duel{overflow:hidden}.in-duel #app,.in-duel .game-layout.simulator-layou
 
 /* The floating hand must not intercept controls in the surrounding arena. */
 .in-duel .hand{pointer-events:none}.in-duel .hand-card{pointer-events:auto}
+
+/* Shorter hand lane returns space to the mat; raised cards overlap it. */
+.in-duel .battle-stage .mat{bottom:124px}.in-duel .player-hud.you{bottom:146px}
+.in-duel .hand{height:127.4px;padding-top:0;overflow:visible}.in-duel .hand-card{flex-basis:102.6px}.in-duel .hand-card img{height:135px}
+.in-duel .hand-card:hover:not(:disabled),.in-duel .hand-card.chosen{transform:translateY(-16px) rotate(0deg) rotateX(0deg) scale(1.1111)}
+.in-duel .hand-card:active:not(:disabled){transform:translateY(-16px) scale(1.0778);transition:none}
+.in-duel .arena-tools{bottom:48px}.in-duel .arena-tools .exit-fight{order:0}.in-duel .hand-count{flex:0 0 100%;font:600 12px 'Segoe UI',sans-serif;margin:0 0 3px;text-align:right}.in-duel .hand-count span{color:#565b60}
+.in-duel .recent-log{position:absolute;left:14px;top:390px;bottom:36px;width:88px;max-height:245px;padding:9px 8px;background:#fff;border:1px solid #d5d5d5;border-radius:5px;overflow:hidden}.in-duel .recent-log h2{font:600 11px 'Segoe UI',sans-serif;margin:0 0 9px}.in-duel .recent-log ol{list-style:none;padding:0;margin:0;display:grid;gap:9px}.in-duel .recent-log li{font-size:10px;line-height:1.4;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.in-duel .recent-log li span{display:block;color:#565b60;font-size:9px;margin-bottom:2px}
+.in-duel .hand:has(.hand-card:nth-child(n+9)){overflow-x:auto;overflow-y:hidden;height:177.4px;margin-top:-50px;padding-top:40px}
+@media(min-height:900px) and (min-width:900px){.in-duel .battle-stage .mat{bottom:142px}.in-duel .hand{height:147px}.in-duel .hand-card{flex-basis:122.4px}.in-duel .hand-card img{height:162px}.in-duel .player-hud.you{bottom:165px}.in-duel .arena-tools{bottom:58px}.in-duel .hand:has(.hand-card:nth-child(n+9)){height:197px}}
+@media(max-width:900px) and (min-width:601px){.in-duel .battle-stage .mat{bottom:115px}.in-duel .hand{height:115.5px}.in-duel .hand-card{flex-basis:93.6px}.in-duel .hand-card img{height:125.1px}.in-duel .recent-log{width:80px}.in-duel .hand:has(.hand-card:nth-child(n+9)){height:165.5px}}
+@media(max-width:600px){.in-duel .battle-stage .mat{bottom:107px}.in-duel .hand{height:98.7px;padding-top:0}.in-duel .hand-card{flex-basis:79.2px}.in-duel .hand-card img{height:107.1px}.in-duel .arena-tools{bottom:76px;left:60px;right:8px;flex-direction:row}.in-duel .arena-tools .exit-fight{order:0}.in-duel .hand-count{font-size:10px;margin-bottom:0}.in-duel .recent-log{left:5px;top:320px;bottom:118px;width:45px;padding:6px 4px}.in-duel .recent-log h2{font-size:8px;margin-bottom:6px}.in-duel .recent-log li{font-size:8px;-webkit-line-clamp:5}.in-duel .recent-log li span{font-size:7px}.in-duel .recent-log ol{gap:7px}.in-duel .hand:has(.hand-card:nth-child(n+5)){overflow-x:auto;overflow-y:hidden;height:148.7px;margin-top:-50px;padding-top:30px}}
+
+@media(max-width:600px){.in-duel .player-hud.you{bottom:auto}.in-duel .arena-tools{top:75px;bottom:auto;left:92px;right:8px;flex-wrap:nowrap;align-items:center;z-index:6}.in-duel .hand-count{flex:1;margin:0;text-align:left;font-size:9px}.in-duel .arena-tools .exit-fight{font-size:9px;min-height:25px}.in-duel .arena-tools button{padding-inline:5px}}
