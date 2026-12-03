@@ -33,7 +33,7 @@ export function applyCommand(room,user,command,random=secureRandom){
  case 'soulguard':check(typeof args[0]==='boolean','Choose whether to use Soulguard.');g.soulguard(args[0]);break;
  case 'evolve':slot(args[0]);check(C[args[1]],'Choose an available evolution.');g.evolve(args[0],args[1]);break;
  case 'raid':slot(args[0]);slot(args[1]);g.raid(args[0],args[1]);break;
- case 'ability':check(integer(args[0],0,100),'Choose a field card.');check(['gunrod','bypass','absorb','fullfire','shadowflash','volcanic','stradivarius','nightWild','danceroom','dragonSeal'].includes(args[1]),'Unknown monster ability.');g.ability(args[0],args[1],flipKey(args[2],seat));break;
+ case 'ability':check(integer(args[0],0,100),'Choose a field card.');check(['gunrod','bypass','absorb','fullfire','shadowflash','volcanic','stradivarius','nightWild','danceroom','dragonSeal','auraBoost','infernoShoot','surpriseAttack','buntline','kanonenvogel','fireWand'].includes(args[1]),'Unknown monster ability.');g.ability(args[0],args[1],flipKey(args[2],seat));break;
  case 'choose':check(typeof args[0]==='string'&&args[0].length<=40,'Choose an available option.');g.choose(flipKey(args[0],seat));break;
  case 'decline':g.decline();break;
  case 'secret':uid(args[0]);g.secret(args[0]);break;

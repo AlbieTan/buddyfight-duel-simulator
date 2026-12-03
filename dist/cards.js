@@ -21,7 +21,8 @@ const C={
 };
 const {cards:trialCards,decks:DECKS}=typeof module!=='undefined'?require('./trial-data.js'):root.BuddyTrials;
 const bt01=typeof module!=='undefined'?require('./bt01-data.js'):root.BuddyBT01;
-Object.assign(C,trialCards,bt01.cards);
+const season=typeof module!=='undefined'?require('./season-data.js'):root.BuddySeason;
+Object.assign(C,trialCards,bt01.cards,season.cards);
 const makeDeck=(kind)=>{if(DECKS[kind])return DECKS[kind].recipe.flatMap(r=>Array(r.count).fill(r.id));const ids=['drum','jamadhar','extreme','rapier','dagger','bronze','green','blue','charge','heal','grimoire','sword','impact'];return ids.flatMap(id=>Array(id==='heal'?2:4).fill(kind==='jack'?(id==='drum'?'jack':id==='extreme'?'storm':id):id));};
 Object.entries(C).forEach(([id,c])=>{c.id=id;c.source??=wiki+c.page;c.image??='assets/'+id+'.png';});
 const api={C,makeDeck,DECKS}; if(typeof module!=='undefined')module.exports=api;root.BuddyCards=api;

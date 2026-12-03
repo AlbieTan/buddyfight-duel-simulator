@@ -1,0 +1,902 @@
+[
+  {
+    "no": "CP01/0001EN",
+    "name": "Purgatory Knights, Death Sickle Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0001EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / White Dragon",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "2",
+      "Power": "9000",
+      "Ability/Effect": "■[CallCost] Pay 2 gauge.\n\n[Double Attack] (Once per turn, this card may [Stand] after it attacks.)",
+      "Flavor Text": "Demios… I am off to challenge them.",
+      "Illustrator": "萩谷薫"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0001EN"
+  },
+  {
+    "no": "CP01/0002EN",
+    "name": "Dragon Knight, Geronimo",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0002EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "2",
+      "Power": "1000",
+      "Ability/Effect": "■[CallCost] Pay 3 gauge. & Put the top card of your deck into this card's soul.\n\n■This card gets power+1000 for each 《Dragon Knight》 in your drop zone.\n\n[Double Attack] [Soulguard]",
+      "Flavor Text": "To achieve the goal, and appease the soul.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0002EN"
+  },
+  {
+    "no": "CP01/0003EN",
+    "name": "Jackknife \"Aggressor\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0003EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "4",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost] Pay 1 gauge. & Put this card on top of a monster on your field with \"Jackknife\" in its card name.\n\n[Soulguard] (If this card would leave the field, you may discard one soul to prevent it.)",
+      "Flavor Text": "Don't force me to reveal my true powers.",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0003EN"
+  },
+  {
+    "no": "CP01/0004EN",
+    "name": "Thunder Knights, Halberd Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0004EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] Pay 1 gauge.\n\n[Move] （At the beginning of each player's attack phase, if this card is on the field, you may move this card to an open monster area.)",
+      "Flavor Text": "Fast as the wind, brave as thunder! We are the Thunder Knights!",
+      "Illustrator": "タカヤマトシアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0004EN"
+  },
+  {
+    "no": "CP01/0005EN",
+    "name": "Dragon Knight, Nobunaga",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0005EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "4",
+      "Power": "4000",
+      "Ability/Effect": "■[Call Cost] Pay 1 gauge.",
+      "Flavor Text": "It is inevitable.",
+      "Illustrator": "douzen"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0005EN"
+  },
+  {
+    "no": "CP01/0006EN",
+    "name": "Dragon Strike Arts, Dragonic Kaiser Nova",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0006EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Red Dragon / Fire Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] Pay 4 gauge.\n\n■ Destroy all size 2 or less monsters on your opponent's field, and deal 2 damage to your opponent!",
+      "Flavor Text": "Do not back down, and your thoughts shall become the flaming arrow which leads the way.",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0006EN"
+  },
+  {
+    "no": "CP01/0007EN",
+    "name": "Inferno Armor Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0007EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost] Pay 2 gauge. & Put the top two cards from your deck into this card's soul.\n\n■\"Anger Inferno\" When this card enters the field, if there is an 《Armordragon》 in this card's soul, destroy a monster on your opponent's field!\n\n■【Act】\"Inferno Shoot\" You may discard two soul from this card. If you do, destroy a monster on your opponent's field.",
+      "Flavor Text": "-",
+      "Illustrator": "猫えモン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0007EN"
+  },
+  {
+    "no": "CP01/0008EN",
+    "name": "Super Armordragon, Aura Sword Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0008EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Gold Dragon",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] Pay 3 gauge. & Put a card from your hand into this card's soul.\n\n■[Counter]【Act】 \"Aura Boost\" You may pay 1 life. If you do, for this turn, this card gets power+3000!\n\n[Penetrate] [Soulguard]",
+      "Flavor Text": "-",
+      "Illustrator": "K2商会"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0008EN"
+  },
+  {
+    "no": "CP01/0009EN",
+    "name": "Dragon Knight, Kamitsumiyaou",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0009EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "3",
+      "Defense": "4000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] Put two 《Dragon Knight》 from your field into the gauge.\n\n■You may only call this card if your life is 5 or less.\n\n■\"Future Sight\" When this card is destroyed, draw two cards.",
+      "Flavor Text": "The envisioned future links to the present.",
+      "Illustrator": "イシバシヨウスケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0009EN"
+  },
+  {
+    "no": "CP01/0010EN",
+    "name": "Jackknife \"Thunder Storm\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0010EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] Pay 1 gauge. & Put this card on top of a monster on your field with \"Jackknife\" in its card name.\n\n■【Act】 \"Thunder Raid\" If this card is on the left or right, you may pay 2 life. If you do, destroy a monster on your opponent's field!\n\n[Soulguard]",
+      "Flavor Text": "-",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0010EN"
+  },
+  {
+    "no": "CP01/0011EN",
+    "name": "Dragon Knight, Iwamoto",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0011EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "3",
+      "Power": "3000",
+      "Ability/Effect": "■【Act】 \"Surprise Attack\" If you have another 《Dragon Knight》 on your field, you may [Rest] this card. If you do, destroy a monster on your opponent's field!",
+      "Flavor Text": "You shall not escape!",
+      "Illustrator": "SHURIKEN"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0011EN"
+  },
+  {
+    "no": "CP01/0012EN",
+    "name": "Dragon Knight, El Quixote",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0012EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■\"Glorious Charge\" When this card deals damage to your opponent, put the top card of your deck into the gauge.",
+      "Flavor Text": "You do not simply become. It simply depends on if you are prepared for what is to come.",
+      "Illustrator": "Quily"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0012EN"
+  },
+  {
+    "no": "CP01/0013EN",
+    "name": "Twin Dragonblades, Dragoanthem",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0013EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "1",
+      "Power": "5000",
+      "Ability/Effect": "■[Equip Cost] Pay 2 gauge.\n\n■You cannot attack the left or right with this card.\n\n[Double Attack]",
+      "Flavor Text": "Anthem… \"inspiring\"",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0013EN"
+  },
+  {
+    "no": "CP01/0014EN",
+    "name": "Dragon Cavalry Arts, Ultimate Smash",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0014EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] Pay 4 gauge.\n\n■You may only cast this card if you do not have a monster in the center, and you have two 《Dragon Knight》 and a 《Weapon》 on your field.\n\n■Destroy all monsters and items on your opponent's field and deal 3 damage to your opponent!!",
+      "Flavor Text": "Let's set forth together, with the ones you aspire to be…!",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0014EN"
+  },
+  {
+    "no": "CP01/0015EN",
+    "name": "Dragon Knight, Great Hammurabi",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0015EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] Pay 3 gauge.\n\n■ \"Hammurabi's Code\" When this card is destroyed, destroy a monster on your opponent's field.",
+      "Flavor Text": "An eye for an eye, and a drill for a tooth!!",
+      "Illustrator": "三好載克"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0015EN"
+  },
+  {
+    "no": "CP01/0016EN",
+    "name": "Jackknife Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0016EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] Pay 1 gauge.\n\n■【Act】 You may pay 2 gauge. If you do, search your deck for a monster with \"Jackknife\" in its card name, call it on top of this card, and shuffle your deck.",
+      "Flavor Text": "I will protect him. It's not a duty, he is family.",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0016EN"
+  },
+  {
+    "no": "CP01/0017EN",
+    "name": "Drum Bunker Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0017EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] Pay 1 gauge. & Put the top card of your deck into this card's soul.\n\n[Soulguard] (If this card would leave the field, you may discard one soul to prevent it.)",
+      "Flavor Text": "Well, it's not easy having a reckless buddy!",
+      "Illustrator": "Design：なかざき冬\nIllust：安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0017EN"
+  },
+  {
+    "no": "CP01/0018EN",
+    "name": "Dragon Knight, Rudel",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0018EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] Pay 1 gauge.\n\n■【Act】 \"Kanonenvogel\" You may discard a 《Dragon Knight》 from your hand. If you do, return this card to your hand, and deal 2 damage to your opponent! You may only use \"Kanonenvogel\" once per turn.",
+      "Flavor Text": "This weapon is useless. To anyone else, that is.",
+      "Illustrator": "イトウヨウイチ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0018.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0018EN"
+  },
+  {
+    "no": "CP01/0019EN",
+    "name": "Dragon Knight, Wyatt Earp",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0019EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "3",
+      "Power": "4000",
+      "Ability/Effect": "■【Act】 \"Buntline Special\" You may [Rest] this card. If you do, destroy a monster on the field with 4000 or less power!",
+      "Flavor Text": "I will protect this city. The food is great here.",
+      "Illustrator": "叶之明"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0019.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0019EN"
+  },
+  {
+    "no": "CP01/0020EN",
+    "name": "Dragon Knight, Red Baron",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0020EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "[Move] （At the beginning of each player's attack phase, if this card is on the field, you may move this card to an open monster area.)",
+      "Flavor Text": "There are plenty of aces, but few that have the respect of friend and foe alike.",
+      "Illustrator": "チェロキー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0020.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0020EN"
+  },
+  {
+    "no": "CP01/0021EN",
+    "name": "Dragonic Formation",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0021EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Move",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■You may only cast this card if you are being attacked.\n\n■[Counter]Move an 《Armordragon》 monster on your field to the center, and change the target of the attack to that monster.",
+      "Flavor Text": "Dragons are powerful alone, and more so if they learn teamwork…!",
+      "Illustrator": "KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0021.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0021EN"
+  },
+  {
+    "no": "CP01/0022EN",
+    "name": "Dragon Crush",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0022EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Black Dragon / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] Pay 2 gauge.\n\n■Destroy an item or spell on the field.",
+      "Flavor Text": "Spells can only be countered by spells. That's right, the existance of dragons is like a great spell too.",
+      "Illustrator": "緑川美帆"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0022.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0022EN"
+  },
+  {
+    "no": "CP01/0023EN",
+    "name": "Green Dragon Shield",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0023EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Green Dragon / Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■You may only cast this card during an attack on your opponent's turn and if you do not have a monster in the center.\n\n■[Counter]Nullify the attack and you gain 1 life.",
+      "Flavor Text": "Green Dragon Shields are made from the scales of earth dragons. Raise it and feel the power of life flow through you.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0023.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0023EN"
+  },
+  {
+    "no": "CP01/0024EN",
+    "name": "Cavalry Academy",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0024EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "[Set] （This card remains on the field.）\n\n■[Cast Cost] Pay 1 gauge.\n\n■All 《Dragon Knight》 on your field get power+1000 and defense+1000.",
+      "Flavor Text": "The only thing you can depend on at the end of the day is the experience which you have fought for.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0024.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0024EN"
+  },
+  {
+    "no": "CP01/0025EN",
+    "name": "Damascus Armor Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0025EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Dragons, the elite of living creatures, have armed themselves with the knowledge of humans. They are Armordragons, lords of the battlefield.",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0025.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0025EN"
+  },
+  {
+    "no": "CP01/0026EN",
+    "name": "Fire Rod Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0026EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Blue Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■【Act】 \"Fire Wand\" You may pay 1 gauge. If you do, choose one of your 《Armordragon》 monsters, and for this turn, that monster gets power+3000.",
+      "Flavor Text": "Power will never present itself to the ones with no will to fight.",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0026.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0026EN"
+  },
+  {
+    "no": "CP01/0027EN",
+    "name": "Hammer Mace Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0027EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "3000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Armor is weaker towards hits than slashes.",
+      "Illustrator": "SHURIKEN"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0027.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0027EN"
+  },
+  {
+    "no": "CP01/0028EN",
+    "name": "Katzbalger Drake",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0028EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] Pay 2 gauge.",
+      "Flavor Text": "There are Armordragons who turn into mercenaries.",
+      "Illustrator": "Design：ムラナコ\nIllust：KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0028.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0028EN"
+  },
+  {
+    "no": "CP01/0029EN",
+    "name": "Double Sword Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0029EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Blue Dragon",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "1",
+      "Power": "5000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Handling two swords require special skills. However, you won't know if you don't give it a try.",
+      "Illustrator": "KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0029.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0029EN"
+  },
+  {
+    "no": "CP01/0030EN",
+    "name": "Dragon Knight, Liechtenauer",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0030EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] Pay 1 gauge.",
+      "Flavor Text": "For dragons to master the sword skills of man, hundreds of years of trial and error were involved.",
+      "Illustrator": "碧風羽"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0030.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0030EN"
+  },
+  {
+    "no": "CP01/0031EN",
+    "name": "Dragon Knight, Jeanne d'Arc",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0031EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight / Hero",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Dragons and humans as one. Dragon Knights make full use of their advantages.",
+      "Illustrator": "隼優紀"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0031.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0031EN"
+  },
+  {
+    "no": "CP01/0032EN",
+    "name": "Dragon Knight, Masamune",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0032EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Young dragons go out on the battlefield with veterans, in order to master the finer points of battle.",
+      "Illustrator": "douzen"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0032.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0032EN"
+  },
+  {
+    "no": "CP01/0033EN",
+    "name": "Blade Wing Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0033EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "[Move] （At the beginning of each player's attack phase, if this card is on the field, you may move this card to an open monster area.)",
+      "Flavor Text": "Aerial combat. It's not about dominating area, but your opponent's space.",
+      "Illustrator": "pukkun"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0033.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0033EN"
+  },
+  {
+    "no": "CP01/0034EN",
+    "name": "Bronze Shield Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0034EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "1",
+      "Defense": "6000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "-",
+      "Flavor Text": "That giant shield protects allies from projectiles, so the troops can advance.",
+      "Illustrator": "Design：ムラナコ\nIllust：久坂宗次"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0034.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0034EN"
+  },
+  {
+    "no": "CP01/0035EN",
+    "name": "Death Rattle Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0035EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Blue Dragon",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■All of your other 《Armordragon》 monsters get power+1000 and defense+1000!",
+      "Flavor Text": "I can hear the rattle of our allies. Looks like we have the advantage.",
+      "Illustrator": "一日郎"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0035.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0035EN"
+  },
+  {
+    "no": "CP01/0036EN",
+    "name": "Slash Strike, Dragoslasher",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0036EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■You may only cast this card if you have a 《Dragon Knight》 in your drop zone.\n\n■For this turn, one of your 《Weapon》 gets power+5000.\n\n■For this turn, when you attack with a 《Weapon》, choose a card in the soul of an opponent's monster, and put it into the drop zone.",
+      "Flavor Text": "-",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0036.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0036EN"
+  },
+  {
+    "no": "CP01/0037EN",
+    "name": "Dragonic Thunder",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0037EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Blue Dragon / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] Pay 1 gauge.\n\n■[Counter] Destroy a size 1 or less monster on your opponent's field.",
+      "Flavor Text": "Rumbling and shockwaves. Hard to imagine any living creature producing that… Blue dragons probably contain a world within themselves.",
+      "Illustrator": "長崎祐子"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0037.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0037EN"
+  },
+  {
+    "no": "CP01/0038EN",
+    "name": "Dragon Breath",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0038EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] Pay 1 gauge.\n\n■[Counter] Destroy a monster on the field with 4000 or less power!",
+      "Flavor Text": "Don't panic! The chance is when the enemy makes their move.",
+      "Illustrator": "原友和"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0038.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0038EN"
+  },
+  {
+    "no": "CP01/0039EN",
+    "name": "Astral Force",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0039EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Green Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] Pay 3 gauge.\n\n■[Counter] Choose an 《Armordragon》 in battle, and for this battle, give it power+10000, defense+10000, and [Counterattack]! (Counterattack: If this card is still on the field after an attack, choose a monster that attacked with defense less than or equal to this card's power, and destroy it.)",
+      "Flavor Text": "I will not let you touch my comrades.",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0039.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0039EN"
+  },
+  {
+    "no": "CP01/0040EN",
+    "name": "Wrath of Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0040EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Gold Dragon / Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter] Choose an 《Armordragon》 in battle, and for this battle, give it power+6000 and defense+6000!",
+      "Flavor Text": "Angry dragons, agitated tornadoes, mega galaxy blasts.",
+      "Illustrator": "原友和"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0040.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0040EN"
+  },
+  {
+    "no": "CP01/0041EN",
+    "name": "Dragoenergy",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0041EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■You may cast any number of \"Dragoenergy\" at the same time. \n■[Counter] Choose an 《Armordragon》 in battle, and for this battle, give it power+3000, defense+3000, and [Counterattack]! (Counterattack: If this card is still on the field after an attack, choose a monster that attacked with defense less than or equal to this card's power, and destroy it.)",
+      "Flavor Text": "Advice! Use \"counter\" cards as much as possible during the opponent's turn! Do not rush, and wait for the opponent to do something before using it.",
+      "Illustrator": "久坂宗次"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0041.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0041EN"
+  },
+  {
+    "no": "CP01/0042EN",
+    "name": "Red Dragon Knights \"Song of Burning March\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0042EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Red Dragon / Fire Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "[Set] （This card remains on the field.）\n\n■[Cast Cost] Pay 1 gauge.\n\n■When your 《Armordragon》 enters the field on the left or right, you may pay 1 gauge. If you do, deal 1 damage to your opponent. You may only use this ability once per turn.",
+      "Flavor Text": "Onwards, and forge our path. Sound the gong of battle. We forge even the toughest terrain. We shall grasp victory for all our allies, the Red Dragon Knights!",
+      "Illustrator": "藤沢孝"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0042.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0042EN"
+  },
+  {
+    "no": "CP01/0043EN",
+    "name": "Blue Dragon Knights \"Proud Song of Soul\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0043EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Blue Dragon / Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "[Set] （This card remains on the field.）\n\n■[Cast Cost] Pay 1 gauge.\n\n■All of your 《Armordragon》 on the field get power+2000.",
+      "Flavor Text": "Look up, at the blue skies. As long as the skies are clear, we shall advance. The song of our souls shall echo in the distance. We are the Blue Dragon Knights!",
+      "Illustrator": "い～どぅ～"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0043.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0043EN"
+  },
+  {
+    "no": "CP01/0044EN",
+    "name": "Dragonblade, Dragofearless",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0044EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Fearless… \"bold\"",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/CP01_0044.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0044EN"
+  },
+  {
+    "no": "CP01/0045EN",
+    "name": "Jackknife \"Dispersal\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "CP01/0045EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] Pay 1 gauge. & Put this card on top of a monster on your field with \"Jackknife\" in its card name.\n\n■If this card is on the left or right, this card gets [Penetrate].\n\n[Soulguard]",
+      "Flavor Text": "-",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=CP01%2F0045EN"
+  }
+]

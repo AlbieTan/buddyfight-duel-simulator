@@ -105,3 +105,9 @@ All 105 numbered English BT01 cards are included. Parallel/SP artwork is not dup
 BT01 adds cost-aware call/spell negation windows, optional entry choices, targeted recovery and buffs, set spells and their acts, hidden soul handling, rock-paper-scissors and Checkmate. These run in dist/bt01-engine.js with shared server rules. Existing simulator timing limits remain; this is not a claim of complete tournament rules support. Free counters are exposed in the supported main/battle/call/spell windows, rather than every possible priority point. The original-season printed Ark/Dragon Seal behavior is used.
 
 Run npm test for booster effects, privacy, snapshot/restore and complete mixed-deck computer fights. The opt-in live check supports RUN_LIVE_TESTS=1 and BT01_SMOKE=1 to submit a BT01 recipe to the deployed server.
+
+## Stage three: original-season releases
+
+CP01 Burning Valor is the first stage-three release: all 45 numbered cards, original scans and set filtering. Its rules include mandatory hand/field call costs, Dragon Knight/Armordragon auras, field acts, Dragonic Formation retargeting, soul stripping on weapon attacks, destruction triggers and final-phase impacts. Shared online rules use the same validation and choices. Both fighters’ counter abilities respect the battle counter limit.
+
+The release order and remaining scope are recorded in RELEASES.md. Run SEASON_SMOKE=CP01 together with RUN_LIVE_TESTS=1 for the opt-in deployed multiplayer check.
