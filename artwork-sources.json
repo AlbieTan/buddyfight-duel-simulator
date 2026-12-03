@@ -1173,5 +1173,1242 @@
     "source": "User attachment codex-clipboard-469fb171-855b-4aab-a09a-1bee73c36961.png",
     "modifications": "None; copied unchanged.",
     "rights": "Future Card Buddyfight logo © Bushiroad."
+  },
+  "detailScans": {
+    "td010001": {
+      "number": "TD01/0001EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117371_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117371/future-card-buddyfight-trial-deck-dominant-dragons-gigant-sword-dragon",
+      "localPath": "dist/assets/card-details/td010001.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010002": {
+      "number": "TD01/0002EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117372_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117372/future-card-buddyfight-trial-deck-dominant-dragons-jamadhar-dragon",
+      "localPath": "dist/assets/card-details/td010002.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010003": {
+      "number": "TD01/0003EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117373_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117373/future-card-buddyfight-trial-deck-dominant-dragons-rising-flare-dragon",
+      "localPath": "dist/assets/card-details/td010003.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010004": {
+      "number": "TD01/0004EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117375_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117375/future-card-buddyfight-trial-deck-dominant-dragons-extreme-sword-dragon",
+      "localPath": "dist/assets/card-details/td010004.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010005": {
+      "number": "TD01/0005EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117376_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117376/future-card-buddyfight-trial-deck-dominant-dragons-thousand-rapier-dragon",
+      "localPath": "dist/assets/card-details/td010005.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010006": {
+      "number": "TD01/0006EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117377_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117377/future-card-buddyfight-trial-deck-dominant-dragons-bear-trap-fang-dragon",
+      "localPath": "dist/assets/card-details/td010006.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010007": {
+      "number": "TD01/0007EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117378_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117378/future-card-buddyfight-trial-deck-dominant-dragons-systemic-dagger-dragon",
+      "localPath": "dist/assets/card-details/td010007.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010008": {
+      "number": "TD01/0008EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117379_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117379/future-card-buddyfight-trial-deck-dominant-dragons-bronze-shield-dragon",
+      "localPath": "dist/assets/card-details/td010008.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010009": {
+      "number": "TD01/0009EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117380_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117380/future-card-buddyfight-trial-deck-dominant-dragons-dragonic-grimoire",
+      "localPath": "dist/assets/card-details/td010009.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010010": {
+      "number": "TD01/0010EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117381_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117381/future-card-buddyfight-trial-deck-dominant-dragons-dragon-breath",
+      "localPath": "dist/assets/card-details/td010010.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010011": {
+      "number": "TD01/0011EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117382_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117382/future-card-buddyfight-trial-deck-dominant-dragons-dragoenergy",
+      "localPath": "dist/assets/card-details/td010011.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010012": {
+      "number": "TD01/0012EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117383_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117383/future-card-buddyfight-trial-deck-dominant-dragons-green-dragon-shield",
+      "localPath": "dist/assets/card-details/td010012.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010013": {
+      "number": "TD01/0013EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117384_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117384/future-card-buddyfight-trial-deck-dominant-dragons-dragonblade-dragobrave",
+      "localPath": "dist/assets/card-details/td010013.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010014": {
+      "number": "TD01/0014EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117385_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117385/future-card-buddyfight-trial-deck-dominant-dragons-dragonblade-dragofearless",
+      "localPath": "dist/assets/card-details/td010014.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010015": {
+      "number": "TD01/0015EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117386_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117386/future-card-buddyfight-trial-deck-dominant-dragons-gargantua-punisher",
+      "localPath": "dist/assets/card-details/td010015.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010016": {
+      "number": "TD01/0016EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117388_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117388/future-card-buddyfight-trial-deck-dominant-dragons-my-buddy",
+      "localPath": "dist/assets/card-details/td010016.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td010017": {
+      "number": "TD01/0017EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117389_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117389/future-card-buddyfight-trial-deck-dominant-dragons-dragon-world",
+      "localPath": "dist/assets/card-details/td010017.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020001": {
+      "number": "TD02/0001EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117352_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117352/future-card-buddyfight-trial-deck-savage-steel-armorknight-black-drake",
+      "localPath": "dist/assets/card-details/td020001.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020002": {
+      "number": "TD02/0002EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117355_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117355/future-card-buddyfight-trial-deck-savage-steel-armorknight-griffin",
+      "localPath": "dist/assets/card-details/td020002.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020003": {
+      "number": "TD02/0003EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117353_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117353/future-card-buddyfight-trial-deck-savage-steel-armorknight-cerberus",
+      "localPath": "dist/assets/card-details/td020003.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020004": {
+      "number": "TD02/0004EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117356_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117356/future-card-buddyfight-trial-deck-savage-steel-armorknight-minotaur",
+      "localPath": "dist/assets/card-details/td020004.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020005": {
+      "number": "TD02/0005EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117357_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117357/future-card-buddyfight-trial-deck-savage-steel-armorknight-ogre",
+      "localPath": "dist/assets/card-details/td020005.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020006": {
+      "number": "TD02/0006EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117358_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117358/future-card-buddyfight-trial-deck-savage-steel-armorknight-hellhound",
+      "localPath": "dist/assets/card-details/td020006.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020007": {
+      "number": "TD02/0007EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117359_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117359/future-card-buddyfight-trial-deck-savage-steel-armorknight-wizard",
+      "localPath": "dist/assets/card-details/td020007.jpg",
+      "width": 220,
+      "height": 311,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020008": {
+      "number": "TD02/0008EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117360_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117360/future-card-buddyfight-trial-deck-savage-steel-armorknight-eagle",
+      "localPath": "dist/assets/card-details/td020008.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020009": {
+      "number": "TD02/0009EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117361_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117361/future-card-buddyfight-trial-deck-savage-steel-crimson-slash",
+      "localPath": "dist/assets/card-details/td020009.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020010": {
+      "number": "TD02/0010EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117362_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117362/future-card-buddyfight-trial-deck-savage-steel-survival-chance",
+      "localPath": "dist/assets/card-details/td020010.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020011": {
+      "number": "TD02/0011EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117363_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117363/future-card-buddyfight-trial-deck-savage-steel-battle-aura-circle",
+      "localPath": "dist/assets/card-details/td020011.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020012": {
+      "number": "TD02/0012EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117364_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117364/future-card-buddyfight-trial-deck-savage-steel-invigorating-breath",
+      "localPath": "dist/assets/card-details/td020012.jpg",
+      "width": 220,
+      "height": 311,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020013": {
+      "number": "TD02/0013EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117365_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117365/future-card-buddyfight-trial-deck-savage-steel-hysteric-spear",
+      "localPath": "dist/assets/card-details/td020013.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020014": {
+      "number": "TD02/0014EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117366_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117366/future-card-buddyfight-trial-deck-savage-steel-boulder-piercing-spear",
+      "localPath": "dist/assets/card-details/td020014.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020015": {
+      "number": "TD02/0015EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117367_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117367/future-card-buddyfight-trial-deck-savage-steel-drill-bunker",
+      "localPath": "dist/assets/card-details/td020015.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020016": {
+      "number": "TD02/0016EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117369_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117369/future-card-buddyfight-trial-deck-savage-steel-my-buddy",
+      "localPath": "dist/assets/card-details/td020016.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td020017": {
+      "number": "TD02/0017EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117370_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117370/future-card-buddyfight-trial-deck-savage-steel-danger-world",
+      "localPath": "dist/assets/card-details/td020017.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030001": {
+      "number": "TD03/0001EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117330_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117330/future-card-buddyfight-trial-deck-dragonic-force-jackknife-thunder-storm",
+      "localPath": "dist/assets/card-details/td030001.jpg",
+      "width": 220,
+      "height": 306,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030002": {
+      "number": "TD03/0002EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117331_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117331/future-card-buddyfight-trial-deck-dragonic-force-jackknife-dispersal",
+      "localPath": "dist/assets/card-details/td030002.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030003": {
+      "number": "TD03/0003EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117333_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117333/future-card-buddyfight-trial-deck-dragonic-force-gust-charging-dragon",
+      "localPath": "dist/assets/card-details/td030003.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030004": {
+      "number": "TD03/0004EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117334_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117334/future-card-buddyfight-trial-deck-dragonic-force-jackknife-dragon",
+      "localPath": "dist/assets/card-details/td030004.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030005": {
+      "number": "TD03/0005EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117336_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117336/future-card-buddyfight-trial-deck-dragonic-force-hammer-mace-dragon",
+      "localPath": "dist/assets/card-details/td030005.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030006": {
+      "number": "TD03/0006EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117337_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117337/future-card-buddyfight-trial-deck-dragonic-force-zantetsunodachi-dragon",
+      "localPath": "dist/assets/card-details/td030006.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030007": {
+      "number": "TD03/0007EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117338_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117338/future-card-buddyfight-trial-deck-dragonic-force-grave-horn-dragon",
+      "localPath": "dist/assets/card-details/td030007.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030008": {
+      "number": "TD03/0008EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117339_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117339/future-card-buddyfight-trial-deck-dragonic-force-slashknife-dragon",
+      "localPath": "dist/assets/card-details/td030008.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030009": {
+      "number": "TD03/0009EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117340_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117340/future-card-buddyfight-trial-deck-dragonic-force-latale-shield-dragon",
+      "localPath": "dist/assets/card-details/td030009.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030010": {
+      "number": "TD03/0010EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117341_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117341/future-card-buddyfight-trial-deck-dragonic-force-bronze-shield-dragon",
+      "localPath": "dist/assets/card-details/td030010.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030011": {
+      "number": "TD03/0011EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117342_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117342/future-card-buddyfight-trial-deck-dragonic-force-jackknife-braveheart",
+      "localPath": "dist/assets/card-details/td030011.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030012": {
+      "number": "TD03/0012EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117343_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117343/future-card-buddyfight-trial-deck-dragonic-force-dragon-flame",
+      "localPath": "dist/assets/card-details/td030012.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030013": {
+      "number": "TD03/0013EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117344_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117344/future-card-buddyfight-trial-deck-dragonic-force-dragoenergy",
+      "localPath": "dist/assets/card-details/td030013.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030014": {
+      "number": "TD03/0014EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117345_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117345/future-card-buddyfight-trial-deck-dragonic-force-dragonic-charge",
+      "localPath": "dist/assets/card-details/td030014.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030015": {
+      "number": "TD03/0015EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117346_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117346/future-card-buddyfight-trial-deck-dragonic-force-green-dragon-shield",
+      "localPath": "dist/assets/card-details/td030015.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030016": {
+      "number": "TD03/0016EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117347_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117347/future-card-buddyfight-trial-deck-dragonic-force-dragonblade-dragobrave",
+      "localPath": "dist/assets/card-details/td030016.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030017": {
+      "number": "TD03/0017EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117348_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117348/future-card-buddyfight-trial-deck-dragonic-force-dragonblade-dragofearless",
+      "localPath": "dist/assets/card-details/td030017.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td030019": {
+      "number": "TD03/0019EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117351_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117351/future-card-buddyfight-trial-deck-dragonic-force-dragon-world",
+      "localPath": "dist/assets/card-details/td030019.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040001": {
+      "number": "TD04/0001EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117307_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117307/future-card-buddyfight-trial-deck-braves-explosion-silver-warrior-quenzwei",
+      "localPath": "dist/assets/card-details/td040001.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040002": {
+      "number": "TD04/0002EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117308_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117308/future-card-buddyfight-trial-deck-braves-explosion-legendary-warrior-gao",
+      "localPath": "dist/assets/card-details/td040002.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040003": {
+      "number": "TD04/0003EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117310_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117310/future-card-buddyfight-trial-deck-braves-explosion-monk-of-bread-deity-prios",
+      "localPath": "dist/assets/card-details/td040003.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040004": {
+      "number": "TD04/0004EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117311_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117311/future-card-buddyfight-trial-deck-braves-explosion-craftsman-baku",
+      "localPath": "dist/assets/card-details/td040004.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040005": {
+      "number": "TD04/0005EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117312_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117312/future-card-buddyfight-trial-deck-braves-explosion-dachs-cobalt",
+      "localPath": "dist/assets/card-details/td040005.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040006": {
+      "number": "TD04/0006EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117313_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117313/future-card-buddyfight-trial-deck-braves-explosion-master-thief-strohl-bird",
+      "localPath": "dist/assets/card-details/td040006.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040007": {
+      "number": "TD04/0007EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117314_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117314/future-card-buddyfight-trial-deck-braves-explosion-fledgling-warrior-ocker-glaser",
+      "localPath": "dist/assets/card-details/td040007.jpg",
+      "width": 220,
+      "height": 306,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040008": {
+      "number": "TD04/0008EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117315_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117315/future-card-buddyfight-trial-deck-braves-explosion-sage-kuguru",
+      "localPath": "dist/assets/card-details/td040008.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040009": {
+      "number": "TD04/0009EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117316_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117316/future-card-buddyfight-trial-deck-braves-explosion-mameshiba-cobalt",
+      "localPath": "dist/assets/card-details/td040009.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040010": {
+      "number": "TD04/0010EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117317_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117317/future-card-buddyfight-trial-deck-braves-explosion-rolling-stone",
+      "localPath": "dist/assets/card-details/td040010.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040011": {
+      "number": "TD04/0011EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117318_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117318/future-card-buddyfight-trial-deck-braves-explosion-oracle-of-tuval",
+      "localPath": "dist/assets/card-details/td040011.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040012": {
+      "number": "TD04/0012EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117319_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117319/future-card-buddyfight-trial-deck-braves-explosion-pillar-of-fire",
+      "localPath": "dist/assets/card-details/td040012.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040013": {
+      "number": "TD04/0013EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117320_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117320/future-card-buddyfight-trial-deck-braves-explosion-dungeon-pit",
+      "localPath": "dist/assets/card-details/td040013.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040014": {
+      "number": "TD04/0014EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117321_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117321/future-card-buddyfight-trial-deck-braves-explosion-divine-protection-of-shalsana",
+      "localPath": "dist/assets/card-details/td040014.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040015": {
+      "number": "TD04/0015EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117322_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117322/future-card-buddyfight-trial-deck-braves-explosion-mission-card-form-a-party",
+      "localPath": "dist/assets/card-details/td040015.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040016": {
+      "number": "TD04/0016EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117324_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117324/future-card-buddyfight-trial-deck-braves-explosion-mission-card-defeat-monsters",
+      "localPath": "dist/assets/card-details/td040016.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040017": {
+      "number": "TD04/0017EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117325_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117325/future-card-buddyfight-trial-deck-braves-explosion-conquering-blade-dungeon-domination",
+      "localPath": "dist/assets/card-details/td040017.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040018": {
+      "number": "TD04/0018EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117326_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117326/future-card-buddyfight-trial-deck-braves-explosion-origin-blade-enemy-breaker",
+      "localPath": "dist/assets/card-details/td040018.jpg",
+      "width": 220,
+      "height": 306,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td040020": {
+      "number": "TD04/0020EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117329_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117329/future-card-buddyfight-trial-deck-braves-explosion-dungeon-world",
+      "localPath": "dist/assets/card-details/td040020.jpg",
+      "width": 220,
+      "height": 303,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050001": {
+      "number": "TD05/0001EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117281_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117281/future-card-buddyfight-trial-deck-ninja-onslaught-noble-ninja-momochitanba",
+      "localPath": "dist/assets/card-details/td050001.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050002": {
+      "number": "TD05/0002EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117283_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117283/future-card-buddyfight-trial-deck-ninja-onslaught-lethal-sword-ninja-zantetsu",
+      "localPath": "dist/assets/card-details/td050002.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050003": {
+      "number": "TD05/0003EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117284_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117284/future-card-buddyfight-trial-deck-ninja-onslaught-wandering-ninja-tobikato",
+      "localPath": "dist/assets/card-details/td050003.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050004": {
+      "number": "TD05/0004EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117285_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117285/future-card-buddyfight-trial-deck-ninja-onslaught-agent-ninja-linzo",
+      "localPath": "dist/assets/card-details/td050004.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050005": {
+      "number": "TD05/0005EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117286_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117286/future-card-buddyfight-trial-deck-ninja-onslaught-tsukikage-blademaster-mode",
+      "localPath": "dist/assets/card-details/td050005.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050006": {
+      "number": "TD05/0006EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117288_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117288/future-card-buddyfight-trial-deck-ninja-onslaught-electro-ninja-electric-teru",
+      "localPath": "dist/assets/card-details/td050006.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050007": {
+      "number": "TD05/0007EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117289_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117289/future-card-buddyfight-trial-deck-ninja-onslaught-stealth-ninja-kirikakure-saizo",
+      "localPath": "dist/assets/card-details/td050007.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050008": {
+      "number": "TD05/0008EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117290_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117290/future-card-buddyfight-trial-deck-ninja-onslaught-accelerate-ninja-hayate",
+      "localPath": "dist/assets/card-details/td050008.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050009": {
+      "number": "TD05/0009EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117291_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117291/future-card-buddyfight-trial-deck-ninja-onslaught-demon-way-geppakugiri",
+      "localPath": "dist/assets/card-details/td050009.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050010": {
+      "number": "TD05/0010EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117292_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117292/future-card-buddyfight-trial-deck-ninja-onslaught-demon-way-noroihikagami",
+      "localPath": "dist/assets/card-details/td050010.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050011": {
+      "number": "TD05/0011EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117293_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117293/future-card-buddyfight-trial-deck-ninja-onslaught-shooting-cross-knives-right-hand",
+      "localPath": "dist/assets/card-details/td050011.jpg",
+      "width": 220,
+      "height": 314,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050012": {
+      "number": "TD05/0012EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117294_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117294/future-card-buddyfight-trial-deck-ninja-onslaught-ninja-arts-steel-ball",
+      "localPath": "dist/assets/card-details/td050012.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050013": {
+      "number": "TD05/0013EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117295_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117295/future-card-buddyfight-trial-deck-ninja-onslaught-clear-serenity",
+      "localPath": "dist/assets/card-details/td050013.jpg",
+      "width": 220,
+      "height": 314,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050014": {
+      "number": "TD05/0014EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117296_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117296/future-card-buddyfight-trial-deck-ninja-onslaught-art-of-item-blasting",
+      "localPath": "dist/assets/card-details/td050014.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050015": {
+      "number": "TD05/0015EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117297_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117297/future-card-buddyfight-trial-deck-ninja-onslaught-art-of-body-replacement",
+      "localPath": "dist/assets/card-details/td050015.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050016": {
+      "number": "TD05/0016EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117298_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117298/future-card-buddyfight-trial-deck-ninja-onslaught-ninja-blade-kurogachi",
+      "localPath": "dist/assets/card-details/td050016.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td050020": {
+      "number": "TD05/0020EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117302_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117302/future-card-buddyfight-trial-deck-ninja-onslaught-katana-world",
+      "localPath": "dist/assets/card-details/td050020.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060001": {
+      "number": "TD06/0001EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117243_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117243/future-card-buddyfight-trial-deck-dark-pulse-purgatory-knights-malice-force-dragon",
+      "localPath": "dist/assets/card-details/td060001.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060002": {
+      "number": "TD06/0002EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117245_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117245/future-card-buddyfight-trial-deck-dark-pulse-there-is-only-death-dalleon",
+      "localPath": "dist/assets/card-details/td060002.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060003": {
+      "number": "TD06/0003EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117246_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117246/future-card-buddyfight-trial-deck-dark-pulse-black-dragon-dividers",
+      "localPath": "dist/assets/card-details/td060003.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060004": {
+      "number": "TD06/0004EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117247_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117247/future-card-buddyfight-trial-deck-dark-pulse-death-ruler-abriel",
+      "localPath": "dist/assets/card-details/td060004.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060005": {
+      "number": "TD06/0005EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117249_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117249/future-card-buddyfight-trial-deck-dark-pulse-black-dragon-tarandus",
+      "localPath": "dist/assets/card-details/td060005.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060006": {
+      "number": "TD06/0006EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117250_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117250/future-card-buddyfight-trial-deck-dark-pulse-purgatory-knights-giant-scissor-dragon",
+      "localPath": "dist/assets/card-details/td060006.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060007": {
+      "number": "TD06/0007EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117251_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117251/future-card-buddyfight-trial-deck-dark-pulse-black-dragon-death-gracia",
+      "localPath": "dist/assets/card-details/td060007.jpg",
+      "width": 220,
+      "height": 306,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060008": {
+      "number": "TD06/0008EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117252_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117252/future-card-buddyfight-trial-deck-dark-pulse-black-dragon-decipiens",
+      "localPath": "dist/assets/card-details/td060008.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060009": {
+      "number": "TD06/0009EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117253_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117253/future-card-buddyfight-trial-deck-dark-pulse-purgatory-knights-blackknife-dragon",
+      "localPath": "dist/assets/card-details/td060009.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060010": {
+      "number": "TD06/0010EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117254_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117254/future-card-buddyfight-trial-deck-dark-pulse-death-ruler-alea",
+      "localPath": "dist/assets/card-details/td060010.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060011": {
+      "number": "TD06/0011EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117255_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117255/future-card-buddyfight-trial-deck-dark-pulse-death-damage",
+      "localPath": "dist/assets/card-details/td060011.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060012": {
+      "number": "TD06/0012EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117256_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117256/future-card-buddyfight-trial-deck-dark-pulse-sudden-death",
+      "localPath": "dist/assets/card-details/td060012.jpg",
+      "width": 220,
+      "height": 306,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060013": {
+      "number": "TD06/0013EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117257_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117257/future-card-buddyfight-trial-deck-dark-pulse-vampire-fang",
+      "localPath": "dist/assets/card-details/td060013.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060014": {
+      "number": "TD06/0014EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117258_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117258/future-card-buddyfight-trial-deck-dark-pulse-black-revenger",
+      "localPath": "dist/assets/card-details/td060014.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060015": {
+      "number": "TD06/0015EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117259_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117259/future-card-buddyfight-trial-deck-dark-pulse-midnight-shadow",
+      "localPath": "dist/assets/card-details/td060015.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060016": {
+      "number": "TD06/0016EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117260_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117260/future-card-buddyfight-trial-deck-dark-pulse-death-claw-grim-reaper",
+      "localPath": "dist/assets/card-details/td060016.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060017": {
+      "number": "TD06/0017EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117261_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117261/future-card-buddyfight-trial-deck-dark-pulse-black-sword-heartbreaker",
+      "localPath": "dist/assets/card-details/td060017.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td060019": {
+      "number": "TD06/0019EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117264_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117264/future-card-buddyfight-trial-deck-dark-pulse-darkness-dragon-world",
+      "localPath": "dist/assets/card-details/td060019.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070001": {
+      "number": "TD07/0001EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117221_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117221/future-card-buddyfight-trial-deck-tomorrow-asmodai-champion-wrestler-asmodai",
+      "localPath": "dist/assets/card-details/td070001.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070002": {
+      "number": "TD07/0002EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117223_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117223/future-card-buddyfight-trial-deck-tomorrow-asmodai-dance-asmodai",
+      "localPath": "dist/assets/card-details/td070002.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070003": {
+      "number": "TD07/0003EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117224_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117224/future-card-buddyfight-trial-deck-tomorrow-asmodai-fallen-angel-of-rage-beleth",
+      "localPath": "dist/assets/card-details/td070003.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070004": {
+      "number": "TD07/0004EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117225_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117225/future-card-buddyfight-trial-deck-tomorrow-asmodai-demon-realm-death-metal-valefar",
+      "localPath": "dist/assets/card-details/td070004.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070005": {
+      "number": "TD07/0005EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117226_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117226/future-card-buddyfight-trial-deck-tomorrow-asmodai-lets-play-asmodai",
+      "localPath": "dist/assets/card-details/td070005.jpg",
+      "width": 220,
+      "height": 307,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070006": {
+      "number": "TD07/0006EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117228_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117228/future-card-buddyfight-trial-deck-tomorrow-asmodai-fallen-angel-paimon",
+      "localPath": "dist/assets/card-details/td070006.jpg",
+      "width": 220,
+      "height": 311,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070007": {
+      "number": "TD07/0007EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117229_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117229/future-card-buddyfight-trial-deck-tomorrow-asmodai-demon-realm-warrior-zepar",
+      "localPath": "dist/assets/card-details/td070007.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070008": {
+      "number": "TD07/0008EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117230_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117230/future-card-buddyfight-trial-deck-tomorrow-asmodai-event-producer-aym",
+      "localPath": "dist/assets/card-details/td070008.jpg",
+      "width": 220,
+      "height": 323,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070009": {
+      "number": "TD07/0009EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117231_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117231/future-card-buddyfight-trial-deck-tomorrow-asmodai-oops",
+      "localPath": "dist/assets/card-details/td070009.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070010": {
+      "number": "TD07/0010EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117232_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117232/future-card-buddyfight-trial-deck-tomorrow-asmodai-key-of-solomon-first-volume",
+      "localPath": "dist/assets/card-details/td070010.jpg",
+      "width": 220,
+      "height": 312,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070011": {
+      "number": "TD07/0011EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117233_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117233/future-card-buddyfight-trial-deck-tomorrow-asmodai-speed-summon",
+      "localPath": "dist/assets/card-details/td070011.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070012": {
+      "number": "TD07/0012EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117234_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117234/future-card-buddyfight-trial-deck-tomorrow-asmodai-nice-one",
+      "localPath": "dist/assets/card-details/td070012.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070013": {
+      "number": "TD07/0013EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117235_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117235/future-card-buddyfight-trial-deck-tomorrow-asmodai-solomons-shield",
+      "localPath": "dist/assets/card-details/td070013.jpg",
+      "width": 220,
+      "height": 310,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070014": {
+      "number": "TD07/0014EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117236_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117236/future-card-buddyfight-trial-deck-tomorrow-asmodai-chillax",
+      "localPath": "dist/assets/card-details/td070014.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070015": {
+      "number": "TD07/0015EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117237_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117237/future-card-buddyfight-trial-deck-tomorrow-asmodai-im-wicked",
+      "localPath": "dist/assets/card-details/td070015.jpg",
+      "width": 220,
+      "height": 312,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070016": {
+      "number": "TD07/0016EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117238_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117238/future-card-buddyfight-trial-deck-tomorrow-asmodai-gunrod-bechstein",
+      "localPath": "dist/assets/card-details/td070016.jpg",
+      "width": 220,
+      "height": 308,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "td070018": {
+      "number": "TD07/0018EN",
+      "url": "https://tcgplayer-cdn.tcgplayer.com/product/117241_in_1000x1000.jpg",
+      "source": "https://www.tcgplayer.com/product/117241/future-card-buddyfight-trial-deck-tomorrow-asmodai-magic-world",
+      "localPath": "dist/assets/card-details/td070018.jpg",
+      "width": 220,
+      "height": 309,
+      "modifications": "None; original scan downloaded unchanged. Printing matched by exact card number.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    }
+  },
+  "detailCatalogue": {
+    "source": "https://tcgcsv.com/docs",
+    "category": "Future Card BuddyFight (19)",
+    "notes": "Cached set records used to match original TCGplayer scans by printing number. No runtime API requests."
   }
 }
