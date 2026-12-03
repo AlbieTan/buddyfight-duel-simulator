@@ -97,3 +97,11 @@ Choose **Build a deck** on the cover or **Decks** in the header. Copy a trial de
 Draw decks require 50 or more cards, with a separate flag and monster buddy. The four-copy limit excludes the separate buddy; My Buddy! has its printed one-copy and fewer-than-four-buddies restrictions. This builder restricts recipes to cards playable with the chosen flag, even though the original rules permit off-world cards that cannot be played. Rules source: https://en.fc-buddyfight.com/wordpress/wp-content/uploads/BF_Rule_EN.pdf.
 
 Recipes and the current draft are stored under buddyfight-custom-decks-v1 and buddyfight-builder-draft-v1 in this browser. Storage failures are reported; clearing site data loses these saves. No accounts or cloud deck library are included in this stage. Active fights carry a recipe snapshot, so later edits do not change the fight or its rematch. For online play, the server validates a submitted recipe, locks it when play begins, shuffles authoritatively and keeps the opponent recipe and hidden cards private. The room stores only the selected match recipes, not the player’s saved library.
+
+## BT01 · Dragon Chief
+
+All 105 numbered English BT01 cards are included. Parallel/SP artwork is not duplicated as separate playable cards. The builder has a BT01 filter, uses each printing’s original scan in that filter, and shares same-name copy limits with the trial cards. Cards are verified against publisher detail pages; unchanged artwork is recorded in artwork-sources.json under bt01Scans. tools/fetch-bt01.mjs caches primary records, and tools/import-bt01.mjs reproduces the data and image import.
+
+BT01 adds cost-aware call/spell negation windows, optional entry choices, targeted recovery and buffs, set spells and their acts, hidden soul handling, rock-paper-scissors and Checkmate. These run in dist/bt01-engine.js with shared server rules. Existing simulator timing limits remain; this is not a claim of complete tournament rules support. Free counters are exposed in the supported main/battle/call/spell windows, rather than every possible priority point. The original-season printed Ark/Dragon Seal behavior is used.
+
+Run npm test for booster effects, privacy, snapshot/restore and complete mixed-deck computer fights. The opt-in live check supports RUN_LIVE_TESTS=1 and BT01_SMOKE=1 to submit a BT01 recipe to the deployed server.

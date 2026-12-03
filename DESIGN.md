@@ -124,3 +124,5 @@ During a duel, clicking a card selects it or its attacker and opens a non-modal 
 ## Deck workbench
 
 The Decks header entry and Build a deck cover action open a browser-only saved library. Saved decks use small original buddy scans with name, world, card total and Edit/Duplicate/Use deck controls. The editor keeps name/flag/buddy above two working columns: searchable/filterable original-card catalogue on the left and live recipe/checks on the right. Counts update in place with visible keyboard focus. On narrow screens the recipe moves before the pool with native scrolling. White surfaces, fine neutral rules, black type, red save/use actions and blue readiness feedback extend the existing identity. Invalid recipes remain savable drafts but are excluded from duel selection.
+
+BT01 extends the existing workbench rather than adding a second catalogue. The Card set selector includes Dragon Chief; print-equivalent cards keep shared quantities while that filter displays the original BT01 scan. Booster acts use the existing Field abilities control and response strip; optional choices stay in the battlefield response panel. Card inspection remains non-blocking.

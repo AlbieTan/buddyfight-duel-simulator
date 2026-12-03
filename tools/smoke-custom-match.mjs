@@ -5,7 +5,7 @@ const config={window:{}};vm.runInNewContext(fs.readFileSync('dist/multiplayer-co
 const require=createRequire(import.meta.url),{DECKS}=require('../dist/cards.js');
 const seats=await Promise.all(['A','B'].map(async name=>{const client=createClient(url,publishableKey,{auth:{persistSession:false,autoRefreshToken:false}}),r=await client.auth.signInAnonymously();if(r.error)throw r.error;return {name,token:r.data.session.access_token};}));
 async function request(seat,body){const r=await fetch(url+'/functions/v1/duel',{method:'POST',headers:{apikey:publishableKey,Authorization:'Bearer '+seat.token,'Content-Type':'application/json'},body:JSON.stringify(body)}),data=await r.json();if(!r.ok)throw Error(data.error);return data;}
-const recipe={...structuredClone(DECKS.td03),id:'custom-smoke',name:'Custom deck integration check'};
+const recipe=process.env.BT01_SMOKE==='1'?{id:'custom-bt01-smoke',name:'BT01 integration check',flag:DECKS.td07.flag,buddy:'bt010006',recipe:[6,54,82,85,13,5,31,59,30,32,58,57,60].map((n,i)=>({id:'bt01'+String(n).padStart(4,'0'),count:i===12?2:4}))}:{...structuredClone(DECKS.td03),id:'custom-smoke',name:'Custom deck integration check'};
 let a=await request(seats[0],{action:'create',name:'Deckbuilder check A',deck:recipe}),b=await request(seats[1],{action:'join',name:'Deckbuilder check B',room:a.id});
 const room=a.id;let version=b.version;
 async function command(seat,method,args=[]){const v=await request(seats[seat],{action:'command',room,command:{id:crypto.randomUUID(),version,method,args}});version=v.version;return v;}

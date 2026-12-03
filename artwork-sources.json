@@ -2410,5 +2410,952 @@
     "source": "https://tcgcsv.com/docs",
     "category": "Future Card BuddyFight (19)",
     "notes": "Cached set records used to match original TCGplayer scans by printing number. No runtime API requests."
-  }
+  },
+  "bt01Scans": [
+    {
+      "id": "bt010001",
+      "number": "BT01/0001EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0001EN",
+      "image": "assets/bt01/bt010001.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116298_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116298/future-card-buddyfight-dragon-chief-super-armordragon-buster-cannon-dragon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010002",
+      "number": "BT01/0002EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0002EN",
+      "image": "assets/bt01/bt010002.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116300_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116300/future-card-buddyfight-dragon-chief-drum-bunker-dragon-barrier-breaker",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010003",
+      "number": "BT01/0003EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0003EN",
+      "image": "assets/bt01/bt010003.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116302_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116302/future-card-buddyfight-dragon-chief-pile-bunker-dragon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010004",
+      "number": "BT01/0004EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0004EN",
+      "image": "assets/bt01/bt010004.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116303_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116303/future-card-buddyfight-dragon-chief-rebel-belial",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010005",
+      "number": "BT01/0005EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0005EN",
+      "image": "assets/bt01/bt010005.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116305_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116305/future-card-buddyfight-dragon-chief-herb-magician-soichiro-tenjiku",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010006",
+      "number": "BT01/0006EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0006EN",
+      "image": "assets/bt01/bt010006.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116306_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116306/future-card-buddyfight-dragon-chief-demon-lord-asmodai",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010007",
+      "number": "BT01/0007EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0007EN",
+      "image": "assets/bt01/bt010007.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116308_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116308/future-card-buddyfight-dragon-chief-devil-advantage",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010008",
+      "number": "BT01/0008EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0008EN",
+      "image": "assets/bt01/bt010008.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116309_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116309/future-card-buddyfight-dragon-chief-armorknight-demon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010009",
+      "number": "BT01/0009EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0009EN",
+      "image": "assets/bt01/bt010009.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116311_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116311/future-card-buddyfight-dragon-chief-dragon-knight-maximilian",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010010",
+      "number": "BT01/0010EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0010EN",
+      "image": "assets/bt01/bt010010.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116312_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116312/future-card-buddyfight-dragon-chief-day-of-the-dragon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010011",
+      "number": "BT01/0011EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0011EN",
+      "image": "assets/bt01/bt010011.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116313_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116313/future-card-buddyfight-dragon-chief-steel-fist-dragoknuckle",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010012",
+      "number": "BT01/0012EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0012EN",
+      "image": "assets/bt01/bt010012.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116315_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116315/future-card-buddyfight-dragon-chief-gargantua-punisher",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010013",
+      "number": "BT01/0013EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0013EN",
+      "image": "assets/bt01/bt010013.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/207751_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/207751/future-card-buddyfight-dragon-chief-demon-realm-negotiator-gusion",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010014",
+      "number": "BT01/0014EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0014EN",
+      "image": "assets/bt01/bt010014.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116317_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116317/future-card-buddyfight-dragon-chief-magician-of-glass-will-glassart",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010015",
+      "number": "BT01/0015EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0015EN",
+      "image": "assets/bt01/bt010015.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116318_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116318/future-card-buddyfight-dragon-chief-magical-goodbye",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010016",
+      "number": "BT01/0016EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0016EN",
+      "image": "assets/bt01/bt010016.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116319_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116319/future-card-buddyfight-dragon-chief-diabolical-hardcore",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010017",
+      "number": "BT01/0017EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0017EN",
+      "image": "assets/bt01/bt010017.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116321_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116321/future-card-buddyfight-dragon-chief-armorknight-medusa",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010018",
+      "number": "BT01/0018EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0018EN",
+      "image": "assets/bt01/bt010018.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116322_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116322/future-card-buddyfight-dragon-chief-fighting-dragon-demongodol",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010019",
+      "number": "BT01/0019EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0019EN",
+      "image": "assets/bt01/bt010019.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116324_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116324/future-card-buddyfight-dragon-chief-thunder-devastation",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010020",
+      "number": "BT01/0020EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0020EN",
+      "image": "assets/bt01/bt010020.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116325_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116325/future-card-buddyfight-dragon-chief-lord-aura-meditation",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010021",
+      "number": "BT01/0021EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0021EN",
+      "image": "assets/bt01/bt010021.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116326_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116326/future-card-buddyfight-dragon-chief-drum-bunker-dragon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010022",
+      "number": "BT01/0022EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0022EN",
+      "image": "assets/bt01/bt010022.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116328_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116328/future-card-buddyfight-dragon-chief-dragonic-destroy",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010023",
+      "number": "BT01/0023EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0023EN",
+      "image": "assets/bt01/bt010023.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116329_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116329/future-card-buddyfight-dragon-chief-knightenergy",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010024",
+      "number": "BT01/0024EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0024EN",
+      "image": "assets/bt01/bt010024.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116330_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116330/future-card-buddyfight-dragon-chief-blue-dragon-shield",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010025",
+      "number": "BT01/0025EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0025EN",
+      "image": "assets/bt01/bt010025.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116331_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116331/future-card-buddyfight-dragon-chief-dragons-seal",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010026",
+      "number": "BT01/0026EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0026EN",
+      "image": "assets/bt01/bt010026.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116332_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116332/future-card-buddyfight-dragon-chief-demon-programmer-marbas",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010027",
+      "number": "BT01/0027EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0027EN",
+      "image": "assets/bt01/bt010027.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116333_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116333/future-card-buddyfight-dragon-chief-liar-fullfool",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010028",
+      "number": "BT01/0028EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0028EN",
+      "image": "assets/bt01/bt010028.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116334_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116334/future-card-buddyfight-dragon-chief-barriermaster-shadowflash",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010029",
+      "number": "BT01/0029EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0029EN",
+      "image": "assets/bt01/bt010029.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116335_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116335/future-card-buddyfight-dragon-chief-demon-doctor-buer",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010030",
+      "number": "BT01/0030EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0030EN",
+      "image": "assets/bt01/bt010030.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116336_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116336/future-card-buddyfight-dragon-chief-begone",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010031",
+      "number": "BT01/0031EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0031EN",
+      "image": "assets/bt01/bt010031.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116337_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116337/future-card-buddyfight-dragon-chief-nice-one",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010032",
+      "number": "BT01/0032EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0032EN",
+      "image": "assets/bt01/bt010032.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116338_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116338/future-card-buddyfight-dragon-chief-the-ark",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010033",
+      "number": "BT01/0033EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0033EN",
+      "image": "assets/bt01/bt010033.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116339_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116339/future-card-buddyfight-dragon-chief-great-spell-saturday-night-devil-fever",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010034",
+      "number": "BT01/0034EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0034EN",
+      "image": "assets/bt01/bt010034.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116340_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116340/future-card-buddyfight-dragon-chief-gunrod-bechstein",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010035",
+      "number": "BT01/0035EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0035EN",
+      "image": "assets/bt01/bt010035.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116341_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116341/future-card-buddyfight-dragon-chief-axe-dragon-dorcas",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010036",
+      "number": "BT01/0036EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0036EN",
+      "image": "assets/bt01/bt010036.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116342_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116342/future-card-buddyfight-dragon-chief-armorknight-golem",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010037",
+      "number": "BT01/0037EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0037EN",
+      "image": "assets/bt01/bt010037.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116343_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116343/future-card-buddyfight-dragon-chief-armorknight-cerberus",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010038",
+      "number": "BT01/0038EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0038EN",
+      "image": "assets/bt01/bt010038.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116345_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116345/future-card-buddyfight-dragon-chief-saberclaw-dragon-valken",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010039",
+      "number": "BT01/0039EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0039EN",
+      "image": "assets/bt01/bt010039.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116346_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116346/future-card-buddyfight-dragon-chief-armorknight-succubus",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010040",
+      "number": "BT01/0040EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0040EN",
+      "image": "assets/bt01/bt010040.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116347_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116347/future-card-buddyfight-dragon-chief-double-guillotine",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010041",
+      "number": "BT01/0041EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0041EN",
+      "image": "assets/bt01/bt010041.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116348_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116348/future-card-buddyfight-dragon-chief-hysteric-spear",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010042",
+      "number": "BT01/0042EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0042EN",
+      "image": "assets/bt01/bt010042.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116349_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116349/future-card-buddyfight-dragon-chief-drill-bunker",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010043",
+      "number": "BT01/0043EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0043EN",
+      "image": "assets/bt01/bt010043.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116351_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116351/future-card-buddyfight-dragon-chief-king-the-dominator",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010044",
+      "number": "BT01/0044EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0044EN",
+      "image": "assets/bt01/bt010044.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/116352_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/116352/future-card-buddyfight-dragon-chief-buddy-help",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010045",
+      "number": "BT01/0045EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0045EN",
+      "image": "assets/bt01/bt010045.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117031_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117031/future-card-buddyfight-dragon-chief-dragon-knight-masakado",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010046",
+      "number": "BT01/0046EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0046EN",
+      "image": "assets/bt01/bt010046.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117032_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117032/future-card-buddyfight-dragon-chief-dragon-knight-hannibal",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010047",
+      "number": "BT01/0047EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0047EN",
+      "image": "assets/bt01/bt010047.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117033_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117033/future-card-buddyfight-dragon-chief-dragon-knight-jeanne-darc",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010048",
+      "number": "BT01/0048EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0048EN",
+      "image": "assets/bt01/bt010048.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117034_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117034/future-card-buddyfight-dragon-chief-spike-shoulder-dragon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010049",
+      "number": "BT01/0049EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0049EN",
+      "image": "assets/bt01/bt010049.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117035_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117035/future-card-buddyfight-dragon-chief-dragonic-heal",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010050",
+      "number": "BT01/0050EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0050EN",
+      "image": "assets/bt01/bt010050.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117036_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117036/future-card-buddyfight-dragon-chief-the-skies-in-your-hand",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010051",
+      "number": "BT01/0051EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0051EN",
+      "image": "assets/bt01/bt010051.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117037_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117037/future-card-buddyfight-dragon-chief-twin-attack-tactics",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010052",
+      "number": "BT01/0052EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0052EN",
+      "image": "assets/bt01/bt010052.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117038_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117038/future-card-buddyfight-dragon-chief-fallen-angel-of-rage-beleth",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010053",
+      "number": "BT01/0053EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0053EN",
+      "image": "assets/bt01/bt010053.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117039_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117039/future-card-buddyfight-dragon-chief-fire-starter-ganzack",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010054",
+      "number": "BT01/0054EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0054EN",
+      "image": "assets/bt01/bt010054.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117040_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117040/future-card-buddyfight-dragon-chief-demon-realm-death-metal-valefar",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010055",
+      "number": "BT01/0055EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0055EN",
+      "image": "assets/bt01/bt010055.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117041_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117041/future-card-buddyfight-dragon-chief-mage-disciple-rody",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010056",
+      "number": "BT01/0056EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0056EN",
+      "image": "assets/bt01/bt010056.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117042_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117042/future-card-buddyfight-dragon-chief-preacher-of-beauty-gremory",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010057",
+      "number": "BT01/0057EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0057EN",
+      "image": "assets/bt01/bt010057.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117043_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117043/future-card-buddyfight-dragon-chief-trans-flame",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010058",
+      "number": "BT01/0058EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0058EN",
+      "image": "assets/bt01/bt010058.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117044_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117044/future-card-buddyfight-dragon-chief-quick-summon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010059",
+      "number": "BT01/0059EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0059EN",
+      "image": "assets/bt01/bt010059.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117045_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117045/future-card-buddyfight-dragon-chief-abra-cadabra",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010060",
+      "number": "BT01/0060EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0060EN",
+      "image": "assets/bt01/bt010060.png",
+      "original": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/BT01_0060.png",
+      "artworkSource": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0060EN",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010061",
+      "number": "BT01/0061EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0061EN",
+      "image": "assets/bt01/bt010061.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117047_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117047/future-card-buddyfight-dragon-chief-gunrod-stradivarius",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010062",
+      "number": "BT01/0062EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0062EN",
+      "image": "assets/bt01/bt010062.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117048_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117048/future-card-buddyfight-dragon-chief-grassland-dragon-grassrunner",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010063",
+      "number": "BT01/0063EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0063EN",
+      "image": "assets/bt01/bt010063.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117049_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117049/future-card-buddyfight-dragon-chief-clash-dragon-gaelcorga",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010064",
+      "number": "BT01/0064EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0064EN",
+      "image": "assets/bt01/bt010064.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117050_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117050/future-card-buddyfight-dragon-chief-armor-reuse",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010065",
+      "number": "BT01/0065EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0065EN",
+      "image": "assets/bt01/bt010065.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117051_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117051/future-card-buddyfight-dragon-chief-battle-spirit-unite",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010066",
+      "number": "BT01/0066EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0066EN",
+      "image": "assets/bt01/bt010066.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117052_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117052/future-card-buddyfight-dragon-chief-duel-law",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010067",
+      "number": "BT01/0067EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0067EN",
+      "image": "assets/bt01/bt010067.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117053_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117053/future-card-buddyfight-dragon-chief-night-in-the-wild",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010068",
+      "number": "BT01/0068EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0068EN",
+      "image": "assets/bt01/bt010068.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117054_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117054/future-card-buddyfight-dragon-chief-control-unit-suppression-queen",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010069",
+      "number": "BT01/0069EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0069EN",
+      "image": "assets/bt01/bt010069.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117055_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117055/future-card-buddyfight-dragon-chief-combat-unit-guardian-rook",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010070",
+      "number": "BT01/0070EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0070EN",
+      "image": "assets/bt01/bt010070.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117056_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117056/future-card-buddyfight-dragon-chief-skewer",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010071",
+      "number": "BT01/0071EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0071EN",
+      "image": "assets/bt01/bt010071.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117057_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117057/future-card-buddyfight-dragon-chief-buddy-charge",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010072",
+      "number": "BT01/0072EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0072EN",
+      "image": "assets/bt01/bt010072.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117058_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117058/future-card-buddyfight-dragon-chief-chessenergy",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010073",
+      "number": "BT01/0073EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0073EN",
+      "image": "assets/bt01/bt010073.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117059_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117059/future-card-buddyfight-dragon-chief-battlefield-military-band",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010074",
+      "number": "BT01/0074EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0074EN",
+      "image": "assets/bt01/bt010074.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117060_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117060/future-card-buddyfight-dragon-chief-checkmate",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010075",
+      "number": "BT01/0075EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0075EN",
+      "image": "assets/bt01/bt010075.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117061_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117061/future-card-buddyfight-dragon-chief-dragon-knight-alexander",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010076",
+      "number": "BT01/0076EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0076EN",
+      "image": "assets/bt01/bt010076.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117062_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117062/future-card-buddyfight-dragon-chief-steel-gauntlet-dragon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010077",
+      "number": "BT01/0077EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0077EN",
+      "image": "assets/bt01/bt010077.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117063_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117063/future-card-buddyfight-dragon-chief-latale-shield-dragon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010078",
+      "number": "BT01/0078EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0078EN",
+      "image": "assets/bt01/bt010078.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117064_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117064/future-card-buddyfight-dragon-chief-dragon-knight-leonidas",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010079",
+      "number": "BT01/0079EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0079EN",
+      "image": "assets/bt01/bt010079.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117065_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117065/future-card-buddyfight-dragon-chief-dragonic-shoot",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010080",
+      "number": "BT01/0080EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0080EN",
+      "image": "assets/bt01/bt010080.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117066_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117066/future-card-buddyfight-dragon-chief-dragonblade-dragobrave",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010081",
+      "number": "BT01/0081EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0081EN",
+      "image": "assets/bt01/bt010081.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117067_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117067/future-card-buddyfight-dragon-chief-dance-magician-albrecht",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010082",
+      "number": "BT01/0082EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0082EN",
+      "image": "assets/bt01/bt010082.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117068_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117068/future-card-buddyfight-dragon-chief-fallen-angel-paimon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010083",
+      "number": "BT01/0083EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0083EN",
+      "image": "assets/bt01/bt010083.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117069_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117069/future-card-buddyfight-dragon-chief-kenjy-of-the-explosive-fists",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010084",
+      "number": "BT01/0084EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0084EN",
+      "image": "assets/bt01/bt010084.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117070_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117070/future-card-buddyfight-dragon-chief-demon-maestro-bathin",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010085",
+      "number": "BT01/0085EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0085EN",
+      "image": "assets/bt01/bt010085.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117071_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117071/future-card-buddyfight-dragon-chief-demon-knight-aibolos",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010086",
+      "number": "BT01/0086EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0086EN",
+      "image": "assets/bt01/bt010086.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117072_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117072/future-card-buddyfight-dragon-chief-demon-realm-warrior-zepar",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010087",
+      "number": "BT01/0087EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0087EN",
+      "image": "assets/bt01/bt010087.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117073_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117073/future-card-buddyfight-dragon-chief-oops",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010088",
+      "number": "BT01/0088EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0088EN",
+      "image": "assets/bt01/bt010088.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117074_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117074/future-card-buddyfight-dragon-chief-solomons-shield",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010089",
+      "number": "BT01/0089EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0089EN",
+      "image": "assets/bt01/bt010089.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117075_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117075/future-card-buddyfight-dragon-chief-raging-dragon-zargus",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010090",
+      "number": "BT01/0090EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0090EN",
+      "image": "assets/bt01/bt010090.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117076_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117076/future-card-buddyfight-dragon-chief-soaring-dragon-sylphide",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010091",
+      "number": "BT01/0091EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0091EN",
+      "image": "assets/bt01/bt010091.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117077_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117077/future-card-buddyfight-dragon-chief-bloodwind-dragon-elyrseagar",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010092",
+      "number": "BT01/0092EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0092EN",
+      "image": "assets/bt01/bt010092.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117078_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117078/future-card-buddyfight-dragon-chief-armorknight-gargoyle",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010093",
+      "number": "BT01/0093EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0093EN",
+      "image": "assets/bt01/bt010093.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117079_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117079/future-card-buddyfight-dragon-chief-bluechase-dragon-garg",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010094",
+      "number": "BT01/0094EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0094EN",
+      "image": "assets/bt01/bt010094.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117080_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117080/future-card-buddyfight-dragon-chief-earth-shattering-slash",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010095",
+      "number": "BT01/0095EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0095EN",
+      "image": "assets/bt01/bt010095.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117081_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117081/future-card-buddyfight-dragon-chief-boulder-piercing-spear",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010096",
+      "number": "BT01/0096EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0096EN",
+      "image": "assets/bt01/bt010096.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117082_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117082/future-card-buddyfight-dragon-chief-attack-unit-flying-bishop",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010097",
+      "number": "BT01/0097EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0097EN",
+      "image": "assets/bt01/bt010097.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117083_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117083/future-card-buddyfight-dragon-chief-mobile-unit-soldier-pawn",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010098",
+      "number": "BT01/0098EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0098EN",
+      "image": "assets/bt01/bt010098.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117084_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117084/future-card-buddyfight-dragon-chief-battle-unit-knight-fighter",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010099",
+      "number": "BT01/0099EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0099EN",
+      "image": "assets/bt01/bt010099.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117085_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117085/future-card-buddyfight-dragon-chief-royal-fork",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010100",
+      "number": "BT01/0100EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0100EN",
+      "image": "assets/bt01/bt010100.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117086_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117086/future-card-buddyfight-dragon-chief-destruction",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010101",
+      "number": "BT01/0101EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0101EN",
+      "image": "assets/bt01/bt010101.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117087_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117087/future-card-buddyfight-dragon-chief-neutralize",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010102",
+      "number": "BT01/0102EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0102EN",
+      "image": "assets/bt01/bt010102.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117088_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117088/future-card-buddyfight-dragon-chief-pawn-storm",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010103",
+      "number": "BT01/0103EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0103EN",
+      "image": "assets/bt01/bt010103.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117089_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117089/future-card-buddyfight-dragon-chief-burning-sword",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010104",
+      "number": "BT01/0104EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0104EN",
+      "image": "assets/bt01/bt010104.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117090_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117090/future-card-buddyfight-dragon-chief-burning-dagger",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    },
+    {
+      "id": "bt010105",
+      "number": "BT01/0105EN",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT01%2F0105EN",
+      "image": "assets/bt01/bt010105.jpg",
+      "original": "https://tcgplayer-cdn.tcgplayer.com/product/117091_in_1000x1000.jpg",
+      "artworkSource": "https://www.tcgplayer.com/product/117091/future-card-buddyfight-dragon-chief-jackknife-dragon",
+      "rights": "© Bushiroad and credited artists. Original scan unchanged."
+    }
+  ]
 }

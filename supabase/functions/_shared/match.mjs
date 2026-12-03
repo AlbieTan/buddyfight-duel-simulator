@@ -33,7 +33,7 @@ export function applyCommand(room,user,command,random=secureRandom){
  case 'soulguard':check(typeof args[0]==='boolean','Choose whether to use Soulguard.');g.soulguard(args[0]);break;
  case 'evolve':slot(args[0]);check(C[args[1]],'Choose an available evolution.');g.evolve(args[0],args[1]);break;
  case 'raid':slot(args[0]);slot(args[1]);g.raid(args[0],args[1]);break;
- case 'ability':check(integer(args[0],0,3),'Choose a field card.');check(['gunrod','bypass','absorb','fullfire'].includes(args[1]),'Unknown monster ability.');g.ability(args[0],args[1],flipKey(args[2],seat));break;
+ case 'ability':check(integer(args[0],0,100),'Choose a field card.');check(['gunrod','bypass','absorb','fullfire','shadowflash','volcanic','stradivarius','nightWild','danceroom','dragonSeal'].includes(args[1]),'Unknown monster ability.');g.ability(args[0],args[1],flipKey(args[2],seat));break;
  case 'choose':check(typeof args[0]==='string'&&args[0].length<=40,'Choose an available option.');g.choose(flipKey(args[0],seat));break;
  case 'decline':g.decline();break;
  case 'secret':uid(args[0]);g.secret(args[0]);break;
@@ -46,12 +46,12 @@ export function applyCommand(room,user,command,random=secureRandom){
 const hidden=()=>({id:null,uid:null,rest:false,souls:[],hidden:true});
 function publicDeck(d){return {id:d.id,name:d.name,world:d.world,flag:d.flag,buddy:d.buddy,custom:!!d.custom,code:d.custom?'Saved':d.code};}
 export function projectRoom(room,user){
- const seat=seatOf(room,user);check(seat>=0,'You do not have access to this room.',403);const result={id:room.id,version:room.version,status:room.status,seat,host:seat===0,players:[{name:room.host_name,deck:room.host_deck,selection:room.host_recipe?.id||room.host_deck,deckInfo:publicDeck(room.host_recipe||DECKS[room.host_deck]),ready:room.host_ready,joined:true},{name:room.guest_name,deck:room.guest_deck,selection:room.guest_recipe?.id||room.guest_deck,deckInfo:publicDeck(room.guest_recipe||DECKS[room.guest_deck]),ready:room.guest_ready,joined:!!room.guest_id}].map((_,i,a)=>a[seat?1-i:i]),game:null,choices:{spells:{},evolutions:{}}};
+ const seat=seatOf(room,user);check(seat>=0,'You do not have access to this room.',403);const result={id:room.id,version:room.version,status:room.status,seat,host:seat===0,players:[{name:room.host_name,deck:room.host_deck,selection:room.host_recipe?.id||room.host_deck,deckInfo:publicDeck(room.host_recipe||DECKS[room.host_deck]),ready:room.host_ready,joined:true},{name:room.guest_name,deck:room.guest_deck,selection:room.guest_recipe?.id||room.guest_deck,deckInfo:publicDeck(room.guest_recipe||DECKS[room.guest_deck]),ready:room.guest_ready,joined:!!room.guest_id}].map((_,i,a)=>a[seat?1-i:i]),game:null,choices:{spells:{},evolutions:{},abilities:[]}};
  if(!room.state)return result;const g=Duel.restore(room.state),state=clone(room.state),own=g.p(seat),opponent=1-seat;
  state.players=[state.players[seat],state.players[opponent]];for(let i=0;i<2;i++){const p=state.players[i];if(i===1&&p.deckDefinition)p.deckDefinition=publicDeck(p.deckDefinition);p.deck=p.deck.map(hidden);p.gauge=p.gauge.map(hidden);if(i===1)p.hand=p.hand.map(hidden);p.field=p.field.map(c=>c?{...c,souls:c.souls.map(hidden)}:null);if(p.item)p.item.souls=p.item.souls.map(hidden);if(i===1)for(const set of p.sets||[]){set.souls=set.souls.map(hidden);delete set.searchChoice;}}
- state.active=seat?1-state.active:state.active;state.first=seat?1-state.first:state.first;if(state.winner!==null&&state.winner!==-1)state.winner=seat?1-state.winner:state.winner;state.pending=mapOwners(state.pending,seat);if(state.pending?.owner===1&&state.pending.options)state.pending.options=[];state.queue=[];delete state.nextUid;state.online=true;
+ state.active=seat?1-state.active:state.active;state.first=seat?1-state.first:state.first;if(state.winner!==null&&state.winner!==-1)state.winner=seat?1-state.winner:state.winner;state.pending=mapOwners(state.pending,seat);if(state.pending?.owner===1&&state.pending.options)state.pending.options=[];if(state.pending){delete state.pending.call;delete state.pending.cast;delete state.pending.firstChoice;}state.queue=[];delete state.nextUid;state.online=true;
  // Only legal, owner-visible choices are projected. Neither deck order is transmitted.
  for(const c of own.hand){const legal=g.canSpell(c.uid,seat);result.choices.spells[c.uid]={legal,options:legal?mapOwners(g.spellOptions(c.uid,seat),seat).sort((a,b)=>String(a.key).localeCompare(String(b.key))):[]};}
  own.field.forEach((c,slot)=>{if(c&&C[c.id].effect==='jack')result.choices.evolutions[slot]=[...new Set(own.deck.filter(x=>C[x.id].name.includes('Jackknife')).map(x=>x.id))].sort();});
- result.game=state;return result;
+ result.choices.abilities=mapOwners(g.boosterAbilities?.(seat)||[],seat);for(const p of state.players)for(const set of p.sets||[])if(['dragonSeal','ark'].includes(C[set.id].effect))set.souls=set.souls.map(hidden);result.game=state;return result;
 }
