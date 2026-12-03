@@ -12,7 +12,7 @@ Choose each side’s deck from the native selectors and preview its setup before
 
 ## Arena and deck viewer
 
-A matchup cover leads into a flat white, black, logo-red and blue arena with corner player HUDs, phase display, and a bottom hand dock. The user-supplied original-series logo and official card back are local, unchanged assets. The mat keeps gauge left, a raised center and lower side hexagons, actual flag/item and buddy below, and drop/deck right. The entire opponent mat rotates 180 degrees. Zones and piles are interactive; details and battle history open in dialogs.
+A matchup cover leads into a flat white, black, logo-red and blue arena with corner player HUDs, phase display, and a bottom hand dock. During a duel, only the logo remains from the page header. Click a hand card for immediate details and its legal actions; no separate Card details button is needed. The user-supplied original-series logo and official card back are local, unchanged assets. The mat keeps gauge left, a raised center and lower side hexagons, actual flag/item and buddy below, and drop/deck right. The entire opponent mat rotates 180 degrees. Zones and piles are interactive; details and battle history open in dialogs.
 
 Choose **Decks** or either deck pile to inspect the current lobby selections or active fight’s 52-card setups: a complete 50-card starting recipe plus a flag and buddy separated from the retail list. Copy counts, type totals, search, filters, and card details are available. Hidden draw order and identities of remaining hidden cards are never exposed. Dialogs pause the computer; closing them resumes it. Arrow keys switch deck tabs.
 

@@ -112,3 +112,9 @@ Future motion changes consult MOTION.md. Dialogs enter from the active trigger's
 - Don't restore the superseded navy-and-gold theme.
 - Don't add decorative motion controls where no interaction needs them.
 - Don't reveal draw order or an opponent's hidden cards.
+
+## Full-screen duel
+
+`dist/duel.css` owns the duel composition after brand.css. During play, the regular header is reduced to the unchanged logo at the top left; its title and navigation are hidden. The arena fills 100dvh without page scrolling. Top and bottom status rails frame the two mats, with phase controls above and a dedicated hand/action dock below. Preserve opposing mat rotation and all Buddyfight zone positions. The cover uses automatic inline margins to center the complete selection layout at wide viewports.
+
+Clicking a hand card immediately opens its details, correct world, and legal action buttons. Actions close the viewer and continue charge/call/equip/cast on the board. Clicking an occupied field card opens its details too; placement and attack target clicks retain their gameplay meaning. The old bottom Card details button is removed.
