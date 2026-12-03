@@ -34,3 +34,16 @@ body.in-duel{overflow:hidden}.in-duel #app,.in-duel .game-layout.simulator-layou
 @media(max-width:600px){.in-duel .battle-stage .mat{bottom:107px}.in-duel .hand{height:98.7px;padding-top:0}.in-duel .hand-card{flex-basis:79.2px}.in-duel .hand-card img{height:107.1px}.in-duel .arena-tools{bottom:76px;left:60px;right:8px;flex-direction:row}.in-duel .arena-tools .exit-fight{order:0}.in-duel .hand-count{font-size:10px;margin-bottom:0}.in-duel .recent-log{left:5px;top:320px;bottom:118px;width:45px;padding:6px 4px}.in-duel .recent-log h2{font-size:8px;margin-bottom:6px}.in-duel .recent-log li{font-size:8px;-webkit-line-clamp:5}.in-duel .recent-log li span{font-size:7px}.in-duel .recent-log ol{gap:7px}.in-duel .hand:has(.hand-card:nth-child(n+5)){overflow-x:auto;overflow-y:hidden;height:148.7px;margin-top:-50px;padding-top:30px}}
 
 @media(max-width:600px){.in-duel .player-hud.you{bottom:auto}.in-duel .arena-tools{top:75px;bottom:auto;left:92px;right:8px;flex-wrap:nowrap;align-items:center;z-index:6}.in-duel .hand-count{flex:1;margin:0;text-align:left;font-size:9px}.in-duel .arena-tools .exit-fight{font-size:9px;min-height:25px}.in-duel .arena-tools button{padding-inline:5px}}
+
+/* Status panels straddle the actual playmat seam, with one public hand marker each. */
+.in-duel .status-rail{position:absolute;right:14px;top:calc(50% - 53px);transform:translateY(-50%);display:flex;flex-direction:column;gap:16px;width:150px}
+.in-duel .status-rail .playerbar.player-hud{position:static;inset:auto;width:100%;max-width:none;transform:none}
+.in-duel .hand-summary{grid-column:1 / -1;display:flex;align-items:center;gap:9px;margin-top:3px;font-size:11px;line-height:1.3}
+.in-duel .hand-summary img{width:27px;height:38px;object-fit:contain;flex:none}
+.in-duel .recent-log{overflow-y:auto;scrollbar-width:thin;height:auto;bottom:auto;max-height:calc(100% - 426px)}
+.in-duel .recent-log li{display:block;-webkit-line-clamp:unset;overflow:visible;white-space:normal;text-overflow:clip}
+@media(min-height:900px) and (min-width:900px){.in-duel .status-rail{top:calc(50% - 62px)}}
+@media(max-width:900px) and (min-width:601px){.in-duel .status-rail{width:134px;top:calc(50% - 48.5px)}}
+@media(max-width:600px){.in-duel .status-rail{left:92px;right:7px;top:9px;width:auto;transform:none;flex-direction:row;gap:8px}.in-duel .status-rail .playerbar.player-hud{width:calc((100% - 8px)/2);max-width:none;padding:5px}.in-duel .hud-stats{margin-top:4px;gap:3px 5px}.in-duel .hand-summary{font-size:8px;gap:4px;margin:0}.in-duel .hand-summary img{width:12px;height:17px}.in-duel .recent-log{max-height:calc(100% - 438px)}.in-duel .arena-tools{left:auto}.in-duel .status-rail .identity small{font-size:7px}}
+
+@media(max-width:600px){.in-duel .arena-tools{top:96px}.in-duel .battle-stage .mat{top:127px}}
