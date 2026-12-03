@@ -1,0 +1,740 @@
+[
+  {
+    "no": "TD06/0001EN",
+    "name": "Purgatory Knights, Malice Force Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0001EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Armordragon / White Dragon",
+      "Size": "3",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]\n■ When this card enters the field, destroy a monster on your opponent's field!",
+      "Flavor Text": "Offer up all your death and sufferings to my aide, Demios.",
+      "Illustrator": "萩谷薫"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0001EN"
+  },
+  {
+    "no": "TD06/0002EN",
+    "name": "There is Only Death, Dalleon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0002EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon/ Death",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "9000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]\n■ \"Spectral Strike\" When an attack by this card destroys your opponent's monster, deal 2 damage to your opponent.",
+      "Flavor Text": "Death is equal to all. To the heroes, to the slaves, and to you.",
+      "Illustrator": "Hayaken"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0002EN"
+  },
+  {
+    "no": "TD06/0003EN",
+    "name": "Black Dragon, Dividers",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0003EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Bonds, promises, vows -- I exist to break all that consists of this world.",
+      "Illustrator": "かにぱん"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0003EN"
+  },
+  {
+    "no": "TD06/0004EN",
+    "name": "Death Ruler, Abriel",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0004EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Deep",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■ \"Shadow Dive\" This card can attack your opponent even if there is a monster in your opponent's center!",
+      "Flavor Text": "Let's shoot more holes into you. Even more so than me!",
+      "Illustrator": "前河悠一"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0004EN"
+  },
+  {
+    "no": "TD06/0005EN",
+    "name": "Black Dragon, Tarandus",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0005EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Scatter. And turn into waste.",
+      "Illustrator": "猫えモン"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0005EN"
+  },
+  {
+    "no": "TD06/0006EN",
+    "name": "Purgatory Knights, Giant Scissor Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0006EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Armordragon / White Dragon",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Residing within the obnoxious gases of the demonic realm, his weapon changes in appearance. As though it is reflecting his lunacy.",
+      "Illustrator": "萩谷薫"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0006EN"
+  },
+  {
+    "no": "TD06/0007EN",
+    "name": "Black Dragon, Death Gracia",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0007EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "■ \"Spectral Strike\" When an attack by this card destroys your opponent's monster, deal 1 damage to your opponent.",
+      "Flavor Text": "Black dragons do not cause disasters. Black dragons are the disasters.",
+      "Illustrator": "RARE ENGINE"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0007EN"
+  },
+  {
+    "no": "TD06/0008EN",
+    "name": "Black Dragon, Decipiens",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0008EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "3000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]",
+      "Flavor Text": "Shatter. And turn into ash.",
+      "Illustrator": "猫えモン"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0008EN"
+  },
+  {
+    "no": "TD06/0009EN",
+    "name": "Purgatory Knights, Blackknife Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0009EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Armordragon / White Dragon",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "-",
+      "Flavor Text": "In the never-ending battles, the views of the hero changed. From defending the world, to destroying it.",
+      "Illustrator": "萩谷薫"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0009EN"
+  },
+  {
+    "no": "TD06/0010EN",
+    "name": "Death Ruler, Alea",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0010EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Deep",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■Your opponent's monster in front of this card　gets defense -3000!",
+      "Flavor Text": "Congratulations! A prize it is! Unfortunately, it's for me.",
+      "Illustrator": "BISAI"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0010EN"
+  },
+  {
+    "no": "TD06/0011EN",
+    "name": "Death Damage",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0011EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Destroy a monster on your opponent's field!",
+      "Flavor Text": "Using a magical sickle, this is a piece of cake.",
+      "Illustrator": "かにぱん"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0011EN"
+  },
+  {
+    "no": "TD06/0012EN",
+    "name": "Sudden DEATH!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0012EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 1 gauge]\n■[Counter] Destroy a size 1 or less monster on your opponent's field.",
+      "Flavor Text": "The red eyes are a sign of lunacy. The weak cannot escape.",
+      "Illustrator": "夕霧"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0012EN"
+  },
+  {
+    "no": "TD06/0013EN",
+    "name": "Vampire Fang",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0013EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Charge",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter] Put two cards from the top of your deck into your gauge.",
+      "Flavor Text": "Gueheheheh! I'll consume it all like this.",
+      "Illustrator": "しろー大野"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0013EN"
+  },
+  {
+    "no": "TD06/0014EN",
+    "name": "Black Revenger",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0014EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon / Get",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have 5 life or less.\n■[Cast Cost] [Pay 1 gauge]\n■ Choose up to one size 1 and up to one size 2 monsters from your drop zone, and put them into your hand.",
+      "Flavor Text": "Feeding on despair, they are resurrected from the black pool.",
+      "Illustrator": "かにぱん"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0014EN"
+  },
+  {
+    "no": "TD06/0015EN",
+    "name": "Midnight Shadow",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0015EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card during an attack on your opponent's turn.\n■[Counter] If it is not a link attack, nullify the attack.",
+      "Flavor Text": "How 'bout challenging me in another 100 years, yeah?",
+      "Illustrator": "BISAI"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0015EN"
+  },
+  {
+    "no": "TD06/0016EN",
+    "name": "Death Claw, Grim Reaper",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0016EN",
+      "Card Type": "Item",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "3",
+      "Power": "4000",
+      "Ability/Effect": "■[Equip Cost] [Pay 2 gauge]",
+      "Flavor Text": "To take lives. It is created for that sole purpose.",
+      "Illustrator": "みがお"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0016EN"
+  },
+  {
+    "no": "TD06/0017EN",
+    "name": "Black Sword, Heartbreaker",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0017EN",
+      "Card Type": "Item",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "-",
+      "Flavor Text": "The hearts of humans, are so easily shattered.",
+      "Illustrator": "みがお"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0017EN"
+  },
+  {
+    "no": "TD06/0018EN",
+    "name": "Demonic Strike Arts, Death Requiem",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0018EN",
+      "Card Type": "Impact",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if your opponent has 3 life or less, and your opponent has no monsters on the field.\n■[Cast Cost] [Pay 2 gauge]\n■ Deal 3 damage to your opponent!",
+      "Flavor Text": "The sword of purgatory shows the path. The path said to be the route to the underworld.",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0018.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0018EN"
+  },
+  {
+    "no": "TD06/0019EN",
+    "name": "Darkness Dragon World",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD06/0019EN",
+      "Card Type": "Flag",
+      "World": "Darkness Dragon World",
+      "Attribute": "",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use <Darkness Dragon World> and <Generic> cards.",
+      "Flavor Text": "-"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0019.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0019EN"
+  },
+  {
+    "no": "TD07/0001EN",
+    "name": "Champion Wrestler Asmodai",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0001EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "3",
+      "Defense": "1000",
+      "Critical": "9000",
+      "Power": "2",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■\"Back-drop as Many Times as You Like\" When this card enters the field, you may discard as many cards as you like from your hand. If you do, destroy cards on your opponent's field equal to the number of cards you discarded from your hand.\n[Doubl Attack]",
+      "Flavor Text": "Okada! Let's have a showdown!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0001EN"
+  },
+  {
+    "no": "TD07/0002EN",
+    "name": "Dance! Asmodai",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0002EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "2",
+      "Defense": "1000",
+      "Critical": "6000",
+      "Power": "2",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]\n■ When this card enters the field, draw a card.",
+      "Flavor Text": "I can do ballroom dancing too, you know? Although I have only myself to dance with…",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0002EN"
+  },
+  {
+    "no": "TD07/0003EN",
+    "name": "Fallen Angel of Rage, Beleth",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0003EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "4000",
+      "Power": "3",
+      "Ability/Effect": "",
+      "Flavor Text": "Uooo! I will strike down theeeee!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0003EN"
+  },
+  {
+    "no": "TD07/0004EN",
+    "name": "Demon Realm Death Metal, Valefar",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0004EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "5000",
+      "Power": "1",
+      "Ability/Effect": "",
+      "Flavor Text": "Listen to my roar!!!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0004EN"
+  },
+  {
+    "no": "TD07/0005EN",
+    "name": "Let's Play! Asmodai",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0005EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "5000",
+      "Power": "1",
+      "Ability/Effect": "■ When this card enters the field, if you have a card with \"Asmodai\" in its card name in your drop zone, you gain 1 life.",
+      "Flavor Text": "There is no need to choose. Let's play everything!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0005EN"
+  },
+  {
+    "no": "TD07/0006EN",
+    "name": "Fallen Angel, Paimon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0006EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "4000",
+      "Power": "2",
+      "Ability/Effect": "",
+      "Flavor Text": "Being a demons isn't all bad.\nAlthough it took almost 1,200 years to accept it.",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0006EN"
+  },
+  {
+    "no": "TD07/0007EN",
+    "name": "Demon Realm Warrior, Zepar",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0007EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2000",
+      "Power": "2",
+      "Ability/Effect": "",
+      "Flavor Text": "Let's go!! Top Side Blaster!!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0007EN"
+  },
+  {
+    "no": "TD07/0008EN",
+    "name": "Event Producer Aym",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0008EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "1",
+      "Defense": "6000",
+      "Critical": "2000",
+      "Power": "1",
+      "Ability/Effect": "",
+      "Flavor Text": "Alright, let's bring up the heat!!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0008EN"
+  },
+  {
+    "no": "TD07/0009EN",
+    "name": "Oops!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0009EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Magic Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 2 gauge]\n■[Counter] Return a monster, item, or spell on the field to its owner's hand.",
+      "Flavor Text": "\"Where's my dorayaki, yo!?\"\n\"Tetsuya, you won't be able to find what you're searching for just by looking ahead., \"",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0009EN"
+  },
+  {
+    "no": "TD07/0010EN",
+    "name": "Key of Solomon, First Volume",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0010EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Magic Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter]Put the top two cards from your deck into the gauge.",
+      "Flavor Text": "The first volume states the way to negotiate with the 72 Pillars. As demons have a terrible memory, you should greet them as if you had known them for a while, even if summoned for the first time. \"Long time no see!\"",
+      "Illustrator": "GOD TAIL"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0010EN"
+  },
+  {
+    "no": "TD07/0011EN",
+    "name": "Speed Summon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0011EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Summon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card during your opponent's turn.\n■[Counter] Call a monster from your hand by paying its [Call Cost], and for this turn, that monster gets power+2000 and defense +2000!",
+      "Flavor Text": "Umph!!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0011EN"
+  },
+  {
+    "no": "TD07/0012EN",
+    "name": "Nice one!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0012EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Magic Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 1 gauge]\n■Draw two cards. You may only cast \"Nice one!\" once per turn.",
+      "Flavor Text": "All riiiiight!!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0012EN"
+  },
+  {
+    "no": "TD07/0013EN",
+    "name": "Solomon's Shield",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0013EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Magic Power/Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■You may only cast this card during an attack on yo+ur opponent's turn.\n■[Counter] Nullify the attack if it is not a link attack.",
+      "Flavor Text": "The spells that 72 Pillars cast are versatile. Even shields are applicable to different situations. As a sunshade, for example.",
+      "Illustrator": "XEBEC"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0013EN"
+  },
+  {
+    "no": "TD07/0014EN",
+    "name": "Chillax!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0014EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 1 gauge]\n■[Counter] The next time damage would be dealt to you this turn, it is reduced to 0, and you gain 1 life!",
+      "Flavor Text": "Hey it's not good to overexert yourself, YO!",
+      "Illustrator": "XEBEC"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0014EN"
+  },
+  {
+    "no": "TD07/0015EN",
+    "name": "I'm Wicked!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0015EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 1 gauge]\n■[Set] （This card remains on the field.）\n■ 《72 Pillars》 on your center gets power+2000 and defense+2000!!\n■ You may only [Set] one \"I'm Wicked!\" on your field.",
+      "Flavor Text": "Heyo! No. 1 of the Demon World! You're the Demon Lord! THE traitor!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0015EN"
+  },
+  {
+    "no": "TD07/0016EN",
+    "name": "Gunrod, Bechstein",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0016EN",
+      "Card Type": "Item",
+      "World": "Magic World",
+      "Attribute": "Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "3000",
+      "Power": "1",
+      "Ability/Effect": "■[Equip Cost][Pay 1 gauge]\n■【Act】 You may [Rest] this card. If you do, deal 1 damage to your opponent.",
+      "Flavor Text": "The very first Gunrod, Not having any extra features is one of its sales point.",
+      "Illustrator": "みがお"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0016EN"
+  },
+  {
+    "no": "TD07/0017EN",
+    "name": "Asmodai Eternal Rolling Back-drop!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0017EN",
+      "Card Type": "Impact",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 3 gauge]\n■ Reveal 5 cards from the top of your deck. Deal damage to your opponent equal to 1 plus the number of cards revealed with \"Asmodai\" in its card name!! Then, put the cards revealed on the bottom of your deck in any order.",
+      "Flavor Text": "",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0017EN"
+  },
+  {
+    "no": "TD07/0018EN",
+    "name": "Magic World",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "TD07/0018EN",
+      "Card Type": "Flag",
+      "World": "Magic World",
+      "Attribute": "",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use ＜Magic World＞ and ＜Generic＞ cards.",
+      "Flavor Text": ""
+    },
+    "image": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0018.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0018EN"
+  }
+]

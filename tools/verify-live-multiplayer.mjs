@@ -6,12 +6,12 @@ async function request(player,body,expected=200){const r=await fetch(url+'/funct
 let roomId;
 try{
 const [a,b,outsider]=await Promise.all([guest(),guest(),guest()]);
-const made=await request(a,{action:'create',name:'Verification A',deck:'td04'});roomId=made.id;assert.equal(made.status,'waiting');
+const made=await request(a,{action:'create',name:'Verification A',deck:'td06'});roomId=made.id;assert.equal(made.status,'waiting');
 await a.client.realtime.setAuth();let notices=0;const channel=a.client.channel('duel:'+roomId,{config:{private:true}}).on('broadcast',{event:'changed'},()=>notices++);channels.push([a.client,channel]);await new Promise((resolve,reject)=>{const timeout=setTimeout(()=>reject(Error('Realtime subscription timed out')),10000);channel.subscribe((status,error)=>{if(status==='SUBSCRIBED'){clearTimeout(timeout);resolve();}if(['CHANNEL_ERROR','TIMED_OUT'].includes(status)){clearTimeout(timeout);reject(Error('Realtime '+status+': '+(error?.message||'')));}});});
 await request(outsider,{action:'view',room:roomId},403);
 const joined=await request(b,{action:'join',room:roomId,name:'Verification B'});assert.equal(joined.players[0].name,'Verification B');
 const send=async(p,method,args=[])=>{const view=await request(p,{action:'view',room:roomId});return request(p,{action:'command',room:roomId,command:{id:crypto.randomUUID(),version:view.version,method,args}});};
-await send(b,'deck',['td05']);await send(a,'ready',[true]);await send(b,'ready',[true]);
+await send(b,'deck',['td07']);await send(a,'ready',[true]);await send(b,'ready',[true]);
 let av=await request(a,{action:'view',room:roomId}),bv=await request(b,{action:'view',room:roomId});assert.equal(av.status,'playing');assert.equal(bv.status,'playing');assert.equal(av.game.active,1-bv.game.active);for(const v of [av,bv]){assert.ok(v.game.players[1].hand.every(c=>c.id===null&&c.uid===null));for(const p of v.game.players)assert.ok(p.deck.every(c=>c.id===null&&c.uid===null));}
 const active=av.game.active===0?a:b,inactive=active===a?b:a;const wrong=await request(inactive,{action:'view',room:roomId});await request(inactive,{action:'command',room:roomId,command:{id:crypto.randomUUID(),version:wrong.version,method:'advance',args:[]}},403);
 await send(active,'charge',[null]);const current=await request(active,{action:'view',room:roomId});assert.equal(current.game.phase,'main');

@@ -1,21 +1,23 @@
 ---
-name: Buddyfight · Dragon Duel
-description: A nostalgic Dragon World tabletop duel with original card scans.
+name: Buddyfight · Duel Simulator
+description: Original Buddyfight cards on a clear, flat tabletop interface.
 colors:
-  bg: "#06101e"
-  panel: "#0c2037"
-  line: "#345c80"
-  ink: "#f4f8ff"
-  muted: "#adc3db"
-  red: "#e72d35"
-  teal: "#65baff"
-  gold: "#ffd36b"
+  primary: "#df1d2c"
+  primary-hover: "#bd1421"
+  blue: "#007c9e"
+  blue-text: "#00738f"
+  bg: "#ffffff"
+  panel: "#ffffff"
+  mat: "#f3f3f3"
+  ink: "#161616"
+  muted: "#565b60"
+  line: "#d5d5d5"
 typography:
   display:
     fontFamily: "Barlow, Segoe UI, sans-serif"
-    fontSize: "clamp(3.2rem, 6vw, 6rem)"
+    fontSize: "clamp(36px, 4.2vw, 58px)"
     lineHeight: 0.95
-    letterSpacing: "-0.03em"
+    letterSpacing: "-0.025em"
   headline:
     fontFamily: "Barlow, Segoe UI, sans-serif"
     fontSize: "2rem"
@@ -25,61 +27,88 @@ typography:
     fontSize: "16px"
     lineHeight: 1.45
 rounded:
-  button: "5px"
+  button: "6px"
   hand-card: "4px"
-  zone: "6px"
+  dialog: "14px"
   playmat: "0px"
 spacing:
   button-padding: "9px 14px"
 components:
   button-primary:
-    backgroundColor: "#d92532"
-    textColor: "#ffffff"
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.bg}"
+    rounded: "{rounded.button}"
+    padding: "{spacing.button-padding}"
+  button-primary-hover:
+    backgroundColor: "{colors.primary-hover}"
+  button-outline:
+    backgroundColor: "{colors.bg}"
+    textColor: "{colors.ink}"
     rounded: "{rounded.button}"
     padding: "{spacing.button-padding}"
 ---
-# Dragon Duel
+# Design System: Buddyfight · Duel Simulator
 
 ## Overview
 
-An unofficial Buddyfight duel simulator using the publisher's unchanged logo and card back, original card scans, and an energetic blue/red/white/gold arena. The matchup cover previews independently selected player and computer trial decks before the full arena. The authoritative visual overrides are in dist/arena.css, loaded after style.css and playmat.css.
+**Creative North Star: "The Buddyfight Table"**
+
+Original card scans and the supplied Buddyfight logo carry the game's character. A flat white interface keeps rules, choices, and cards readable, with red for committed actions and a small amount of blue for focus and player cues. The supplied logo and original artwork retain their own colors; interface surfaces have no gradients.
+
+The authoritative theme is dist/brand.css, loaded after style.css, playmat.css, and arena.css. The older sheets provide structure and responsive geometry; the brand sheet owns the current palette and control treatment.
+
+**Key Characteristics:**
+
+- White surfaces and black text.
+- Red actions and restrained blue cues.
+- Original card artwork as the visual focus.
+- Physical Buddyfight zone arrangement.
+- Purposeful motion with reduced-motion support.
 
 ## Colors
 
-Deep blue supports bright white text, vivid red actions, blue player cues, and gold life totals and selections. The player HUD has a blue edge; the opponent HUD has a red edge. Active phase is red with white text. The previous parchment/bronze treatment is superseded by the blue arena artwork. The frontmatter records current reusable CSS tokens; the legacy teal variable now supplies sky blue.
+Primary red marks main actions, the current phase, life totals, and the opponent's HUD edge. Blue marks keyboard focus, links, selected hand cards, and the player's HUD edge. White and pale neutral surfaces distinguish controls, the playmat, and the action dock. Muted text stays readable against these surfaces.
+
+**The Artwork Rule.** Keep the supplied logo, official card back, and card scans unchanged; apply the flat palette to the interface around them.
 
 ## Typography
 
-Barlow Condensed is locally bundled and registered as Barlow, with Segoe UI fallback. Matchup and phase headings use condensed italic capitals; rules and controls use system sans. Game statistics and pile counts use tabular numbers.
+Locally bundled Barlow Condensed, registered as Barlow, supplies the condensed display voice. Segoe UI supplies body copy, controls, and rules. Lobby headings use upright condensed capitals; the arena retains italic phase headings. Statistics and pile counts use tabular numerals. Small arena labels remain subordinate to the card artwork and action prompt.
 
 ## Layout
 
-The cover pairs two buddy scans around a gold VS, each with a labeled native deck selector, world, description, and setup preview. Start duel and optional Resume saved duel sit below. The official logo anchors the header. The duel fills the available width: phase display upper left, opponent HUD upper right, player HUD lower left, battle tools lower right. A centered two-part mat retains gauge left, raised center above side hexagons, flag/item and buddy below, and drop/deck right. The whole opponent mat rotates 180 degrees. The selected world’s actual flag occupies the fighter area; an equipped item overlaps it.
+The header holds the supplied logo, Duel Simulator title, and outlined controls. It is 92px tall on desktop and wraps into a 116px header at 600px and below. The matchup page pairs independently selected buddy scans around a red VS, with native deck selectors above and actions below. Each side retains its own deck-preview control.
 
-Desktop arena height follows the viewport below the 78px header, with a 760px minimum. A hand dock and contextual action bar sit beneath the battle stage; card details and battle log open as dialogs. At 1000px and below the mat has wider relative coverage and more clearance for HUDs. At 600px and below the header is 108px, the battle stage is 610px, the mat has 8px side insets, HUDs compact into opposite corners, and the hand scrolls horizontally. The action bar stacks prompt above wrapped actions. Desktop hand cards are 78px wide; at 600px they are 75px. Tall desktop viewports enlarge the hand.
+The arena preserves the raised center, side monster hexagons, gauge left, flag/item and buddy behind the monsters, and deck/drop right. The whole opposing mat rotates 180 degrees. Corner HUDs and phase controls sit around the mat; the hand dock and contextual actions sit below it. At small widths the hand scrolls horizontally and the action bar stacks. The 600px and 1000px breakpoints adapt the board and HUD spacing rather than changing the rules' spatial arrangement.
+
+Online setup uses full-page create/join forms and a paired room lobby. Small screens stack entry forms while retaining side-by-side fighter previews. The invite field and readiness controls stay near the deck choices.
 
 ## Elevation & Depth
 
-Blue radial lighting, fine diagonal lines, and clipped arena borders establish the stage. Original scans remain unchanged with small shadows. Corner HUDs use opaque dark surfaces and restrained shadows; dialogs dim the arena behind them. The dock stays visually connected to the field rather than floating over it.
+Flat white and pale neutral surfaces establish the default. Fine borders divide controls and zones. Original cards receive a soft offset shadow in the matchup preview; HUD shadows are restrained. Dialogs use a larger offset shadow and a dark, unblurred backdrop. No radial lighting or gradient surfaces belong to the current identity.
 
 ## Shapes
 
-Raised hexagonal monster zones preserve the reference's physical arrangement. Navy HUDs and buttons have compact corners, while scans remain portrait rectangles. Rested cards rotate within their fixed zones. Gold selection and focus cues contrast with blue translucent legal-placement highlights.
+Buttons have gently curved compact corners. Dialogs use broader corners around their padded contents; preserve the user's outer-radius relationship when adding nested surfaces. Monster hexagons and the reference mat arrangement remain structural game shapes. Portrait scans keep their rectangular proportions. Rested cards rotate inside their zones.
 
 ## Components
 
-Primary buttons use red fill and white text; secondary controls use pale blue. Buttons compress on press; card movement uses stable card identities for FLIP transitions, and interrupted dialog motion continues from its current presentation. Reduced motion removes animated movement.
+Primary buttons are red with white text. Secondary controls are white with black text and a gray outline; hover darkens the outline. Blue focus rings remain distinct from hover. Pressed controls scale to 0.97 immediately, without tweening while held. Disabled controls retain their form with reduced opacity.
 
-The deck viewer follows the current lobby selections or active fight recipes. Each retail 52-card setup separates its flag and one chosen monster buddy, leaving 50 draw cards without inventing an added buddy copy. Both sides support copy counts, type totals, name search, type filters, details, and return navigation. Starting recipes and remaining totals are visible; draw order stays hidden. The computer pauses while dialogs are open. Contextual actions stay beside the hand; the battle log is available from the arena tools.
+Native selects and browser scrolling retain their platform behavior. Do not invent a moving knob, custom dropdown, or elastic scroll layer solely to demonstrate a motion rule.
+
+The deck viewer uses a white dialog, type filters, labeled counts, setup cards, and a search field. A selected type filter is black with white text; the active deck tab uses red. Card details remain readable without changing the scans. Online views preserve hidden information.
+
+Future motion changes consult MOTION.md. Dialogs enter from the active trigger's transform origin at scale 0.95 over 200ms with ease-out; their 160ms exit is 20% shorter. New detail rows stagger by 30ms, capped after eight rows. Stable card UIDs support curved shared-card movement with ease-in-out. Dialog content crossfades during changes; success feedback uses a brief pulse. Reduced motion removes animation and transition interpolation.
 
 ## Do's and Don'ts
 
-- Do preserve the official logo and card back unchanged, with source and rights attribution.
-- Do preserve the raised center, side hexagons, rotated opposing mat, and physical pile arrangement.
-- Do keep original scans prominent and details readable in dialogs.
-- Don't count the separate flag and buddy inside the 50-card draw deck.
-- Don't reveal draw order or replace original artwork with generated art.
-
-## Multiplayer surfaces
-
-The title offers Play computer and Play with a friend. Online setup is a full page with a fighter name, Create room and Join room. Room setup pairs the two fighters, their buddy artwork, independent deck selectors and ready states. The invite link is a readonly field with Copy link. Once the server starts the duel, each player sees themselves on the lower mat; their friend is on the rotated upper mat. Keep the existing arena geometry and colors. Online status is quiet text; actions wait for server confirmation. Small screens stack entry forms and keep fighter previews side by side. Error text stays near the attempted action.
+- Do keep original scans prominent and unchanged.
+- Do preserve the reference playmat geometry and opposing orientation.
+- Do keep blue restrained and use red to clarify committed actions.
+- Do preserve visible keyboard focus and reduced-motion behavior.
+- Do consult MOTION.md before future motion changes.
+- Don't add gradients to interface surfaces.
+- Don't restore the superseded navy-and-gold theme.
+- Don't add decorative motion controls where no interaction needs them.
+- Don't reveal draw order or an opponent's hidden cards.

@@ -1,6 +1,8 @@
 # Buddyfight · Duel Simulator
 
-An unofficial browser simulator for the first five original English trial decks (TD01–TD05). Player and computer decks can be chosen independently. The trial catalogue contains 93 printing entries with publisher statistics, effect text, and unchanged scans stored locally. Each retail 52-card setup separates its flag and one chosen monster buddy from the printed quantities, leaving 50 draw cards. No extra buddy is added.
+An unofficial browser simulator for the seven original English trial decks (TD01–TD07). Player and computer decks can be chosen independently. The trial catalogue contains 130 printing entries with publisher statistics, effect text, and unchanged scans stored locally. Each retail 52-card setup separates its flag and one chosen monster buddy from the printed quantities, leaving 50 draw cards. No extra buddy is added.
+
+Play online at https://buddyfight-duel-simulator.vercel.app/.
 
 ## Play locally
 
@@ -10,7 +12,7 @@ Choose each side’s deck from the native selectors and preview its setup before
 
 ## Arena and deck viewer
 
-A matchup cover leads into a full blue/red/white/gold arena with corner player HUDs, phase display, and a bottom hand dock. The official logo and card back are local, unchanged publisher assets. The mat keeps gauge left, a raised center and lower side hexagons, actual flag/item and buddy below, and drop/deck right. The entire opponent mat rotates 180 degrees. Zones and piles are interactive; details and battle history open in dialogs.
+A matchup cover leads into a flat white, black, logo-red and blue arena with corner player HUDs, phase display, and a bottom hand dock. The user-supplied original-series logo and official card back are local, unchanged assets. The mat keeps gauge left, a raised center and lower side hexagons, actual flag/item and buddy below, and drop/deck right. The entire opponent mat rotates 180 degrees. Zones and piles are interactive; details and battle history open in dialogs.
 
 Choose **Decks** or either deck pile to inspect the current lobby selections or active fight’s 52-card setups: a complete 50-card starting recipe plus a flag and buddy separated from the retail list. Copy counts, type totals, search, filters, and card details are available. Hidden draw order and identities of remaining hidden cards are never exposed. Dialogs pause the computer; closing them resumes it. Arrow keys switch deck tabs.
 
@@ -36,11 +38,20 @@ This remains a focused simulator; it does not implement every TCG timing window 
 - **TD04 · Braves Explosion** — buddy: Legendary Warrior, Gao. [Publisher product](https://en.fc-buddyfight.com/products/td04/). [Quantity verification](https://buddyfight.fandom.com/wiki/Trial_Deck_4%3A_Braves_Explosion).
 - **TD05 · Ninja Onslaught** — buddy: Tsukikage, Blademaster Mode. [Publisher product](https://en.fc-buddyfight.com/products/td05/). [Quantity verification](https://buddyfight.fandom.com/wiki/Trial_Deck_5%3A_Ninja_Onslaught).
 
+- **TD06 · Dark Pulse** — buddy: Death Ruler, Abriel. [Publisher product](https://en.fc-buddyfight.com/products/td06/). [Quantity verification](https://buddyfight.fandom.com/wiki/Trial_Deck_6%3A_Dark_Pulse).
+- **TD07 · Tomorrow! Asmodai** — buddy: Let’s Play! Asmodai. [Publisher product](https://en.fc-buddyfight.com/products/td07/). [Quantity verification](https://buddyfighttheory.blogspot.com/2015/06/trial-decks.html).
+
 TD01–TD03 quantities come from official product recipes; TD04–TD05 quantities were verified against the linked Wiki lists. All 93 printing entries use publisher card-detail pages for card statistics, text, and image origins. Per-printing sources are recorded in artwork-sources.json.
+
+## Theme and motion
+
+The supplied logo is unchanged. UI surfaces use white and black with logo-red actions and restrained blue focus/player cues. UI gradients have been removed. Future motion changes must consult [MOTION.md](MOTION.md). Native selects remain accessible native controls.
+
+TD06 adds Darkness Dragon World with Shadow Dive and Spectral Strike. TD07 adds Magic World with 72 Pillars, Asmodai entry effects, bounce, Speed Summon, Gunrod, and the reveal/order impact. Their original 52-card recipes and scans are available in both local and online play. TD06 quantities follow the Wiki; TD07 quantities follow the period [trial deck list](https://buddyfighttheory.blogspot.com/2015/06/trial-decks.html). TD07 publisher table power/critical columns are reversed; the catalogue corrects them against the unchanged printed scans. This focused simulator retains its supported response-window timing; it does not claim complete tournament timing coverage.
 
 ## Verification
 
-Run `npm test`. Engine rules tests include 200 complete simulated fights with card conservation checks. Controller tests cover rendering, charge selection, autosave recovery, 50 legacy fights against the actual computer controller, and 75 trial-deck fights spanning all 25 matchups. Trial tests cover setup quantities, local artwork, effect targeting, entry traps, movement, souls, missions, Secret Swords, and attack interruption.
+Run `npm test`. Engine rules tests include 200 complete simulated fights with card conservation checks. Controller tests cover rendering, charge selection, autosave recovery, 50 legacy fights against the actual computer controller, and 147 trial-deck fights spanning all 49 matchups. Trial tests cover setup quantities, local artwork, effect targeting, entry traps, movement, souls, missions, Secret Swords, and attack interruption.
 
 `dist/engine.js` contains the base rules; `dist/trial-engine.js` adds trial effects, movement, missions, and secrets. `dist/trial-data.js` contains generated printing records and recipes; `dist/cards.js` retains compatibility definitions; `dist/app.js` contains the UI and AI. `artwork-sources.json` records per-printing artwork origins and quantity-source links.
 
@@ -58,7 +69,7 @@ All card artwork, names, card designs and related properties belong to Bushiroad
 
 The public source repository is https://github.com/AlbieTan/buddyfight-duel-simulator.
 
-Choose **Play with a friend**, enter a fighter name, and create a room. Copy its invite link to your friend. Both fighters choose one of TD01–TD05 and press **Ready to duel**. The first turn is selected by the server. Both players see their own side facing them. Guest identities and the last room are saved in the browser; use **Rejoin last room** after a refresh. Clearing browser data loses that guest seat. **Concede** ends a match; **Duel again** returns both players to deck selection and requires both to ready again.
+Choose **Play with a friend**, enter a fighter name, and create a room. Copy its invite link to your friend. Both fighters choose one of TD01–TD07 and press **Ready to duel**. The first turn is selected by the server. Both players see their own side facing them. Guest identities and the last room are saved in the browser; use **Rejoin last room** after a refresh. Clearing browser data loses that guest seat. **Concede** ends a match; **Duel again** returns both players to deck selection and requires both to ready again.
 
 Supabase stores the authoritative match in `duel_rooms`. Its rows are inaccessible to browser roles. `duel_room_members` grants each signed-in guest read access only to their own membership. The `duel` Edge Function verifies the user token with Supabase Auth on every request, validates room membership and turn ownership, and runs the same rules used by computer matches. The gateway JWT check is disabled because authentication is performed inside the function, supporting the project's signing-key format.
 

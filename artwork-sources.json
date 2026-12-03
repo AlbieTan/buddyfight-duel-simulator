@@ -98,39 +98,32 @@
   },
   "trialDecks": {
     "TD01": {
-      "name": "Dominant Dragons",
-      "productSource": "https://en.fc-buddyfight.com/products/td01td02/",
-      "quantitySource": "https://en.fc-buddyfight.com/products/td01td02/",
-      "buddy": "Gigant Sword Dragon",
-      "setup": "Retail 52 cards: separate the flag and one chosen monster buddy from the listed quantities to obtain the 50-card draw deck."
+      "product": "https://en.fc-buddyfight.com/products/td01td02/",
+      "quantities": "official-product-list"
     },
     "TD02": {
-      "name": "Savage Steel",
-      "productSource": "https://en.fc-buddyfight.com/products/td01td02/",
-      "quantitySource": "https://en.fc-buddyfight.com/products/td01td02/",
-      "buddy": "Armorknight Black Drake",
-      "setup": "Retail 52 cards: separate the flag and one chosen monster buddy from the listed quantities to obtain the 50-card draw deck."
+      "product": "https://en.fc-buddyfight.com/products/td01td02/",
+      "quantities": "official-product-list"
     },
     "TD03": {
-      "name": "Dragonic Force",
-      "productSource": "https://en.fc-buddyfight.com/products/td03/",
-      "quantitySource": "https://en.fc-buddyfight.com/products/td03/",
-      "buddy": "Jackknife Dragon",
-      "setup": "Retail 52 cards: separate the flag and one chosen monster buddy from the listed quantities to obtain the 50-card draw deck."
+      "product": "https://en.fc-buddyfight.com/products/td03/",
+      "quantities": "official-product-list"
     },
     "TD04": {
-      "name": "Braves Explosion",
-      "productSource": "https://en.fc-buddyfight.com/products/td04/",
-      "quantitySource": "https://buddyfight.fandom.com/wiki/Trial_Deck_4%3A_Braves_Explosion",
-      "buddy": "Legendary Warrior, Gao",
-      "setup": "Retail 52 cards: separate the flag and one chosen monster buddy from the listed quantities to obtain the 50-card draw deck."
+      "product": "https://en.fc-buddyfight.com/products/td04/",
+      "quantities": "https://buddyfight.fandom.com/wiki/Trial_Deck_4%3A_Braves_Explosion"
     },
     "TD05": {
-      "name": "Ninja Onslaught",
-      "productSource": "https://en.fc-buddyfight.com/products/td05/",
-      "quantitySource": "https://buddyfight.fandom.com/wiki/Trial_Deck_5%3A_Ninja_Onslaught",
-      "buddy": "Tsukikage, Blademaster Mode",
-      "setup": "Retail 52 cards: separate the flag and one chosen monster buddy from the listed quantities to obtain the 50-card draw deck."
+      "product": "https://en.fc-buddyfight.com/products/td05/",
+      "quantities": "https://buddyfight.fandom.com/wiki/Trial_Deck_5%3A_Ninja_Onslaught"
+    },
+    "TD06": {
+      "product": "https://en.fc-buddyfight.com/products/td06/",
+      "quantities": "https://buddyfight.fandom.com/wiki/Trial_Deck_6%3A_Dark_Pulse"
+    },
+    "TD07": {
+      "product": "https://en.fc-buddyfight.com/products/td07/",
+      "quantities": "https://buddyfighttheory.blogspot.com/2015/06/trial-decks.html"
     }
   },
   "trialPrintings": {
@@ -877,6 +870,308 @@
       "localPath": "dist/assets/trial-cards/TD05_0020EN.png",
       "modifications": "None; downloaded unchanged from publisher card-detail image URL.",
       "rights": "Original card artwork © Bushiroad and credited illustrators. Unofficial fan simulator."
+    },
+    "TD06/0001EN": {
+      "name": "Purgatory Knights, Malice Force Dragon",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0001.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0001EN",
+      "localPath": "dist/assets/trial-cards/TD06_0001EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0002EN": {
+      "name": "There is Only Death, Dalleon",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0002.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0002EN",
+      "localPath": "dist/assets/trial-cards/TD06_0002EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0003EN": {
+      "name": "Black Dragon, Dividers",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0003.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0003EN",
+      "localPath": "dist/assets/trial-cards/TD06_0003EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0004EN": {
+      "name": "Death Ruler, Abriel",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0004.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0004EN",
+      "localPath": "dist/assets/trial-cards/TD06_0004EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0005EN": {
+      "name": "Black Dragon, Tarandus",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0005.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0005EN",
+      "localPath": "dist/assets/trial-cards/TD06_0005EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0006EN": {
+      "name": "Purgatory Knights, Giant Scissor Dragon",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0006.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0006EN",
+      "localPath": "dist/assets/trial-cards/TD06_0006EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0007EN": {
+      "name": "Black Dragon, Death Gracia",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0007.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0007EN",
+      "localPath": "dist/assets/trial-cards/TD06_0007EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0008EN": {
+      "name": "Black Dragon, Decipiens",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0008.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0008EN",
+      "localPath": "dist/assets/trial-cards/TD06_0008EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0009EN": {
+      "name": "Purgatory Knights, Blackknife Dragon",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0009.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0009EN",
+      "localPath": "dist/assets/trial-cards/TD06_0009EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0010EN": {
+      "name": "Death Ruler, Alea",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0010.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0010EN",
+      "localPath": "dist/assets/trial-cards/TD06_0010EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0011EN": {
+      "name": "Death Damage",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0011.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0011EN",
+      "localPath": "dist/assets/trial-cards/TD06_0011EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0012EN": {
+      "name": "Sudden DEATH!",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0012.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0012EN",
+      "localPath": "dist/assets/trial-cards/TD06_0012EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0013EN": {
+      "name": "Vampire Fang",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0013.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0013EN",
+      "localPath": "dist/assets/trial-cards/TD06_0013EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0014EN": {
+      "name": "Black Revenger",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0014.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0014EN",
+      "localPath": "dist/assets/trial-cards/TD06_0014EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0015EN": {
+      "name": "Midnight Shadow",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0015.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0015EN",
+      "localPath": "dist/assets/trial-cards/TD06_0015EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0016EN": {
+      "name": "Death Claw, Grim Reaper",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0016.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0016EN",
+      "localPath": "dist/assets/trial-cards/TD06_0016EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0017EN": {
+      "name": "Black Sword, Heartbreaker",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0017.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0017EN",
+      "localPath": "dist/assets/trial-cards/TD06_0017EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0018EN": {
+      "name": "Demonic Strike Arts, Death Requiem",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0018.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0018EN",
+      "localPath": "dist/assets/trial-cards/TD06_0018EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD06/0019EN": {
+      "name": "Darkness Dragon World",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_06_0019.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD06%2F0019EN",
+      "localPath": "dist/assets/trial-cards/TD06_0019EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0001EN": {
+      "name": "Champion Wrestler Asmodai",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0001.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0001EN",
+      "localPath": "dist/assets/trial-cards/TD07_0001EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0002EN": {
+      "name": "Dance! Asmodai",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0002.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0002EN",
+      "localPath": "dist/assets/trial-cards/TD07_0002EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0003EN": {
+      "name": "Fallen Angel of Rage, Beleth",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0003.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0003EN",
+      "localPath": "dist/assets/trial-cards/TD07_0003EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0004EN": {
+      "name": "Demon Realm Death Metal, Valefar",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0004.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0004EN",
+      "localPath": "dist/assets/trial-cards/TD07_0004EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0005EN": {
+      "name": "Let's Play! Asmodai",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0005.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0005EN",
+      "localPath": "dist/assets/trial-cards/TD07_0005EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0006EN": {
+      "name": "Fallen Angel, Paimon",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0006.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0006EN",
+      "localPath": "dist/assets/trial-cards/TD07_0006EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0007EN": {
+      "name": "Demon Realm Warrior, Zepar",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0007.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0007EN",
+      "localPath": "dist/assets/trial-cards/TD07_0007EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0008EN": {
+      "name": "Event Producer Aym",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0008.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0008EN",
+      "localPath": "dist/assets/trial-cards/TD07_0008EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0009EN": {
+      "name": "Oops!",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0009.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0009EN",
+      "localPath": "dist/assets/trial-cards/TD07_0009EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0010EN": {
+      "name": "Key of Solomon, First Volume",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0010.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0010EN",
+      "localPath": "dist/assets/trial-cards/TD07_0010EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0011EN": {
+      "name": "Speed Summon",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0011.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0011EN",
+      "localPath": "dist/assets/trial-cards/TD07_0011EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0012EN": {
+      "name": "Nice one!",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0012.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0012EN",
+      "localPath": "dist/assets/trial-cards/TD07_0012EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0013EN": {
+      "name": "Solomon's Shield",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0013.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0013EN",
+      "localPath": "dist/assets/trial-cards/TD07_0013EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0014EN": {
+      "name": "Chillax!",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0014.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0014EN",
+      "localPath": "dist/assets/trial-cards/TD07_0014EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0015EN": {
+      "name": "I'm Wicked!",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0015.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0015EN",
+      "localPath": "dist/assets/trial-cards/TD07_0015EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0016EN": {
+      "name": "Gunrod, Bechstein",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0016.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0016EN",
+      "localPath": "dist/assets/trial-cards/TD07_0016EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0017EN": {
+      "name": "Asmodai Eternal Rolling Back-drop!",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0017.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0017EN",
+      "localPath": "dist/assets/trial-cards/TD07_0017EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
+    },
+    "TD07/0018EN": {
+      "name": "Magic World",
+      "url": "https://en.fc-buddyfight.com/wordpress/wp-content/images/cardlist/s/td_07_0018.png",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=TD07%2F0018EN",
+      "localPath": "dist/assets/trial-cards/TD07_0018EN.png",
+      "modifications": "None; original publisher scan.",
+      "rights": "Original card artwork © Bushiroad and credited illustrators."
     }
+  },
+  "suppliedLogo": {
+    "localPath": "dist/assets/buddyfight-logo.png",
+    "source": "User attachment codex-clipboard-469fb171-855b-4aab-a09a-1bee73c36961.png",
+    "modifications": "None; copied unchanged.",
+    "rights": "Future Card Buddyfight logo © Bushiroad."
   }
 }
