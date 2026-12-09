@@ -1,0 +1,91 @@
+/* Offline fixtures use the production rules and legal 50-card recipes. */
+(function(root){
+'use strict';
+const node=typeof module!=='undefined';
+const {C}=node?require('./cards.js'):root.BuddyCards;
+const Rules=node?require('./deck-rules.js'):root.BuddyDecks;
+const {Duel}=node?require('./expansion-specials.js'):root.BuddyDuel;
+const material=Rules.catalogue.find(c=>c.world==='Katana World'&&c.type==='Spell').id;
+const deep=Rules.catalogue.find(c=>c.world==='Darkness Dragon World'&&c.attribute?.includes('Deep')).id;
+const wizards=Rules.catalogue.filter(c=>c.world==='Magic World'&&c.type==='Monster'&&c.attribute?.includes('Wizard')).slice(0,6).map(c=>c.id);
+const definitions=[
+ {id:'move',title:'Move, one monster at a time',card:'td050008',world:'Katana World',own:['td050008','td050008'],enemy:[],
+  summary:'Two identical monsters, two separate choices.',
+  steps:['Go to Attack.','Move the first Hayate to Center, or keep its position.','Resolve the second Hayate’s Move separately.'],
+  expected:'Each physical monster gets its own Move choice. The prompt identifies its area and progress.',
+  setup(g,h){h.field(0,'td050008',0);h.field(0,'td050008',2);},
+  complete:g=>g.phase==='attack'&&!g.pending},
+ {id:'buddy-soul',title:'Grant your buddy Soulguard',card:'bt020044',world:'Dragon World',own:['cp010004','bt020044'],enemy:['td010001'],
+  summary:'Put Ultimate Buddy! into soul, then test its protection.',
+  steps:['Select Ultimate Buddy! and cast it on your buddy.','Choose Send test attack.','Resolve the attack and use Soulguard to keep your buddy.'],
+  expected:'Your buddy gains 5000 power. Discarding Ultimate Buddy! for Soulguard keeps the monster and removes that bonus.',
+  setup(g,h){h.field(0,'cp010004',0);h.hand(0,'bt020044');h.field(1,'td010001',0);},
+  test:g=>g.active===0&&!g.pending&&g.p(0).field[0]?.souls.some(c=>C[c.id].name==='Ultimate Buddy!'),
+  complete:g=>!g.pending&&g.p(0).field[0]&&g.p(0).drop.some(c=>C[c.id].name==='Ultimate Buddy!')},
+ {id:'multi-attack',title:'One attack, three targets',card:'bt030005',world:'Katana World',own:['bt030005'],enemy:['bt020030','bt020030','bt020030'],enemyWorld:'Danger World',
+  summary:'Try Wanderer’s multi-target attack and Remote Punishment.',
+  steps:['Select Wanderer, the Gold.','Attack the opposing Center monster.','Use Resolve opponent as needed to finish each response window.'],
+  expected:'All three opposing monsters are attacked. Destroying all three deals 3 effect damage to the opponent.',
+  setup(g,h){h.field(0,'bt030005',0);for(let i=0;i<3;i++)h.field(1,'bt020030',i);g.phase='attack';},
+  complete:g=>!g.pending&&g.p(1).field.every(c=>!c)&&g.p(1).life===7},
+ {id:'successor',title:'Duel Sieger’s successor',card:'eb010012',world:'Ancient World',own:['bt020105','eb010012'],enemy:[],
+  summary:'A destruction has just happened. Respond with Spartand.',
+  steps:['Choose Duel Sieger “Spartand” in the pending effect.','Check your life, gauge and Spartand’s soul.'],
+  expected:'Pay 3 gauge, cancel the old Duel Sieger’s Lifelink, and call Spartand with the old monster in its soul. Life stays at 10.',
+  setup(g,h){h.field(0,'bt020105',0);h.hand(0,'eb010012');},
+  trigger:g=>g.destroy(0,0),
+  complete:g=>!g.pending&&C[g.p(0).field[0]?.id]?.name==='Duel Sieger "Spartand"'&&g.p(0).life===10},
+ {id:'shikigami',title:'Create a face-down Shikigami',card:'bt020035',world:'Katana World',own:['bt020035',material],enemy:[],
+  summary:'Turn a real hand card into Seimei’s face-down monster.',
+  steps:['Open Field abilities and choose Seimei’s Electron Deity.','Choose the prepared hand card, then an empty area.','Inspect the face-down monster’s public stats.'],
+  expected:'The Shikigami is size 1, with 6000 power, 6000 defense and 2 critical. Its original card remains hidden.',
+  setup(g,h){h.field(0,'bt020035',0);h.hand(0,material);},
+  complete:g=>!g.pending&&g.p(0).field.some(c=>c?.id==='seimei-shikigami')},
+ {id:'secret-sword',title:'Counter with Star Crusher',card:'bt020008',world:'Katana World',own:['td050017','bt020008'],enemy:['bt020047'],
+  summary:'Your opponent has cast a spell. Your Secret Sword is ready.',
+  steps:['In the response panel, choose the Star Crusher ability.','Select Star Crusher from the formation’s soul if prompted.'],
+  expected:'Star Crusher spends 3 gauge, nullifies the held spell and deals 3 damage to the opponent.',
+  setup(g,h){const formation=h.take(0,'td050017');formation.souls.push(h.take(0,'bt020008'));g.p(0).sets.push(formation);h.hand(1,'bt020047');g.active=1;},
+  trigger:g=>g.spell(g.p(1).hand[0].uid,{owner:1}),
+  complete:g=>!g.pending&&g.p(1).life===7&&g.p(1).nextReduction!==2},
+ {id:'ride',title:'Transform into Captain Answer',card:'pp010058',world:'Hero World',own:['pp010058'],enemy:['td010007'],
+  summary:'Equip a Hero monster, then test its defense.',
+  steps:['Open Field abilities and choose Transform into Captain Answer.','Choose Send test attack.','Resolve the incoming attack.'],
+  expected:'Transform costs 2 gauge. The weaker attack fails against Captain Answer’s defense, so you keep 10 life.',
+  setup(g,h){h.hand(0,'pp010058');h.field(1,'td010007',0);},
+  test:g=>g.active===0&&!g.pending&&g.p(0).item?.ridden,
+  fighterTarget:true,
+  complete:g=>g.active===1&&g.attacks>0&&!g.pending&&g.p(0).item?.ridden&&g.p(0).life===10},
+ {id:'death-tallica',title:'Death Tallica’s protection',card:'bt050008',world:'Darkness Dragon World',own:['bt050008',deep,deep,deep],enemy:['td010001'],
+  summary:'An incoming attack meets three prepared souls.',
+  steps:['Use Death Tallica’s option to return three souls to the bottom of your deck.','Choose each soul and resolve any remaining responses.'],
+  expected:'The attack is nullified. Death Tallica stays, its three souls return to your deck, and no Soulguard is involved.',
+  setup(g,h){const c=h.field(0,'bt050008',0);for(let i=0;i<3;i++)c.souls.push(h.take(0,deep));h.field(1,'td010001',0);g.active=1;g.phase='attack';},
+  trigger:g=>g.attack([0],0),
+  complete:g=>!g.pending&&g.attacks>0&&g.p(0).field[0]?.souls.length===0&&g.p(0).life===10},
+ {id:'extra-turn',title:'Earn an extra turn',card:'bt020003',world:'Magic World',own:['bt020003',...wizards],enemy:[],
+  summary:'Six Wizards are already in your drop zone for Grandfather Clock.',
+  steps:['Cast Great Spell, My Grandfather Clock.','Proceed through Attack and Final, then End turn.'],
+  expected:'The next turn is yours again, with standing cards and a normal draw.',
+  setup(g,h){h.hand(0,'bt020003');for(const id of wizards)g.p(0).drop.push(h.take(0,id));},
+  complete:g=>g.turn===4&&g.active===0&&g.phase==='charge'}
+];
+function recipe(world,required,id){
+ const flag=Rules.flags.find(id=>C[id].world===world),counts=new Map();
+ for(const id of required){const key=Rules.canonicalId(id);counts.set(key,(counts.get(key)||0)+1);}
+ const pool=Rules.catalogue.filter(c=>['Monster','Spell','Item','Impact'].includes(c.type)&&Rules.compatible(c.id,flag)&&c.effect!=='mybuddy');
+ let total=[...counts.values()].reduce((a,b)=>a+b,0);
+ for(const c of pool){while(total<50&&(counts.get(c.id)||0)<4){counts.set(c.id,(counts.get(c.id)||0)+1);total++;}if(total===50)break;}
+ const buddy=required.find(id=>C[id].type==='Monster')||pool.find(c=>c.type==='Monster').id;
+ return Rules.resolve({id:'custom-practice-'+id,name:'Practice · '+world,flag,buddy,recipe:[...counts].map(([id,count])=>({id,count}))});
+}
+function create(id){
+ const s=definitions.find(s=>s.id===id);if(!s)throw Error('Choose an available practice scenario.');
+ const g=new Duel({decks:[recipe(s.world,s.own,s.id+'-own'),recipe(s.enemyWorld||'Dragon World',s.enemy,s.id+'-enemy')],first:0,random:()=>.42});
+ g.pending=null;g.queue=[];g.turn=3;g.phase='main';g.active=0;g.attacks=0;g.log=[];
+ for(const [i,p]of g.players.entries()){p.deck.push(...p.hand.splice(0),...p.gauge.splice(0));p.name=i?'Practice opponent':'You';}
+ const h={take(owner,id){const p=g.p(owner),key=Rules.canonicalId(id),i=p.deck.findIndex(c=>c.id===key);if(i<0)throw Error('The scenario is missing '+C[id].name);return p.deck.splice(i,1)[0];},hand(owner,id){const c=h.take(owner,id);g.p(owner).hand.push(c);return c;},field(owner,id,slot){const c=h.take(owner,id);g.p(owner).field[slot]=c;return c;}};
+ s.setup(g,h);for(const p of g.players)p.gauge=p.deck.splice(-8);s.trigger?.(g);g.say('Practice: '+s.title+'.');return g;
+}
+root.BuddyPractice={scenarios:definitions,create};if(node)module.exports=root.BuddyPractice;
+})(typeof window!=='undefined'?window:globalThis);
