@@ -25,6 +25,7 @@ trialResponse=function(){
  const source=responseSource(a),count=a.moveTotal>1?`<span class="effect-progress">Move ${a.moveIndex} of ${a.moveTotal}</span>`:'';
  const context=source?.c?`<div class="effect-source">${img(source.c.id)}<div><strong>${esc(C[source.c.id].name)}</strong><span>${source.owner?'Opponent’s':'Your'} ${areaName(source.slot).toLowerCase()}${source.slot<3?' monster area':''}</span></div>${count}</div>`:'';
  html=html.replace('<section class="response-panel">',`<section class="response-panel response-${a.type}" role="region" aria-label="Resolve ${esc(a.type==='move'?'Move':a.type==='soulguard'?'Soulguard':'card effect')}">${context}`);
+ if(a.multiTargets?.length>1){const targets=a.multiTargets.map(t=>t==='fighter'?'Fighter':areaName(t)).join(' · ');html=html.replace('</h3>',`</h3><p class="multi-target-summary"><strong>Targets: ${targets}</strong> — attacked together</p>`).replace(/ · Target: [^<]*?\./,'.');}
  if(a.type==='move'){
   html=html.replace(/<h3>.*?<\/h3>/,'<h3>Choose where to move</h3><p>Choose a highlighted area on your mat, or keep this monster here.</p>');
   html=html.replace(/>(Left|Center|Right)<\/button>/g,'>Move to $1</button>');
@@ -35,15 +36,24 @@ trialResponse=function(){
  return html;
 };
 function selectionSummary(){const c=game.p(0).hand.find(c=>c.uid===selected);return c?`<div class="selection-summary">${img(c.id)}<span><strong>${esc(C[c.id].name)}</strong><small>${esc(C[c.id].type)} selected</small></span></div>`:'';}
+function multiAttackSelection(){
+ if(game?.phase!=='attack'||game.pending||chosen.length!==1)return null;
+ const c=abilitySource(chosen[0]),r=game.rule?.(c)||C[c?.id]?.rules||{};
+ if(!r.attackAllMonsters&&!r.attackAllFighter)return null;
+ const blocked=game.players.some(p=>p.sets?.some(c=>game.rule?.(c)?.protectSidesFromAttack));
+ const slots=game.p(1).field.flatMap((c,slot)=>c&&(!blocked||slot===1)?[slot]:[]);
+ if(!slots.length&&!r.attackAllFighter)return null;
+ return {slots,fighter:!!r.attackAllFighter};
+}
 actionbar=function(){
  const own=game.active===0,a=game.pending;let prompt='',hint='',actions='',advance='';
  if(game.winner!==null){prompt='Fight complete.';actions='<button class="primary" data-action="rematch">Rematch</button>';}
  else if(a){prompt=a.owner===0?'Resolve the highlighted effect above.':isOnline()?'Your friend is responding…':'Computer is responding…';}
  else if(!own){prompt=isOnline()?'Waiting for your friend…':'Computer is thinking…';hint='Response choices appear when you can act.';}
- else if(placing||raidSlot!==null){prompt=placing?'Choose an area on your mat.':'Choose an opposing monster.';hint=placing?'Highlighted areas are available. Calling over a monster sends it to the drop zone.':'';actions='<button class="quiet-action" data-action="cancel">Cancel selection</button>';}
+ else if(placing||raidSlot!==null){prompt=placing?'Choose an area on your mat.':'Choose an opposing monster.';hint=placing?'Use an empty area, or call over an occupied area to replace its monster. Replacement is not destruction.':'';actions='<button class="quiet-action" data-action="cancel">Cancel selection</button>';}
  else if(game.phase==='charge'){prompt='Charge & draw';hint=selected?'Put the selected hand card into gauge, then draw one.':'Select a hand card to put into gauge, or skip.';actions=`<button class="primary" data-action="charge" ${!selected?'disabled':''}>Charge & draw</button>`;advance='<button class="phase-action" data-action="next">Skip charge</button>';}
  else if(game.phase==='main'){prompt='Main phase';hint=selected?'Choose how to play the selected card.':'Select a hand card to call, equip or cast.';actions=handActions()+fieldAbilities();advance='<button class="phase-action" data-action="next">Go to Attack</button>';}
- else if(game.phase==='attack'){prompt=chosen.length?`${chosen.length} attacker${chosen.length===1?'':'s'} selected`:'Choose an attacker';hint=chosen.length?'Choose a highlighted opposing monster, or attack the fighter.':game.turn===1?'First turn: one attack, with one card.':'Select standing monsters or your item. Select several for a link attack.';if(chosen.length){actions=(!game.p(1).field[1]||chosen.every(slot=>game.p(0).field[slot]?.bypass)?'<button class="primary" data-action="target-fighter">Attack fighter</button>':'')+'<button class="quiet-action" data-action="cancel">Clear attackers</button>';}advance='<button class="phase-action" data-action="next">Go to Final</button>';}
+ else if(game.phase==='attack'){const multi=multiAttackSelection();prompt=multi&&(multi.slots.length||multi.fighter)?`All ${multi.slots.length} monsters${multi.fighter?' + fighter':''} targeted`:chosen.length?`${chosen.length} attacker${chosen.length===1?'':'s'} selected`:'Choose an attacker';hint=multi?'The marked targets are attacked together. Each gets its own response window.':chosen.length?'Choose a highlighted opposing monster, or attack the fighter.':game.turn===1?'First turn: one attack, with one card.':'Select standing monsters or your item. Select several for a link attack.';if(chosen.length){actions=(multi&&(multi.slots.length||multi.fighter)?`<button class="primary" data-action="attack-all">${multi.fighter?'Attack fighter + '+multi.slots.length+' monsters':'Attack all '+multi.slots.length+' monsters'}</button>`:'')+(!multi?.fighter&&(!game.p(1).field[1]||chosen.every(slot=>game.p(0).field[slot]?.bypass))?'<button class="primary" data-action="target-fighter">Attack fighter</button>':'')+'<button class="quiet-action" data-action="cancel">Clear attackers</button>';}advance='<button class="phase-action" data-action="next">Go to Final</button>';}
  else{prompt='Final phase';hint='Play an impact, or finish your turn.';actions=handActions();advance='<button class="phase-action" data-action="next">End turn</button>';}
  return `<div class="actionbar ${a?'has-response':''}"><div class="prompt"><strong>${prompt}</strong>${hint?`<small>${hint}</small>`:''}</div>${own&&!a?selectionSummary():''}<div class="actions">${actions?`<div class="play-actions" aria-label="Card actions">${actions}</div>`:''}${advance?`<div class="phase-actions" aria-label="Turn progression">${advance}</div>`:''}</div></div>`;
 };
@@ -51,7 +61,7 @@ function moveDestination(owner,slot){const a=game?.pending;return a?.owner===0&&
 const inheritedZone=zone;
 zone=function(owner,slot){const option=moveDestination(owner,slot);if(option)return run(()=>game.choose(option.key));return inheritedZone(owner,slot);};
 const inheritedField=field;
-field=function(owner){let html=inheritedField(owner);const a=game.pending,source=a&&responseSource(a);return html.replace(/<button class="zone ([^"]*)"([^>]*data-slot="(\d)"[^>]*)>/g,(all,classes,attrs,s)=>{const slot=Number(s),move=moveDestination(owner,slot),active=source?.owner===owner&&source.slot===slot,target=owner===1&&chosen.length&&!a&&game.p(1).field[slot],place=owner===0&&placing&&!a;const tag=move?'Move here':active?'Resolving':target?'Attack target':place?'Call here':owner===0&&chosen.includes(slot)?'Attacker selected':'';return `<button class="zone ${classes} ${move?'move-destination':''} ${active?'effect-origin':''} ${target?'attack-target':''}"${attrs}>${tag?`<span class="zone-cue">${tag}</span>`:''}`;});};
+field=function(owner){let html=inheritedField(owner);const a=game.pending,source=a&&responseSource(a),preview=multiAttackSelection(),multiSlots=a?.multiTargets?.filter(s=>Number.isInteger(s))||preview?.slots||[],multiOwner=a?(a.defender??(a.attackerWindow?1-a.owner:a.owner)):1;return html.replace(/<button class="zone ([^"]*)"([^>]*data-slot="(\d)"[^>]*)>/g,(all,classes,attrs,s)=>{const slot=Number(s),move=moveDestination(owner,slot),active=source?.owner===owner&&source.slot===slot,target=owner===1&&chosen.length&&!a&&game.p(1).field[slot],place=owner===0&&placing&&!a,multi=multiSlots.includes(slot)&&owner===multiOwner&&game.p(owner).field[slot];const tag=move?'Move here':active?'Resolving':multi?`Target ${multiSlots.indexOf(slot)+1} / ${multiSlots.length}`:target?'Attack target':place?(game.p(owner).field[slot]?'Replace monster':'Call here'):owner===0&&chosen.includes(slot)?'Attacker selected':'';return `<button class="zone ${classes} ${move?'move-destination':''} ${active?'effect-origin':''} ${target?'attack-target':''} ${multi?'multi-targeted':''}"${attrs}>${tag?`<span class="zone-cue">${tag}</span>`:''}`;});};
 let responseIdentity='',responseGateUntil=0;
 const inheritedRender=render;
 render=function(){
@@ -67,3 +77,4 @@ render=function(){
 };
 // A second click from the previous prompt must never choose an option for the next monster.
 document.addEventListener('click',e=>{if(Date.now()<responseGateUntil&&e.target.closest?.('.response-panel [data-action],.move-destination')){e.preventDefault();e.stopImmediatePropagation();}},true);
+document.addEventListener('click',e=>{if(e.target.closest?.('[data-action="attack-all"]')){const multi=multiAttackSelection();if(multi&&(multi.slots.length||multi.fighter))run(()=>game.attack(chosen,multi.fighter?'fighter':multi.slots[0]));}});

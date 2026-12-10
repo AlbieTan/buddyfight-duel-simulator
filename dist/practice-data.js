@@ -24,7 +24,7 @@ const definitions=[
   complete:g=>!g.pending&&g.p(0).field[0]&&g.p(0).drop.some(c=>C[c.id].name==='Ultimate Buddy!')},
  {id:'multi-attack',title:'One attack, three targets',card:'bt030005',world:'Katana World',own:['bt030005'],enemy:['bt020030','bt020030','bt020030'],enemyWorld:'Danger World',
   summary:'Try Wanderer’s multi-target attack and Remote Punishment.',
-  steps:['Select Wanderer, the Gold.','Attack the opposing Center monster.','Use Resolve opponent as needed to finish each response window.'],
+  steps:['Select Wanderer, the Gold.','Choose Attack all 3 monsters.','Use Resolve opponent as needed to finish each response window.'],
   expected:'All three opposing monsters are attacked. Destroying all three deals 3 effect damage to the opponent.',
   setup(g,h){h.field(0,'bt030005',0);for(let i=0;i<3;i++)h.field(1,'bt020030',i);g.phase='attack';},
   complete:g=>!g.pending&&g.p(1).field.every(c=>!c)&&g.p(1).life===7},

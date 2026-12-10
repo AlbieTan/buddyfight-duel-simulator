@@ -17,11 +17,11 @@ run=function(fn){
 welcome=function(){
  if(!game)practice=null;
  beforePracticeWelcome();
- if(!onlineScreen)app.innerHTML=app.innerHTML.replace('<div class="lobby-actions">','<div class="lobby-actions"><button data-action="practice-home">Practice scenarios</button>');
+
 };
 function practiceHome(id='move'){
  if(isOnline())return toast('Leave the online duel before starting offline practice.');
- clearTimeout(timer);practice=null;game=null;hideCardPeek();dialog.close();
+ history.replaceState(null,'',location.pathname+location.search+'#practice');clearTimeout(timer);practice=null;game=null;hideCardPeek();dialog.close();
  document.body?.classList?.remove('in-duel');document.body?.classList?.remove('in-builder');
  const s=BuddyPractice.scenarios.find(s=>s.id===id)||BuddyPractice.scenarios[0];
  app.innerHTML=`<section class="practice-home"><div class="practice-heading"><div><h1>Try a card effect</h1><p>Ready-made situations. No waiting for the right draw.</p></div><button data-action="practice-exit">Back to duels</button></div><label for="practice-scenario">Choose a scenario</label><select id="practice-scenario">${BuddyPractice.scenarios.map(x=>`<option value="${x.id}" ${x.id===s.id?'selected':''}>${esc(x.title)}</option>`).join('')}</select><div class="practice-preview">${img(s.card,'practice-card')}<div><h2>${esc(s.title)}</h2><p>${esc(s.summary)}</p><ol>${s.steps.map(step=>`<li>${esc(step)}</li>`).join('')}</ol><h3>What should happen</h3><p>${esc(s.expected)}</p><button class="primary" data-action="practice-start" data-id="${s.id}">Start scenario</button></div></div><p class="practice-note">Offline practice uses the same game rules. The opponent waits for you; use Resolve opponent when needed. Undo and Restart are always available. Your saved duel and decks stay unchanged.</p></section>`;
@@ -51,6 +51,7 @@ actionbar=function(){
  return `<div class="practice-toolbar" role="region" aria-label="Practice controls"><div class="practice-goal"><strong>${complete?'Scenario complete':esc(s.title)}</strong><span>${complete?'Expected result reached. Undo to compare, or try another scenario.':esc(s.summary)}</span></div><div class="practice-actions">${s.test?.(game)?'<button class="primary" data-action="practice-step">Send test attack</button>':opponent&&game.winner===null?'<button class="primary" data-action="practice-step">Resolve opponent</button>':''}<button data-action="practice-steps">Steps</button><button data-action="practice-undo" ${practice.history.length?'':'disabled'}>Undo</button><button data-action="practice-reset">Restart</button><button data-action="practice-home">Scenarios</button></div></div>${html}`;
 };
 document.addEventListener('change',e=>{if(e.target.id==='practice-scenario'){practiceHome(e.target.value);document.querySelector('#practice-scenario')?.focus?.();}});
-document.addEventListener('click',e=>{const b=e.target.closest?.('[data-action]');if(!b)return;switch(b.dataset.action){case 'practice-home':return practiceHome(practice?.id);case 'practice-start':return practiceStart(b.dataset.id);case 'practice-exit':practice=null;game=null;return welcome();case 'practice-reset':if(practice&&!isOnline())return practiceStart(practice.id);break;case 'practice-undo':return practiceUndo();case 'practice-step':return practiceStep();case 'practice-steps':return practiceSteps();}});
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-action]');if(!b)return;switch(b.dataset.action){case 'practice-home':return practiceHome(practice?.id);case 'practice-start':return practiceStart(b.dataset.id);case 'practice-exit':practice=null;game=null;history.replaceState(null,'',location.pathname+location.search);return welcome();case 'practice-reset':if(practice&&!isOnline())return practiceStart(practice.id);break;case 'practice-undo':return practiceUndo();case 'practice-step':return practiceStep();case 'practice-steps':return practiceSteps();}});
 document.addEventListener('click',e=>{if(practice&&e.target.closest?.('[data-action="rematch"]')){e.preventDefault();e.stopImmediatePropagation();practiceStart(practice.id);}},true);
-if(!game&&!onlineScreen)welcome();
+if(!game&&!onlineScreen){if(location.hash==='#practice')practiceHome();else welcome();}
+window.addEventListener?.('hashchange',()=>{if(location.hash==='#practice'&&!isOnline())practiceHome();});
