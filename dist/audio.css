@@ -20,11 +20,6 @@
 .music-section{border-top:1px solid #d5d5d5;padding-top:18px}
 .music-section h3{font-size:24px;margin:0 0 10px}
 .music-section>p,.music-section label{font-size:13px;line-height:1.5}
-#music-empty{margin-bottom:16px;color:#565b60}
-#music-library label{display:block;margin:0 0 6px;font-size:12px;color:#565b60}
-#music-track{width:100%;max-width:100%;min-width:0;background:#fff;color:#161616;border:1px solid #a4a4a4;border-radius:6px;padding:9px 10px;font:14px 'Segoe UI',sans-serif}
-#music-track-name{font-size:12px;line-height:1.4;overflow-wrap:anywhere;margin:8px 0 14px;color:#565b60}
-#music-track-name:empty{display:none}
 .music-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 14px}
 .music-section button{font-size:13px;min-height:38px}
 .audio-note{color:#565b60;margin-top:12px;font-size:12px!important}
