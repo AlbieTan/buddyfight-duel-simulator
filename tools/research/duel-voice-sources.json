@@ -1,0 +1,74 @@
+{
+  "language": "en",
+  "recordingOwner": "Buddyfight Project / Bushiroad and the original production rights holders",
+  "processing": {
+    "separation": "UVR-MDX-NET-Voc_FT.onnx; 44.1 kHz stereo; FFT 7680, hop 1024, 3072 bins, 256 frames, 50% overlap; compensate 1.021",
+    "modelSource": "https://github.com/TRvlvr/model_repo/releases/download/all_public_uvr_models/UVR-MDX-NET-Voc_FT.onnx",
+    "modelCredit": "Ultimate Vocal Remover developers Anjok07 and aufr33; MDX-Net architecture by KUIELab",
+    "mastering": "90 Hz high-pass, 9 kHz low-pass, -18 LUFS normalization with -2 dBTP target; 6 ms fade-in and 12 ms fade-out; 50 ms leading and 100 ms trailing silence; mono MP3 96 kbps",
+    "review": "Automated word-boundary, decoding and level checks. Human listening review remains pending; separation may retain background effects or introduce artifacts.",
+    "modelSha256": "534b2070fcc7df514b13ef660dc8cbb328679c2374d04354a5c42bb14ecce111"
+  },
+  "clips": {
+    "raise": {
+      "file": "raise-the-flag.mp3",
+      "text": "Raise the flag!",
+      "video": "ZExuO3JZDO8",
+      "source": "https://www.youtube.com/watch?v=ZExuO3JZDO8",
+      "speaker": "Official tutorial narrator",
+      "reviewOffset": 108,
+      "start": 113.14,
+      "end": 114.34,
+      "sha256": "5f22856956c9347de4d1e9f0e018fddf5832fff27723190a0afb067314a8a6fc",
+      "bytes": 16972
+    },
+    "buddy": {
+      "file": "buddy-call.mp3",
+      "text": "I buddy call!",
+      "video": "IMBp7N_iEzw",
+      "source": "https://www.youtube.com/watch?v=IMBp7N_iEzw",
+      "speaker": "Tasuku, English dub",
+      "reviewOffset": 837,
+      "start": 842.0,
+      "end": 843.28,
+      "sha256": "17bdba3990a0af68ab06505759e0351cb32f0b42e92f740dc290cfd528464a8b",
+      "bytes": 17912
+    },
+    "call": {
+      "file": "call.mp3",
+      "text": "I call!",
+      "video": "IMBp7N_iEzw",
+      "source": "https://www.youtube.com/watch?v=IMBp7N_iEzw",
+      "speaker": "Tasuku, English dub",
+      "reviewOffset": 612,
+      "start": 619.95,
+      "end": 621.29,
+      "sha256": "cee22f1ef368a4e9112322c080b53562f621129ccf12d7790990e52e9abc71b5",
+      "bytes": 18853
+    },
+    "attack": {
+      "file": "attack.mp3",
+      "text": "Attack!",
+      "video": "2OO1-MXCLhE",
+      "source": "https://www.youtube.com/watch?v=2OO1-MXCLhE",
+      "speaker": "Tasuku, English dub",
+      "reviewOffset": 331,
+      "start": 333.7,
+      "end": 334.56,
+      "sha256": "db377846ab8b10157aadcb3da3abaf316983f95358d755b767c33e10cb3cfc4a",
+      "bytes": 12897
+    },
+    "impact": {
+      "file": "impact.mp3",
+      "text": "Impact!",
+      "video": "2OO1-MXCLhE",
+      "source": "https://www.youtube.com/watch?v=2OO1-MXCLhE",
+      "speaker": "Tasuku, English dub",
+      "reviewOffset": 358,
+      "start": 363.4,
+      "end": 365.16,
+      "sha256": "028fb0f24b64e14e961a46bb45779cff2a445792df9d22ab6817311c8c374c4c",
+      "bytes": 23868
+    }
+  }
+}
