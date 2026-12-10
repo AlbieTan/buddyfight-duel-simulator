@@ -1,0 +1,34 @@
+/* Audio extends the existing white, black, red and blue controls. */
+.audio-inline{display:inline-flex;align-items:stretch;min-width:0;gap:0}
+.audio-inline>button:first-child{border-radius:6px 0 0 6px;border-right:0}
+.audio-inline>.audio-settings-button{flex:0 0 34px;width:34px;padding:6px;border-radius:0 6px 6px 0}
+.audio-settings-button svg{display:block;width:18px;height:18px;margin:auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.in-duel .arena-tools>.audio-inline{flex:1.8;min-width:0}
+.in-duel .arena-tools .audio-inline>button:first-child{flex:1;min-width:0;padding-inline:4px;white-space:nowrap}
+.in-duel .arena-tools .audio-inline>.audio-settings-button{flex:0 0 30px;width:30px;padding:5px}
+#dialog:has(.audio-panel){width:440px;max-width:calc(100vw - 24px);padding:26px;max-height:calc(100dvh - 24px)}
+#dialog:has(.audio-panel) #dialog-content{padding:0 8px 0 0;max-height:calc(100dvh - 78px);overflow:auto}
+.audio-panel h2{margin:0 34px 18px 0}
+.audio-master{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:16px;border-bottom:1px solid #d5d5d5;font-weight:600}
+.audio-master>span:last-child{display:flex;align-items:center;gap:8px;font-weight:400;min-height:30px}
+.audio-master input{width:18px;height:18px;margin:0;accent-color:#df1d2c}
+.audio-levels{display:grid;gap:12px;margin:18px 0 22px}
+.audio-level{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:center;font-size:14px}
+.audio-level output{color:#565b60;font-size:13px;font-variant-numeric:tabular-nums}
+.audio-level input{grid-column:1/-1;width:100%;height:26px;margin:0;accent-color:#df1d2c;cursor:pointer}
+.audio-panel input:focus-visible,.audio-panel select:focus-visible{outline:2px solid #007c9e;outline-offset:3px}
+.music-section{border-top:1px solid #d5d5d5;padding-top:18px}
+.music-section h3{font-size:24px;margin:0 0 10px}
+.music-section>p,.music-section label{font-size:13px;line-height:1.5}
+#music-empty{margin-bottom:16px;color:#565b60}
+#music-library label{display:block;margin:0 0 6px;font-size:12px;color:#565b60}
+#music-track{width:100%;max-width:100%;min-width:0;background:#fff;color:#161616;border:1px solid #a4a4a4;border-radius:6px;padding:9px 10px;font:14px 'Segoe UI',sans-serif}
+#music-track-name{font-size:12px;line-height:1.4;overflow-wrap:anywhere;margin:8px 0 14px;color:#565b60}
+#music-track-name:empty{display:none}
+.music-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 14px}
+.music-section button{font-size:13px;min-height:38px}
+.audio-note{color:#565b60;margin-top:12px;font-size:12px!important}
+.music-status,.music-error{margin-top:12px;white-space:pre-line;overflow-wrap:anywhere}
+.music-status{color:#565b60}.music-error{color:#bd1421}.music-status:empty,.music-error:empty{display:none}
+@media(min-width:601px){.audio-panel h2{margin-bottom:14px}.audio-master{padding-bottom:12px}.audio-levels{margin-block:14px 18px}.music-section{padding-top:14px}.audio-note{margin-top:8px}.music-status,.music-error{margin-top:8px}}
+@media(max-width:600px){#dialog:has(.audio-panel){padding:22px 20px}.audio-panel h2{margin-bottom:18px}.audio-levels{margin-block:18px 22px;gap:12px}.music-section{padding-top:18px}.in-duel .arena-tools>.audio-inline{flex:0 0 auto}.in-duel .arena-tools .audio-inline>.audio-settings-button{width:30px;flex-basis:30px}.audio-inline>button:first-child{white-space:nowrap}}

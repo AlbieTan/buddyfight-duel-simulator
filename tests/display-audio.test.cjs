@@ -8,18 +8,18 @@ test('audio is silent by default and gracefully handles an environment without a
 test('Impact publisher scans share a readable landscape format instead of sideways portrait scans',()=>{for(const c of Object.values(C).filter(c=>c.number&&c.type==='Impact')){const bytes=fs.readFileSync('dist/'+art[c.id].image);assert.equal(bytes[0],137,c.id);assert.ok(bytes.readUInt32BE(16)>bytes.readUInt32BE(20),c.id);}});
 
 function audioHarness(fetch){
- const started=[],stopped=[],requests=[],document={hidden:false};
+ const started=[],stopped=[],requests=[],gains=[],document={hidden:false};
  class Context{
   constructor(){this.destination={};this.currentTime=0;}
   resume(){return Promise.resolve();}
-  createGain(){return {gain:{value:0},connect(){}};}
+  createGain(){const node={gain:{value:0},connect(){}};gains.push(node);return node;}
   decodeAudioData(bytes){return Promise.resolve({bytes});}
   createBufferSource(){const node={connect(){},disconnect(){},start(){started.push(node);},stop(){stopped.push(node);node.onended?.();}};return node;}
  }
  const root={document,AudioContext:Context,fetch:async path=>{requests.push(path);return fetch?fetch(path):{ok:true,arrayBuffer:async()=>new ArrayBuffer(1)};}};
  Object.defineProperty(root,'speechSynthesis',{get(){assert.fail('Computer voice must never be used');}});
  vm.runInNewContext(fs.readFileSync('dist/duel-audio.js','utf8'),{window:root});
- return {audio:root.BuddyAudio,started,stopped,requests,document};
+ return {audio:root.BuddyAudio,started,stopped,requests,gains,document};
 }
 const settle=()=>new Promise(resolve=>setImmediate(resolve));
 test('recorded calls preload only after enabling sound and do not queue over each other',async()=>{
@@ -41,4 +41,8 @@ test('all five recorded calls are small local MP3s with source provenance',()=>{
  const provenance=JSON.parse(fs.readFileSync('tools/research/duel-voice-sources.json','utf8'));
  assert.deepEqual(Object.keys(audio.recordings).sort(),['attack','buddy','call','impact','raise']);
  for(const [kind,path]of Object.entries(audio.recordings)){const bytes=fs.readFileSync('dist/'+path);assert.ok(bytes.length>1500&&bytes.length<100000,kind);assert.equal(bytes.subarray(0,3).toString(),'ID3');assert.equal(hash('dist/'+path),provenance.clips[kind].sha256);assert.ok(provenance.clips[kind].end>provenance.clips[kind].start);}
+});
+test('voice and effects volume are independent and voice activity releases music ducking on end or mute',async()=>{
+ const h=audioHarness(),activity=[];h.audio.setVoiceActivityListener(active=>activity.push(active));h.audio.setVolumes({voice:40,effects:50});h.audio.setEnabled(true);await settle();h.audio.cue('call');await settle();assert.equal(h.gains[0].gain.value,.06);assert.equal(h.gains[1].gain.value,.4);assert.equal(activity.at(-1),true);
+ h.started[0].onended();assert.equal(activity.at(-1),false);h.audio.cue('buddy');await settle();assert.equal(activity.at(-1),true);h.audio.setVolumes({voice:0});assert.equal(activity.at(-1),false);h.audio.setEnabled(false);assert.equal(activity.at(-1),false);
 });
