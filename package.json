@@ -5,7 +5,8 @@
   "scripts": {
     "start": "node server.cjs",
     "test": "node tools/build-multiplayer.mjs --rules-only && node --test tests/*.test.cjs",
-    "build": "node tools/build-multiplayer.mjs"
+    "build": "node tools/build-multiplayer.mjs",
+    "audit:effects": "node tools/audit-effect-coverage.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.120.0"

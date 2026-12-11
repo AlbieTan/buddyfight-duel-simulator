@@ -1,0 +1,65 @@
+{
+  "reviewedOn": "2026-12-12",
+  "scope": "Structural audit of the current original-season pool plus directed interaction tests. This is not certification of complete TCG timing or every card combination.",
+  "counts": {
+    "numberedPrintings": 891,
+    "uniqueCards": 819,
+    "nonFlagChoices": 810,
+    "manifestPrintings": 608,
+    "manifestReady": 608,
+    "pendingPrintings": 0,
+    "declaredActionKinds": 105
+  },
+  "missingActionHandlers": [],
+  "unreferencedRuleKeys": [],
+  "directedCases": [
+    {
+      "card": "BT04/0034EN",
+      "issue": "Decree of Dullahan did not grant Double Attack to matching monsters called later in the turn.",
+      "status": "fixed-and-regression-tested",
+      "scenario": "dullahan-late-call",
+      "source": "https://en.fc-buddyfight.com/rules/question/search?page=160",
+      "ruling": "Q359"
+    },
+    {
+      "card": "BT04/0059EN",
+      "issue": "Fimbulwinter did not draw when Zanzara removed its final soul.",
+      "status": "fixed-and-regression-tested",
+      "scenario": "fimbulwinter-last-soul",
+      "source": "https://en.fc-buddyfight.com/cardlist/cardsearch/exec?page=111"
+    },
+    {
+      "card": "BT04/0032EN",
+      "issue": "A protected survivor retained Ragnarok nullification beyond spell resolution.",
+      "status": "fixed-and-regression-tested",
+      "scenario": "ragnarok-survivor",
+      "source": "https://en.fc-buddyfight.com/rules/question/search?page=160",
+      "ruling": "Q354–Q358"
+    },
+    {
+      "card": "BT04/0032EN",
+      "status": "supported-regression-scenario",
+      "scenario": "ragnarok-lifelink",
+      "ruling": "Q355–Q357"
+    },
+    {
+      "card": "BT04/0037EN",
+      "status": "supported-regression-scenario",
+      "scenario": "prydwen-counter-equip"
+    }
+  ],
+  "remainingLimitations": [
+    {
+      "id": "general-counter-priority",
+      "status": "partial",
+      "description": "The engine opens event-specific response windows; it does not expose arbitrary free-timing priority or general nested Counter exchanges.",
+      "examples": [
+        "TD07/0011EN Speed Summon outside an existing response window",
+        "BT03/0027EN Dragon Barrier in response to Ragnarok"
+      ],
+      "evidence": "validateSpell restricts non-responding casts to the active fighter’s main phase, and ordinary counter spells to attack windows. The Ragnarok survivor fixture seeds already-applied Dragon Barrier protection to isolate the separate nullification-expiry bug.",
+      "nextStep": "Design explicit pass/priority controls, serialized continuations and privacy tests before expanding timing windows."
+    }
+  ],
+  "practiceRoute": "/#practice"
+}
