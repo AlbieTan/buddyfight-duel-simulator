@@ -1,13 +1,16 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const {create,scenarios}=require('../dist/practice-data.js');
 const {C}=require('../dist/cards.js');
-const {Duel}=require('../dist/expansion-specials.js');
+const {Duel}=require('../dist/counter-engine.js');
 const Rules=require('../dist/deck-rules.js');
 function count(g){const uids=new Set();function visit(value){if(!value||typeof value!=='object')return;if(value.id&&Number.isInteger(value.uid))uids.add(value.uid);Object.values(value).forEach(visit);}visit(g.toJSON());return uids.size;}
 function settle(g){let limit=80;while(g.pending&&limit--){const a=g.pending;if(a.type==='attack')g.resolveAttack();else if(a.type==='soulguard')g.soulguard(true);else if(a.type==='choice'||a.type==='move'){const option=a.specialKind==='soulRecycle'?a.options.find(o=>o.uid):a.options.find(o=>o.key==='skip')||a.options[0];g.choose(option.key);}else g.decline();}assert.ok(limit>0);}
 function preparedAttack(g,fighter=false){g.active=1;g.turn=4;g.phase='attack';g.attacks=0;g.attack([0],fighter?'fighter':0);settle(g);}
-test('all practice fixtures use legal recipes, conserve 100 cards and restore their opening state',()=>{assert.equal(scenarios.length,14);for(const s of scenarios){const g=create(s.id);assert.equal(count(g),100,s.id);for(const p of g.players)assert.equal(Rules.validate(p.deckDefinition).valid,true,s.id);assert.deepEqual(Duel.restore(g.toJSON()).toJSON(),g.toJSON());assert.equal(s.complete(g),false,s.id+' must start unfinished');}});
+test('all practice fixtures use legal recipes, conserve 100 cards and restore their opening state',()=>{assert.equal(scenarios.length,17);for(const s of scenarios){const g=create(s.id);assert.equal(count(g),100,s.id);for(const p of g.players)assert.equal(Rules.validate(p.deckDefinition).valid,true,s.id);assert.deepEqual(Duel.restore(g.toJSON()).toJSON(),g.toJSON());assert.equal(s.complete(g),false,s.id+' must start unfinished');}});
 const actions={
+ 'counter-speed-summon'(g){const c=g.p(0).hand.find(c=>c.id==='td070011');g.spell(c.uid,{owner:0,choice:g.spellOptions(c.uid,0)[0].key});settle(g);},
+ 'counter-ragnarok'(g){g.spell(g.p(0).hand[0].uid,{owner:0});settle(g);},
+ 'counter-muraku'(g){const a=g.boosterAbilities(0).find(a=>a.kind==='exp0');g.ability(a.slot,a.kind,a.options[0].key);settle(g);},
  'dullahan-late-call'(g){g.spell(g.p(0).hand[0].uid);g.call(g.p(0).hand[0].uid,0);g.advance();g.attack([0],'fighter');settle(g);},
  'fimbulwinter-last-soul'(g){g.call(g.p(0).hand[0].uid,0);g.choose('1:4:0');settle(g);},
  'ragnarok-survivor'(g){g.spell(g.p(0).hand[0].uid);settle(g);},
@@ -42,5 +45,5 @@ test('Ragnarok clears temporary nullification from surviving and destroyed physi
 });
 test('shared server rules reproduce all five audited scenarios without private client-only state',async()=>{
  const server=await import('../supabase/functions/_shared/rules.mjs');
- for(const id of ['dullahan-late-call','fimbulwinter-last-soul','ragnarok-survivor','ragnarok-lifelink','prydwen-counter-equip']){const g=server.Duel.restore(create(id).toJSON());actions[id](g);assert.equal(scenarios.find(s=>s.id===id).complete(g),true,id);assert.equal(count(g),100,id);}
+ for(const id of ['dullahan-late-call','fimbulwinter-last-soul','ragnarok-survivor','ragnarok-lifelink','prydwen-counter-equip','counter-speed-summon','counter-ragnarok','counter-muraku']){const g=server.Duel.restore(create(id).toJSON());actions[id](g);assert.equal(scenarios.find(s=>s.id===id).complete(g),true,id);assert.equal(count(g),100,id);}
 });

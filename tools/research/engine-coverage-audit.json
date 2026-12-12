@@ -46,19 +46,35 @@
       "card": "BT04/0037EN",
       "status": "supported-regression-scenario",
       "scenario": "prydwen-counter-equip"
+    },
+    {
+      "card": "TD07/0011EN",
+      "status": "supported-regression-scenario",
+      "scenario": "counter-speed-summon"
+    },
+    {
+      "card": "BT03/0027EN",
+      "status": "supported-regression-scenario",
+      "scenario": "counter-ragnarok"
+    },
+    {
+      "card": "EB01/0020EN",
+      "status": "supported-regression-scenario",
+      "scenario": "counter-muraku"
     }
   ],
   "remainingLimitations": [
     {
-      "id": "general-counter-priority",
+      "id": "fine-grained-start-and-auto-timing",
       "status": "partial",
-      "description": "The engine opens event-specific response windows; it does not expose arbitrary free-timing priority or general nested Counter exchanges.",
+      "description": "Ordinary phase priority and declaration exchanges are supported. Standing/drawing remain grouped, automatic effects use their existing event-specific handlers, and simultaneous multi-card exceptions are not added.",
       "examples": [
-        "TD07/0011EN Speed Summon outside an existing response window",
-        "BT03/0027EN Dragon Barrier in response to Ragnarok"
+        "Separate manual opportunities around each start-phase operation",
+        "General response declarations for every automatic trigger",
+        "Several Dragoenergy cast at the same time"
       ],
-      "evidence": "validateSpell restricts non-responding casts to the active fighter’s main phase, and ordinary counter spells to attack windows. The Ragnarok survivor fixture seeds already-applied Dragon Barrier protection to isolate the separate nullification-expiry bug.",
-      "nextStep": "Design explicit pass/priority controls, serialized continuations and privacy tests before expanding timing windows."
+      "evidence": "counter-engine.js implements Main/Attack/Final priority and one response to supported declarations; Base.begin still groups standing and drawing.",
+      "nextStep": "Verify and add directed start-step, automatic-trigger and simultaneous-card timing cases independently. Do not add recursive Counter chains."
     }
   ],
   "practiceRoute": "/#practice"

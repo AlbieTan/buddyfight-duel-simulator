@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),{C}=require('../dist/cards.js'),Rules=require('../dist/deck-rules.js');
 const numbered=Object.values(C).filter(c=>c.number),manifest=require('./research/season-rule-coverage.json');
-const source=['engine.js','trial-engine.js','bt01-engine.js','season-engine.js','expansion-engine.js','expansion-specials.js'].map(f=>fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8')).join('\n');
+const source=['engine.js','trial-engine.js','bt01-engine.js','season-engine.js','expansion-engine.js','expansion-specials.js','counter-engine.js'].map(f=>fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8')).join('\n');
 const ops=new Set(),missing=[],keys=new Set();
 function walk(value,c){if(!value||typeof value!=='object')return;if(value.op){ops.add(value.op);if(!source.includes("a.op==='"+value.op+"'")&&!source.includes("rule.op==='"+value.op+"'"))missing.push({card:c.number,op:value.op});}for(const v of Object.values(value))walk(v,c);}
 for(const c of numbered){Object.keys(c.rules||{}).forEach(k=>keys.add(k));walk(c.rules,c);}
@@ -12,7 +12,11 @@ const report={reviewedOn:'2026-12-12',scope:'Structural audit of the current ori
  {card:'BT04/0032EN',issue:'A protected survivor retained Ragnarok nullification beyond spell resolution.',status:'fixed-and-regression-tested',scenario:'ragnarok-survivor',source:'https://en.fc-buddyfight.com/rules/question/search?page=160',ruling:'Q354–Q358'},
  {card:'BT04/0032EN',status:'supported-regression-scenario',scenario:'ragnarok-lifelink',ruling:'Q355–Q357'},
  {card:'BT04/0037EN',status:'supported-regression-scenario',scenario:'prydwen-counter-equip'}
- ],remainingLimitations:[{id:'general-counter-priority',status:'partial',description:'The engine opens event-specific response windows; it does not expose arbitrary free-timing priority or general nested Counter exchanges.',examples:['TD07/0011EN Speed Summon outside an existing response window','BT03/0027EN Dragon Barrier in response to Ragnarok'],evidence:'validateSpell restricts non-responding casts to the active fighter’s main phase, and ordinary counter spells to attack windows. The Ragnarok survivor fixture seeds already-applied Dragon Barrier protection to isolate the separate nullification-expiry bug.',nextStep:'Design explicit pass/priority controls, serialized continuations and privacy tests before expanding timing windows.'}],practiceRoute:'/#practice'};
+,
+ {card:'TD07/0011EN',status:'supported-regression-scenario',scenario:'counter-speed-summon'},
+ {card:'BT03/0027EN',status:'supported-regression-scenario',scenario:'counter-ragnarok'},
+ {card:'EB01/0020EN',status:'supported-regression-scenario',scenario:'counter-muraku'}
+ ],remainingLimitations:[{id:'fine-grained-start-and-auto-timing',status:'partial',description:'Ordinary phase priority and declaration exchanges are supported. Standing/drawing remain grouped, automatic effects use their existing event-specific handlers, and simultaneous multi-card exceptions are not added.',examples:['Separate manual opportunities around each start-phase operation','General response declarations for every automatic trigger','Several Dragoenergy cast at the same time'],evidence:'counter-engine.js implements Main/Attack/Final priority and one response to supported declarations; Base.begin still groups standing and drawing.',nextStep:'Verify and add directed start-step, automatic-trigger and simultaneous-card timing cases independently. Do not add recursive Counter chains.'}],practiceRoute:'/#practice'};
 fs.writeFileSync(new URL('./research/engine-coverage-audit.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({counts:report.counts,missingActionHandlers:missing,unreferencedRuleKeys:report.unreferencedRuleKeys,remainingLimitations:report.remainingLimitations.map(x=>x.id)},null,2));
 if(missing.length||report.unreferencedRuleKeys.length)process.exitCode=1;

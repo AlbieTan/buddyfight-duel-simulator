@@ -18,7 +18,7 @@ The cleanup and turn effects use serialized state in the shared engine, rather t
 
 ## Tester scenarios
 
-Practice remains unlisted at `/#practice`. The selector now has 14 scenarios. New additions:
+Practice remains unlisted at `/#practice`. The selector now has 17 scenarios. New additions:
 
 1. **Dullahan: call after the spell** — cast Decree at 6 life, call Cetus, then attack. Cetus stands after its first battle.
 2. **Fimbulwinter: remove the last soul** — call Zanzara and choose the opposing set’s soul. Its controller draws one card.
@@ -28,15 +28,32 @@ Practice remains unlisted at `/#practice`. The selector now has 14 scenarios. Ne
 
 The Ragnarok survivor fixture deliberately starts with Dragon Barrier’s protection already applied. It isolates nullification expiry; it does **not** demonstrate casting Dragon Barrier in response to Ragnarok, which remains outside the current general Counter timing support. All setups are offline, use the real production engine, and retain Undo and Restart. Normal saves and saved decks are unaffected.
 
-## Remaining partial support
+## Free-timing Counter exchanges
 
-**General free-timing Counter priority and nested Counter exchanges remain incomplete.** The engine offers event-specific windows, not an explicit general pass/priority system. For example, Speed Summon works in a supported incoming-attack window, but the opponent cannot independently open a response during an otherwise idle main phase. Dragon Barrier cannot currently be selected as a general response to Ragnarok’s spell declaration.
+The shared engine now offers **Offer Counter** during Main, Attack and Final. Before a phase ends, the other fighter may play a legal Counter or pass. A Counter played at that opportunity keeps the current phase open; passing permits the requested phase change. Unrestricted Counter spells can also be initiated during your own Attack and Final phases. Printed battle, event, target, cost and once-per-turn requirements still apply.
 
-These are timing restrictions on otherwise implemented cards, not missing scan imports. The next engine project should introduce explicit priority/pass actions, nested serialized continuations, player ownership checks, UI prompts and reconnect/privacy tests together. Merely accepting a card in `canSpell` would leave the rest of the flow incomplete.
+Calls, spells, equips, impacts and supported Act declarations hold their paid action while the opponent chooses one response. The Counter resolves first, then the original action resolves once. Nullification leaves costs paid. Aura Boost, Dragon’s Seal and Dragonic Thunder use the expanded timing alongside expansion Counter Acts. A call made while resolving another card is part of that effect and does not open another declaration window halfway through resolution.
 
-The README’s older statement that the full booster catalogue was unavailable has been removed. Its old overcall/Soulguard limitation was not carried forward as a verified finding: it needs a separate rules check before being treated as an implementation requirement.
+The earlier reference to “nested Counter exchanges” was inaccurate: the official basic rules prohibit using another Counter against the responding Counter before it resolves. This is a single-response system, not an unlimited stack.
+
+Multiplayer always offers these declaration and phase-end windows even when the other hand contains no legal response. Window availability therefore does not reveal whether that hand contains a Counter. The server checks the responding seat and strips held declarations, ability continuations and Counter exchange state from both client projections. Reconnects and Undo retain the authoritative continuation.
+
+Three new unlisted scenarios at /#practice:
+
+1. **Counter: Speed Summon before battle** — play Speed Summon during the opponent’s idle Main phase; call the monster with its printed costs and turn bonus.
+2. **Counter: Dragon Barrier against Ragnarok** — cast Barrier in the actual declaration window. Drum survives with its soul and restored Soulguard.
+3. **Counter Act: Muraku outside battle** — discard a monster to apply Muraku’s turn bonus during the opponent’s Main phase, spending its once-per-turn ability.
+
+The older Ragnarok survivor fixture remains pre-protected to isolate nullification cleanup. The new Counter fixture exercises the full exchange.
+
+## Remaining timing boundaries
+
+This change covers ordinary phase opportunities and the declaration handlers above. The start phase still groups standing and normal drawing rather than exposing a separate manual pause around every start-step operation. Existing automatic-effect handlers retain their own event-specific choices; this is not certification that every automatic ability has a general declaration response. Simultaneous multi-card exceptions such as casting several Dragoenergy together are not introduced by this change. These finer timing cases need directed rules work rather than recursive Counter chains.
 
 ## Rule references
+
+- [Official basic rules, Counter Q&A](https://en.fc-buddyfight.com/wordpress/wp-content/uploads/buddyfight_rule.pdf): one response and no Counter back before that response resolves.
+- [Official detailed rules v3.01](https://en.fc-buddyfight.com/wordpress/wp-content/uploads/%E3%80%90Detailed-Rules%E3%80%91Buddyfight_ver.3.01.pdf): play timings, paid declarations and returning to the phase after a Counter.
 
 - [Official Q&A, Q354–Q359](https://en.fc-buddyfight.com/rules/question/search?page=160): Ragnarok’s duration, protected survivors, Soulguard/Lifelink suppression, and Dullahan’s application to later calls.
 - [Official card list, Fimbulwinter](https://en.fc-buddyfight.com/cardlist/cardsearch/exec?page=111): drawing when the soul count becomes zero.

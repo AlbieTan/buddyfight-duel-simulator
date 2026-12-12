@@ -4,7 +4,7 @@
 const node=typeof module!=='undefined';
 const {C}=node?require('./cards.js'):root.BuddyCards;
 const Rules=node?require('./deck-rules.js'):root.BuddyDecks;
-const {Duel}=node?require('./expansion-specials.js'):root.BuddyDuel;
+const {Duel}=node?require('./counter-engine.js'):root.BuddyDuel;
 const material=Rules.catalogue.find(c=>c.world==='Katana World'&&c.type==='Spell').id;
 const deep=Rules.catalogue.find(c=>c.world==='Darkness Dragon World'&&c.attribute?.includes('Deep')).id;
 const wizards=Rules.catalogue.filter(c=>c.world==='Magic World'&&c.type==='Monster'&&c.attribute?.includes('Wizard')).slice(0,6).map(c=>c.id);
@@ -101,6 +101,26 @@ const definitions=[
   setup(g,h){h.hand(0,'bt020003');for(const id of wizards)g.p(0).drop.push(h.take(0,id));},
   complete:g=>g.turn===4&&g.active===0&&g.phase==='charge'}
 ];
+definitions.push(
+ {id:'counter-speed-summon',title:'Counter: Speed Summon before battle',card:'td070011',world:'Magic World',own:['td070011','td070001'],enemy:[],
+  summary:'The opponent passes during Main. Call a monster before any attack.',
+  steps:['Choose Speed Summon in the Counter opportunity.','Choose the monster in your hand and an area.'],
+  expected:'The monster enters with +2000 power and defense for this turn. The opponent stays in Main; no attack was needed.',
+  setup(g,h){h.hand(0,'td070011');h.hand(0,'td070001');g.active=1;},trigger:g=>g.passPriority(),
+  complete:g=>!g.pending&&g.phase==='main'&&g.active===1&&g.p(0).field.some(c=>c&&c.turnPower===2000&&c.speedDefense===2000)},
+ {id:'counter-ragnarok',title:'Counter: Dragon Barrier against Ragnarok',card:'bt030027',world:'Dragon World',own:['bt030027','bt010021','td010007'],enemy:['bt040032','bt040059'],enemyWorld:'Legend World',
+  summary:'Ragnarok is declared. Protect Drum before the spell resolves.',
+  steps:['Choose Dragon Barrier in the response window.','Inspect Drum after both cards resolve.'],
+  expected:'Dragon Barrier resolves first. Drum survives Ragnarok, retains its soul and regains Soulguard. Ragnarok’s costs stay paid.',
+  setup(g,h){h.hand(0,'bt030027');const drum=h.field(0,'bt010021',0);drum.souls.push(h.take(0,'td010007'));h.hand(1,'bt040032');g.p(1).sets.push(h.take(1,'bt040059'));g.active=1;},trigger:g=>g.spell(g.p(1).hand[0].uid),
+  complete:g=>!g.pending&&g.p(1).drop.some(c=>c.id==='bt040032')&&!!g.p(0).field[0]&&g.p(0).field[0].souls.length===1&&g.hasSoulguard(g.p(0).field[0])},
+ {id:'counter-muraku',title:'Counter Act: Muraku outside battle',card:'eb010020',world:'Katana World',own:['eb010020','td050001'],enemy:[],
+  summary:'Use a field Counter ability during the opponent’s Main phase.',
+  steps:['Choose Muraku’s Philosophical transformation.','Discard the monster in your hand.'],
+  expected:'Muraku gains the discarded card’s power, defense and critical for this turn. Its once-per-turn ability is spent.',
+  setup(g,h){h.field(0,'eb010020',0);h.hand(0,'td050001');g.active=1;},trigger:g=>g.passPriority(),
+  complete:g=>!g.pending&&g.p(0).drop.some(c=>c.id==='td050001')&&g.p(0).used.some(k=>k.startsWith('act:'))}
+);
 function recipe(world,required,id){
  const flag=Rules.flags.find(id=>C[id].world===world),counts=new Map();
  for(const id of required){const key=Rules.canonicalId(id);counts.set(key,(counts.get(key)||0)+1);}
