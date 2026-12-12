@@ -1,5 +1,5 @@
 {
-  "reviewedOn": "2026-12-12",
+  "reviewedOn": "2026-12-13",
   "scope": "Structural audit of the current original-season pool plus directed interaction tests. This is not certification of complete TCG timing or every card combination.",
   "counts": {
     "numberedPrintings": 891,
@@ -81,18 +81,26 @@
       "card": "BT05/0027EN",
       "status": "supported-regression-scenario",
       "scenario": "auto-order"
+    },
+    {
+      "card": "TD01/0011EN",
+      "status": "supported-regression-scenario",
+      "scenario": "dragoenergy-together",
+      "ruling": "Official errata, 17 May 2014"
+    },
+    {
+      "card": "TD01/0011EN",
+      "status": "supported-regression-scenario",
+      "scenario": "dragoenergy-nullify-one",
+      "ruling": "Q185"
     }
   ],
   "remainingLimitations": [
     {
-      "id": "simultaneous-multi-card-casting",
-      "status": "partial",
-      "description": "Start-step and queued automatic-ability timing are implemented. Special permission to cast multiple cards at the same time is not implemented.",
-      "examples": [
-        "Several Dragoenergy cast at the same time"
-      ],
-      "evidence": "Each spell command declares one card. timing-engine.js groups one automatic ability’s instructions, not several separately cast cards.",
-      "nextStep": "Model simultaneous card declarations and their targets/costs as one permitted action; retain the official one-response rule."
+      "id": "unverified-card-combinations",
+      "status": "requires-further-testing",
+      "description": "Dragoenergy simultaneous casting is implemented for all three printings. Directed tests and structural coverage do not certify every card combination or generalize permission to other spells.",
+      "nextStep": "Continue directed interaction testing; two-person multiplayer acceptance testing remains deferred."
     }
   ],
   "practiceRoute": "/#practice"

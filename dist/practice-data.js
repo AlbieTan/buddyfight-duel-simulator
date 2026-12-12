@@ -4,7 +4,7 @@
 const node=typeof module!=='undefined';
 const {C}=node?require('./cards.js'):root.BuddyCards;
 const Rules=node?require('./deck-rules.js'):root.BuddyDecks;
-const {Duel}=node?require('./timing-engine.js'):root.BuddyDuel;
+const {Duel}=node?require('./simultaneous-engine.js'):root.BuddyDuel;
 const material=Rules.catalogue.find(c=>c.world==='Katana World'&&c.type==='Spell').id;
 const deep=Rules.catalogue.find(c=>c.world==='Darkness Dragon World'&&c.attribute?.includes('Deep')).id;
 const wizards=Rules.catalogue.filter(c=>c.world==='Magic World'&&c.type==='Monster'&&c.attribute?.includes('Wizard')).slice(0,6).map(c=>c.id);
@@ -146,6 +146,20 @@ definitions.push(
   expected:'Each physical Motonari adds 1 gauge once. Each automatic ability has its own response window.',
   setup(g,h){h.field(0,'bt050027',0);h.field(0,'bt050027',2);h.hand(1,'td030014');g.phase='charge';},trigger:g=>g.charge(null),
   complete:g=>!g.pending&&!g.autoStandby.length&&!g.autoFrame&&g.p(0).gauge.length===10}
+);
+definitions.push(
+ {id:'dragoenergy-together',title:'Dragoenergy: cast two together',card:'td010011',world:'Dragon World',own:['bt010021','td010011','td010011'],enemy:['td010001'],
+  summary:'Two copies share one declaration and one Counter opportunity.',
+  steps:['Choose Cast Dragoenergy. Keep both copies checked and target your center Drum with each.','Cast the selected copies, then resolve the attack.'],
+  expected:'Drum gains +6000 power and defense for this battle. It survives and destroys Gigant Sword Dragon with Counterattack. Both spells go to your drop zone.',
+  setup(g,h){h.field(0,'bt010021',1);h.hand(0,'td010011');h.hand(0,'td010011');h.field(1,'td010001',0);g.active=1;g.turn=4;g.phase='attack';},trigger:g=>g.attack([0],1),
+  complete:g=>!g.pending&&!!g.p(0).field[1]&&!g.p(1).field[0]&&g.p(0).drop.filter(c=>C[c.id].name==='Dragoenergy').length===2},
+ {id:'dragoenergy-nullify-one',title:'Dragoenergy: nullify one copy',card:'bt010059',world:'Dragon World',own:['bt010021','td010011','td010011'],enemy:['td070001','bt010059'],enemyWorld:'Magic World',
+  summary:'The opponent holds Abra Cadabra! Only one declared copy is nullified.',
+  steps:['Cast both Dragoenergy copies together, targeting your center Drum.','Use Resolve opponent for Abra Cadabra!, then resolve the attack.'],
+  expected:'One copy is nullified. Drum gets only +3000 defense, so Asmodai’s 9000 power destroys it. Both spells are spent; the whole group is not nullified.',
+  setup(g,h){h.field(0,'bt010021',1);h.hand(0,'td010011');h.hand(0,'td010011');h.field(1,'td070001',0);h.hand(1,'bt010059');g.active=1;g.turn=4;g.phase='attack';},trigger:g=>g.attack([0],1),
+  complete:g=>!g.pending&&!g.p(0).field[1]&&!!g.p(1).field[0]&&g.p(0).drop.filter(c=>C[c.id].name==='Dragoenergy').length===2&&g.p(1).drop.some(c=>C[c.id].effect==='abra')}
 );
 function recipe(world,required,id){
  const flag=Rules.flags.find(id=>C[id].world===world),counts=new Map();

@@ -1,6 +1,6 @@
 # Original-season effect review
 
-Reviewed 12 December 2026. This review checks structural coverage and selected rule interactions, not every possible card combination or full tournament timing.
+Reviewed 13 December 2026. This review checks structural coverage and selected rule interactions, not every possible card combination or full tournament timing.
 
 The pool contains 891 numbered printings, representing 819 distinct cards (810 non-flag choices). All 608 booster-manifest entries are marked `ready`; no numbered printing is marked `pending`. Every one of the 105 declared action kinds has a handler, and every top-level rule key is referenced by the engine. The earlier `ready` labels mean a rule mapping exists, rather than proving every interaction correct.
 
@@ -65,7 +65,11 @@ Four more unlisted practice scenarios:
 
 ## Remaining timing boundaries
 
-Simultaneous multi-card exceptions, notably casting several Dragoenergy at the same time, remain separate work. The structural catalogue audit and seeded fights do not certify every combination or replace a two-person multiplayer acceptance test. That multiplayer session remains the next user testing follow-up.
+Dragoenergy now supports its explicit simultaneous-casting exception across all three printings: select physical copies, choose an Armordragon in battle for each, and resolve the declaration after one opposing Counter. A spell-nullifying Counter cancels one selected copy, with the remaining copies resolving normally. Each fighter’s battle Counter limit remains enforced. This permission does not apply to Knightenergy or other similarly worded buffs.
+
+Two hidden practice scenarios cover casting two copies and nullifying one copy. The browser picker, Undo, save/restore, field nullification costs and server seat projection are covered by regression tests.
+
+Other card-specific simultaneous exceptions have not been generalized. The structural catalogue audit and seeded fights do not certify every combination or replace a two-person multiplayer acceptance test. That multiplayer session remains the next user testing follow-up.
 
 ## Rule references
 
@@ -75,3 +79,6 @@ Simultaneous multi-card exceptions, notably casting several Dragoenergy at the s
 - [Official Q&A, Q354–Q359](https://en.fc-buddyfight.com/rules/question/search?page=160): Ragnarok’s duration, protected survivors, Soulguard/Lifelink suppression, and Dullahan’s application to later calls.
 - [Official card list, Fimbulwinter](https://en.fc-buddyfight.com/cardlist/cardsearch/exec?page=111): drawing when the soul count becomes zero.
 - [Official Ragnarok card text](https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=BT04%2F0032EN): costs and effect order.
+
+- [Official errata: Dragoenergy, effective 17 May 2014](https://en.fc-buddyfight.com/rules/errata/).
+- [Official Q&A Q185: one Dragoenergy nullified from a simultaneous group](https://en.fc-buddyfight.com/rules/question/search?page=178).
