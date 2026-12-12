@@ -2,7 +2,7 @@
 'use strict';
 const {C,makeDeck}=typeof module!=='undefined'?require('./cards.js'):root.BuddyCards;
 class Duel {
- constructor({first=0,random=Math.random}={}){this.random=random;this.turn=0;this.active=1-first;this.first=first;this.phase='charge';this.log=[];this.pending=null;this.winner=null;this.nextUid=0;this.players=['drum','jack'].map((buddy,i)=>({name:i?'Tasuku':'You',buddy,buddyUsed:false,life:10,deck:this.shuffle(makeDeck(buddy).map(id=>this.card(id))),hand:[],gauge:[],drop:[],field:[null,null,null],item:null,grimoire:false}));for(const p of this.players){p.hand=p.deck.splice(0,6);p.gauge=p.deck.splice(0,2);}this.say('Raise the flag! Dragon World!');this.begin();}
+ constructor({first=0,random=Math.random,strictPriority=false}={}){this.strictPriority=strictPriority;this.random=random;this.turn=0;this.active=1-first;this.first=first;this.phase='charge';this.log=[];this.pending=null;this.winner=null;this.nextUid=0;this.players=['drum','jack'].map((buddy,i)=>({name:i?'Tasuku':'You',buddy,buddyUsed:false,life:10,deck:this.shuffle(makeDeck(buddy).map(id=>this.card(id))),hand:[],gauge:[],drop:[],field:[null,null,null],item:null,grimoire:false}));for(const p of this.players){p.hand=p.deck.splice(0,6);p.gauge=p.deck.splice(0,2);}this.say('Raise the flag! Dragon World!');this.begin();}
  card(id){return {id,uid:++this.nextUid,rest:false,souls:[]};}
  shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(this.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
  setRest(c,owner,rest=true){const before=c.rest;c.rest=rest;if(rest&&!before)this.onCardRest?.(owner,c);}
@@ -15,7 +15,7 @@ class Duel {
  pay(p,n){if(p.gauge.length<n)throw Error(`You need ${n} gauge.`);p.drop.push(...p.gauge.splice(0,n));}
  require(ok,message){if(!ok)throw Error(message);}
  ready(phase){this.require(this.winner===null,'The fight is over. Start a rematch.');this.require(!this.pending,'Resolve the current effect first.');this.require(this.phase===phase,`This action belongs to the ${phase} phase.`);}
- begin(){this.turn++;this.active=1-this.active;const p=this.p();this.phase='charge';this.attacks=0;p.grimoire=false;[...p.field,p.item].filter(Boolean).forEach(c=>c.rest=false);this.say(`${p.name}: stand and ${this.turn===1?'no opening draw':'draw'}.`);if(this.turn>1)this.take(p,1,p.hand);}
+ begin(){this.turn++;this.active=1-this.active;const p=this.p();this.phase='charge';this.attacks=0;p.grimoire=false;if(this.beginStartPhase?.())return;[...p.field,p.item].filter(Boolean).forEach(c=>c.rest=false);this.say(`${p.name}: stand and ${this.turn===1?'no opening draw':'draw'}.`);if(this.turn>1)this.take(p,1,p.hand);}
  charge(uid){this.ready('charge');const p=this.p();if(uid!=null){const idx=p.hand.findIndex(c=>c.uid===uid);this.require(idx>=0,'Choose a card from your hand.');p.gauge.push(...p.hand.splice(idx,1));this.take(p,1,p.hand);this.say(`${p.name} charged one card and drew one.`);}else this.say(`${p.name} skipped charge and draw.`);this.phase='main';}
  advance(){this.require(this.winner===null&&!this.pending,'Resolve the current effect first.');if(this.phase==='charge')return this.charge(null);if(this.phase==='main'){this.phase='attack';this.say(`${this.p().name}: attack phase.`);}else if(this.phase==='attack'){this.phase='final';this.say(`${this.p().name}: final phase.`);}else this.begin();}
  remove(p,slot){const c=p.field[slot];if(c){p.drop.push(...c.souls,c);c.souls=[];p.field[slot]=null;}}

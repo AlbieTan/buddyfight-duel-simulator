@@ -4,7 +4,7 @@
 const node=typeof module!=='undefined';
 const {C}=node?require('./cards.js'):root.BuddyCards;
 const Rules=node?require('./deck-rules.js'):root.BuddyDecks;
-const {Duel}=node?require('./counter-engine.js'):root.BuddyDuel;
+const {Duel}=node?require('./timing-engine.js'):root.BuddyDuel;
 const material=Rules.catalogue.find(c=>c.world==='Katana World'&&c.type==='Spell').id;
 const deep=Rules.catalogue.find(c=>c.world==='Darkness Dragon World'&&c.attribute?.includes('Deep')).id;
 const wizards=Rules.catalogue.filter(c=>c.world==='Magic World'&&c.type==='Monster'&&c.attribute?.includes('Wizard')).slice(0,6).map(c=>c.id);
@@ -121,6 +121,32 @@ definitions.push(
   setup(g,h){h.field(0,'eb010020',0);h.hand(0,'td050001');g.active=1;},trigger:g=>g.passPriority(),
   complete:g=>!g.pending&&g.p(0).drop.some(c=>c.id==='td050001')&&g.p(0).used.some(k=>k.startsWith('act:'))}
 );
+definitions.push(
+ {id:'start-checkpoints',title:'Start phase: stand, draw, charge',card:'td050013',world:'Katana World',own:['td050013','td050008'],enemy:[],
+  summary:'Hayate starts rested. Use Clear Serenity before standing, then follow each start step.',
+  steps:['Cast Clear Serenity before standing. Hayate should stay rested.','Pass to the opponent, then use Resolve opponent. Hayate stands.','Pass through the next opportunity to draw one card.','Pass through the next opportunity, then charge a card or skip.','Pass after charge-and-draw to enter Main.'],
+  expected:'Serenity adds 3 gauge once. Standing happens before the normal draw. The normal draw happens once. Main starts only after both fighters pass after charge-and-draw.',
+  setup(g,h){h.hand(0,'td050013');h.field(0,'td050008',0).rest=true;g.active=1;g.forceStartStops=true;},trigger:g=>g.begin(),
+  complete:g=>g.turn===4&&g.phase==='main'&&!g.pending&&!g.startFlow&&!g.p(0).field[0].rest&&g.p(0).gauge.length>=11},
+ {id:'auto-source-return',title:'Automatic ability: source returns to hand',card:'td010003',world:'Dragon World',own:['td010003'],enemy:['bt010015','td070002'],enemyWorld:'Magic World',
+  summary:'Rising Flare has entered. Its ability is waiting to choose a target.',
+  steps:['Choose the opposing monster for Rising Flare’s automatic ability.','Use Resolve opponent. Magical Goodbye returns Rising Flare to your hand.'],
+  expected:'The declared automatic ability still destroys its chosen target, even though Rising Flare has left the field.',
+  setup(g,h){h.field(0,'td010003',0);h.field(1,'td070002',0);h.hand(1,'bt010015');},trigger:g=>g.enterEffects(g.p(0).field[0],0),
+  complete:g=>!g.pending&&g.p(0).hand.some(c=>c.id==='td010003')&&!g.p(1).field[0]},
+ {id:'auto-target-return',title:'Automatic ability: target leaves first',card:'bt050093',world:'Dragon World',own:['bt050093'],enemy:['bt010050','td010007'],
+  summary:'Bonblade’s ability chooses a monster, then gains you 1 life.',
+  steps:['Choose the opposing size 1 monster.','Use Resolve opponent. The Skies in your Hand returns it to hand.'],
+  expected:'The missing target is not destroyed. The next instruction still gains you 1 life. There is one response window for the whole ability.',
+  setup(g,h){h.field(0,'bt050093',0);g.p(0).life=7;h.field(1,'td010007',0);h.hand(1,'bt010050');},trigger:g=>g.enterEffects(g.p(0).field[0],0),
+  complete:g=>!g.pending&&g.p(0).life===8&&g.p(1).hand.some(c=>c.id==='td010007')},
+ {id:'auto-order',title:'Automatic abilities: choose their order',card:'bt050027',world:'Dragon World',own:['bt050027','bt050027'],enemy:['td030014'],
+  summary:'Two Dragon Knight, Motonari abilities trigger at the start of Main.',
+  steps:['Choose which Motonari resolves first; Left and Right identify the physical cards.','Use Resolve opponent if a Counter is offered.','Resolve the other Motonari separately.'],
+  expected:'Each physical Motonari adds 1 gauge once. Each automatic ability has its own response window.',
+  setup(g,h){h.field(0,'bt050027',0);h.field(0,'bt050027',2);h.hand(1,'td030014');g.phase='charge';},trigger:g=>g.charge(null),
+  complete:g=>!g.pending&&!g.autoStandby.length&&!g.autoFrame&&g.p(0).gauge.length===10}
+);
 function recipe(world,required,id){
  const flag=Rules.flags.find(id=>C[id].world===world),counts=new Map();
  for(const id of required){const key=Rules.canonicalId(id);counts.set(key,(counts.get(key)||0)+1);}
@@ -133,7 +159,7 @@ function recipe(world,required,id){
 function create(id){
  const s=definitions.find(s=>s.id===id);if(!s)throw Error('Choose an available practice scenario.');
  const g=new Duel({decks:[recipe(s.world,s.own,s.id+'-own'),recipe(s.enemyWorld||'Dragon World',s.enemy,s.id+'-enemy')],first:0,random:()=>.42});
- g.pending=null;g.queue=[];g.turn=3;g.phase='main';g.active=0;g.attacks=0;g.log=[];
+ g.pending=null;g.queue=[];g.startFlow=null;g.autoStandby=[];g.autoFrame=null;g.turn=3;g.phase='main';g.active=0;g.attacks=0;g.log=[];
  for(const [i,p]of g.players.entries()){p.deck.push(...p.hand.splice(0),...p.gauge.splice(0));p.name=i?'Practice opponent':'You';}
  const h={take(owner,id){const p=g.p(owner),key=Rules.canonicalId(id),i=p.deck.findIndex(c=>c.id===key);if(i<0)throw Error('The scenario is missing '+C[id].name);return p.deck.splice(i,1)[0];},hand(owner,id){const c=h.take(owner,id);g.p(owner).hand.push(c);return c;},field(owner,id,slot){const c=h.take(owner,id);g.p(owner).field[slot]=c;return c;}};
  s.setup(g,h);for(const p of g.players)p.gauge=p.deck.splice(-8);s.trigger?.(g);g.say('Practice: '+s.title+'.');return g;

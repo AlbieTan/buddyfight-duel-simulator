@@ -61,20 +61,38 @@
       "card": "EB01/0020EN",
       "status": "supported-regression-scenario",
       "scenario": "counter-muraku"
+    },
+    {
+      "card": "TD05/0013EN",
+      "status": "supported-regression-scenario",
+      "scenario": "start-checkpoints"
+    },
+    {
+      "card": "TD01/0003EN",
+      "status": "supported-regression-scenario",
+      "scenario": "auto-source-return"
+    },
+    {
+      "card": "BT05/0093EN",
+      "status": "supported-regression-scenario",
+      "scenario": "auto-target-return"
+    },
+    {
+      "card": "BT05/0027EN",
+      "status": "supported-regression-scenario",
+      "scenario": "auto-order"
     }
   ],
   "remainingLimitations": [
     {
-      "id": "fine-grained-start-and-auto-timing",
+      "id": "simultaneous-multi-card-casting",
       "status": "partial",
-      "description": "Ordinary phase priority and declaration exchanges are supported. Standing/drawing remain grouped, automatic effects use their existing event-specific handlers, and simultaneous multi-card exceptions are not added.",
+      "description": "Start-step and queued automatic-ability timing are implemented. Special permission to cast multiple cards at the same time is not implemented.",
       "examples": [
-        "Separate manual opportunities around each start-phase operation",
-        "General response declarations for every automatic trigger",
         "Several Dragoenergy cast at the same time"
       ],
-      "evidence": "counter-engine.js implements Main/Attack/Final priority and one response to supported declarations; Base.begin still groups standing and drawing.",
-      "nextStep": "Verify and add directed start-step, automatic-trigger and simultaneous-card timing cases independently. Do not add recursive Counter chains."
+      "evidence": "Each spell command declares one card. timing-engine.js groups one automatic ability’s instructions, not several separately cast cards.",
+      "nextStep": "Model simultaneous card declarations and their targets/costs as one permitted action; retain the official one-response rule."
     }
   ],
   "practiceRoute": "/#practice"

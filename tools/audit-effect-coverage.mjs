@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),{C}=require('../dist/cards.js'),Rules=require('../dist/deck-rules.js');
 const numbered=Object.values(C).filter(c=>c.number),manifest=require('./research/season-rule-coverage.json');
-const source=['engine.js','trial-engine.js','bt01-engine.js','season-engine.js','expansion-engine.js','expansion-specials.js','counter-engine.js'].map(f=>fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8')).join('\n');
+const source=['engine.js','trial-engine.js','bt01-engine.js','season-engine.js','expansion-engine.js','expansion-specials.js','counter-engine.js','timing-engine.js'].map(f=>fs.readFileSync(new URL('../dist/'+f,import.meta.url),'utf8')).join('\n');
 const ops=new Set(),missing=[],keys=new Set();
 function walk(value,c){if(!value||typeof value!=='object')return;if(value.op){ops.add(value.op);if(!source.includes("a.op==='"+value.op+"'")&&!source.includes("rule.op==='"+value.op+"'"))missing.push({card:c.number,op:value.op});}for(const v of Object.values(value))walk(v,c);}
 for(const c of numbered){Object.keys(c.rules||{}).forEach(k=>keys.add(k));walk(c.rules,c);}
@@ -16,7 +16,12 @@ const report={reviewedOn:'2026-12-12',scope:'Structural audit of the current ori
  {card:'TD07/0011EN',status:'supported-regression-scenario',scenario:'counter-speed-summon'},
  {card:'BT03/0027EN',status:'supported-regression-scenario',scenario:'counter-ragnarok'},
  {card:'EB01/0020EN',status:'supported-regression-scenario',scenario:'counter-muraku'}
- ],remainingLimitations:[{id:'fine-grained-start-and-auto-timing',status:'partial',description:'Ordinary phase priority and declaration exchanges are supported. Standing/drawing remain grouped, automatic effects use their existing event-specific handlers, and simultaneous multi-card exceptions are not added.',examples:['Separate manual opportunities around each start-phase operation','General response declarations for every automatic trigger','Several Dragoenergy cast at the same time'],evidence:'counter-engine.js implements Main/Attack/Final priority and one response to supported declarations; Base.begin still groups standing and drawing.',nextStep:'Verify and add directed start-step, automatic-trigger and simultaneous-card timing cases independently. Do not add recursive Counter chains.'}],practiceRoute:'/#practice'};
+,
+ {card:'TD05/0013EN',status:'supported-regression-scenario',scenario:'start-checkpoints'},
+ {card:'TD01/0003EN',status:'supported-regression-scenario',scenario:'auto-source-return'},
+ {card:'BT05/0093EN',status:'supported-regression-scenario',scenario:'auto-target-return'},
+ {card:'BT05/0027EN',status:'supported-regression-scenario',scenario:'auto-order'}
+ ],remainingLimitations:[{id:'simultaneous-multi-card-casting',status:'partial',description:'Start-step and queued automatic-ability timing are implemented. Special permission to cast multiple cards at the same time is not implemented.',examples:['Several Dragoenergy cast at the same time'],evidence:'Each spell command declares one card. timing-engine.js groups one automatic ability’s instructions, not several separately cast cards.',nextStep:'Model simultaneous card declarations and their targets/costs as one permitted action; retain the official one-response rule.'}],practiceRoute:'/#practice'};
 fs.writeFileSync(new URL('./research/engine-coverage-audit.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({counts:report.counts,missingActionHandlers:missing,unreferencedRuleKeys:report.unreferencedRuleKeys,remainingLimitations:report.remainingLimitations.map(x=>x.id)},null,2));
 if(missing.length||report.unreferencedRuleKeys.length)process.exitCode=1;
