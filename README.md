@@ -153,3 +153,9 @@ The December effect review is recorded in EFFECT-COVERAGE.md and tools/research/
 ### Dragoenergy declarations
 
 When multiple legal Dragoenergy cards are in hand during a battle, **Cast Dragoenergy** opens a picker. Choose the copies and a separate Armordragon target for each. All selected copies are spent as one declaration; an opposing spell-nullifying Counter nullifies one selected copy. This printed exception applies to Dragoenergy only. The hidden `/#practice` page includes **Dragoenergy: cast two together** and **Dragoenergy: nullify one copy**, with Undo and Restart. Local and generated multiplayer engines share the same rules; publication still requires deploying the updated website and Supabase function together.
+
+### Computer opponent
+
+The original-season CPU compares bounded simulations of legal spells, Counter abilities, calls and attacks instead of selecting the first available action. It weighs life, gauge, cards in hand, field value and remaining attackers. It can choose Dragoenergy quantities, reserve defensive cards, select removal targets, use link attacks, evolve Jackknife and prepare Cerberus’s Full Fire. It keeps center clear for a weapon when appropriate and can skip charging with ample gauge.
+
+Planning uses a separate state copy: opposing hand/deck identities and hidden souls are replaced before comparisons, the CPU’s deck is sorted rather than inspected in shuffled order, and simulation logs are discarded. Multiplayer never invokes this local CPU. Hidden practice lessons retain their existing directed opponent responses. This is a heuristic opponent with short lookahead, not an optimal solver; it assumes no unknown opposing Counter when comparing outcomes. Candidate and continuation limits keep decisions bounded.
