@@ -1,0 +1,49 @@
+/* Results and browser history inherit the flat Buddyfight palette. */
+.in-duel .duel-result.match-result{position:absolute;z-index:20;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(740px,calc(100% - 32px));max-height:calc(100dvh - 48px);overflow:auto;margin:0;padding:28px;background:#fff;color:#161616;border:1px solid #d5d5d5;border-radius:12px;text-align:left;box-shadow:none}
+.match-result h2{font:700 clamp(36px,5vw,56px)/1 Barlow,'Segoe UI',sans-serif;color:#161616;margin:0 0 8px;letter-spacing:-.025em}
+.match-result .result-meta{font-size:14px;color:#565b60;margin:0 0 24px}
+.result-matchup{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:0 0 22px}
+.result-deck{display:flex;align-items:center;gap:12px;min-width:0;text-align:left}
+.result-deck img{width:66px;height:92px;object-fit:contain;flex:none;border-radius:4px}
+.result-deck>div{min-width:0;display:grid;gap:4px}
+.result-deck span,.result-deck small{font:13px/1.4 'Segoe UI',sans-serif;color:#565b60}
+.result-deck strong{font:600 16px/1.3 'Segoe UI',sans-serif;overflow-wrap:anywhere}
+.match-result h3,.history-details h2{font:600 15px/1.4 'Segoe UI',sans-serif;margin:20px 0 8px}
+.result-recap{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.result-recap li{display:grid;grid-template-columns:55px minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid #e5e5e5;font-size:13px;line-height:1.5}
+.result-recap li>span{color:#565b60;font-size:12px;padding-top:1px}
+.result-recap li>p{margin:0;color:#161616;overflow-wrap:anywhere;white-space:normal}
+.result-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.match-result .result-save-note{font-size:12px;line-height:1.5;color:#565b60;margin:14px 0 0}
+.in-duel .game-layout:has(.match-result) .hand-dock,.in-duel .game-layout:has(.match-result) .recent-log,.in-duel .game-layout:has(.match-result) .arena-tools{display:none}
+.match-history-page{max-width:1060px;margin:0 auto;padding:36px 24px 64px;color:#161616}
+.history-heading{display:flex;align-items:start;justify-content:space-between;gap:20px;margin-bottom:28px}
+.history-heading h1{font:700 clamp(32px,4vw,48px)/1.05 Barlow,'Segoe UI',sans-serif;letter-spacing:-.025em;margin:0 0 10px}
+.history-heading p,.deck-records>p{color:#565b60;font-size:14px;line-height:1.5;margin:0}
+.history-heading>button{flex:none}
+.history-tools{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:20px;font-size:14px}
+.history-tools label{display:flex;align-items:center;gap:9px}
+.history-tools select{font:inherit;padding:9px 28px 9px 10px;background:#fff;border:1px solid #999;border-radius:5px;color:#161616}
+.history-tools>p{margin:0;flex:1;font-variant-numeric:tabular-nums}
+.history-tools>button{margin-left:auto}
+.history-notice,.history-clear-confirm{padding:16px;border:1px solid #d5d5d5;border-radius:8px;margin:0 0 20px;font-size:14px;line-height:1.5}
+.history-clear-confirm p{margin:0 0 12px}.history-clear-confirm button+button{margin-left:8px}
+.history-list{display:grid;gap:10px}
+.history-entry{border:1px solid #d5d5d5;border-radius:8px;background:#fff;overflow:clip}
+.history-entry summary{display:flex;align-items:center;gap:20px;padding:18px;cursor:pointer;list-style:none;min-height:78px}
+.history-entry summary::-webkit-details-marker{display:none}
+.history-entry summary:after{content:'';width:8px;height:8px;border-right:1.5px solid #161616;border-bottom:1.5px solid #161616;transform:rotate(45deg);flex:none;margin-left:4px}
+.history-entry[open] summary:after{transform:rotate(225deg)}
+.history-outcome{font-weight:700;min-width:45px;color:#161616}.history-outcome.outcome-win{color:#b61725}.history-outcome.outcome-draw{color:#00738f}
+.history-match{flex:1;min-width:0;display:grid;gap:5px;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+.history-match>span,.history-when{color:#565b60;font-size:13px}
+.history-when{display:grid;gap:5px;text-align:right;flex:none;font-variant-numeric:tabular-nums}
+.history-details{padding:8px 18px 20px}.history-details .result-matchup{margin:0 0 18px}
+.history-empty{padding:42px 0}.history-empty h2{font:700 28px/1.15 Barlow,'Segoe UI',sans-serif;margin:0 0 10px}.history-empty p{color:#565b60;font-size:15px;line-height:1.5;margin:0 0 20px}
+.deck-records{margin-top:36px}.deck-records h2{font:700 26px/1.1 Barlow,'Segoe UI',sans-serif;margin:0 0 8px}
+.deck-record-table{overflow-x:auto;margin-top:18px}.deck-record-table table{border-collapse:collapse;width:100%;font-size:14px}.deck-record-table th,.deck-record-table td{text-align:left;padding:12px 14px;border-bottom:1px solid #d5d5d5}.deck-record-table th:first-child{padding-left:0}.deck-record-table td{font-variant-numeric:tabular-nums}.deck-record-table thead th{font-weight:600;color:#565b60}
+.match-result button:active,.match-history-page button:active{transform:scale(.97)}
+.match-history-page :focus-visible,.match-result :focus-visible{outline:2px solid #00738f;outline-offset:4px}
+.match-history-page h1:focus,.match-result h2:focus{outline:none}
+@media(prefers-reduced-motion:no-preference){.match-result h2{animation:result-arrive 200ms cubic-bezier(.16,1,.3,1)}.history-entry{animation:result-arrive 180ms cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--row,0)*30ms)}@keyframes result-arrive{from{opacity:.35;translate:0 8px}to{opacity:1;translate:0 0}}}
+@media(max-width:600px){.in-duel .duel-result.match-result{padding:20px;width:calc(100% - 20px);max-height:calc(100dvh - 24px)}.result-matchup{gap:14px}.result-deck{align-items:start;gap:8px}.result-deck img{width:42px;height:59px}.result-deck strong{font-size:13px}.result-deck span,.result-deck small{font-size:11px}.match-result .result-meta{font-size:12px;margin-bottom:18px}.result-actions{gap:8px}.result-actions button{flex:1;font-size:13px;padding:10px}.match-history-page{padding:24px 16px 48px}.history-heading{flex-direction:column;margin-bottom:24px}.history-tools{gap:12px}.history-tools>p{font-size:13px;flex:auto}.history-entry summary{padding:14px;gap:12px;flex-wrap:wrap}.history-match{flex-basis:calc(100% - 90px)}.history-when{display:flex;justify-content:space-between;flex:1;text-align:left;order:1;padding-left:57px;font-size:11px}.history-entry summary:after{margin-left:auto}.history-details{padding:8px 14px 16px}.result-recap li{grid-template-columns:45px minmax(0,1fr);gap:8px;font-size:12px}}
