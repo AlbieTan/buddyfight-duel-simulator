@@ -1,0 +1,342 @@
+[
+  {
+    "no": "H-TD02/0001EN",
+    "name": "Hundred Demons General, Gokumengaiou",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0001EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Hundred Demons",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■【Act】 You may discard a 《Hundred Demons》 from your hand. If you do, destroy a size 2 or less monster on your opponent's field.",
+      "Flavor Text": "I am the Ruler of Perdition! Etch my name into your heart, and fall into the depths of Hades!",
+      "Illustrator": "マツモトミツアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0001EN"
+  },
+  {
+    "no": "H-TD02/0002EN",
+    "name": "Dark Dragon, Demochill",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0002EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon / Hundred Demons",
+      "Size": "2",
+      "Defense": "8000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "-",
+      "Flavor Text": "The only rule of the Hundred Demons is \"Complete obedience to Yamigedo\".",
+      "Illustrator": "saikoro"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0002EN"
+  },
+  {
+    "no": "H-TD02/0003EN",
+    "name": "Evil Dragon, Gataraoroch",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0003EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal / Hundred Demons",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]\n■ When this card enters the field, if there is another 《Hundred Demons》 on your field, destroy a size 2 or less monster on your opponent's field!",
+      "Flavor Text": "That breath corrodes all.",
+      "Illustrator": "Gia"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0003EN"
+  },
+  {
+    "no": "H-TD02/0004EN",
+    "name": "Poisonous Water Dragon, Zazamera",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0004EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Hundred Demons",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■\"Thunder Mine\" When a size 2 monster enters your opponent's field, deal 1 damage to your opponent! This ability only activates once per turn.",
+      "Flavor Text": "Intoxicated by poison, just like that.",
+      "Illustrator": "イシバシヨウスケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0004EN"
+  },
+  {
+    "no": "H-TD02/0005EN",
+    "name": "Thunder Summoner, Reiki",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0005EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard / Hundred Demons",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■\"Thunder Mine\" When a size 3 monster enters your opponent's field, deal 1 damage to your opponent! This ability only activates once per turn",
+      "Flavor Text": "The Magic World, is one where even the weather can be manipulated at will.",
+      "Illustrator": "KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0005EN"
+  },
+  {
+    "no": "H-TD02/0006EN",
+    "name": "Corpse Spirit, Draogul",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0006EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal / Hundred Demons",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "-",
+      "Flavor Text": "They are those that have succumbed to evil ambitions, and betrayed their origin Worlds.",
+      "Illustrator": "種田和宏"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0006EN"
+  },
+  {
+    "no": "H-TD02/0007EN",
+    "name": "Living Mad Gazer",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0007EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Hundred Demons",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "-",
+      "Flavor Text": "All evil, are naturally drawn to Yamigedo.",
+      "Illustrator": "汐山このむ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0007EN"
+  },
+  {
+    "no": "H-TD02/0008EN",
+    "name": "Ogre Size Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0008EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Hundred Demons",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■\"Thunder Mine\" When a size 1 monster enters your opponent's field, deal 1 damage to your opponent! This ability only activates once per turn",
+      "Flavor Text": "To attain their wishes, they passed through the gate and became the Hundred Demons.",
+      "Illustrator": "イシバシヨウスケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0008EN"
+  },
+  {
+    "no": "H-TD02/0009EN",
+    "name": "Hundred Demons Sorcery, Tennomimakari",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0009EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Fire Power / Recovery / Hundred Demons",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Deal 1 damage to your opponent, and you gain 1 life!",
+      "Flavor Text": "Do you want to try being crushed?",
+      "Illustrator": "種田和宏"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0009EN"
+  },
+  {
+    "no": "H-TD02/0010EN",
+    "name": "Hundred Demons Sorcery, Ryubokushihai",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0010EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon / Hundred Demons",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 1 gauge]\n■[Counter]Destroy a size 1 or less monster on your opponent's field, and you gain 1 life.",
+      "Flavor Text": "Even after devouring countless worlds, its hunger persists,",
+      "Illustrator": "イシバシヨウスケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0010EN"
+  },
+  {
+    "no": "H-TD02/0011EN",
+    "name": "Hundred Demons' Tome of Judgement",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0011EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Demon Way / Draw / Hundred Demons",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have 5 life or less.\n■ Discard your entire hand, then draw ｔhree cards! You may only cast \"Hundred Demons' Tome of Judgement\" once per turn. (You can cast this card even if you do not have any cards in hand!)",
+      "Flavor Text": "Remember everything? Don't ask for the impossible.",
+      "Illustrator": "長崎祐子"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0011EN"
+  },
+  {
+    "no": "H-TD02/0012EN",
+    "name": "Starved Yamigedo",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0012EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Charge / Hundred Demons",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ [Set](This card remains on the field.)\n■ When a monster on your field is destroyed, put the top card of your deck into your gauge.\n■ You may only [Set] one \"Starved Yamigedo\" on your field.",
+      "Flavor Text": "They had been lurking underground, awaiting for the time to come.",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0012EN"
+  },
+  {
+    "no": "H-TD02/0013EN",
+    "name": "Hundred Demons Sorcery, Yamitagae",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0013EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Defense / Hundred Demons",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card during an attack on your opponent's turn, and if you have a 《Hundred Demons》 on your field.\n■[Counter]Nullify the attack.",
+      "Flavor Text": "There exists a word called \"Reckless\" right?  If you just go straight on, you won't be able to attain anything.",
+      "Illustrator": "チェロキー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0013EN"
+  },
+  {
+    "no": "H-TD02/0014EN",
+    "name": "Hungry Claw, Raiga",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0014EN",
+      "Card Type": "Item",
+      "World": "Darkness Dragon World",
+      "Attribute": "Weapon / Hundred Demons",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "1",
+      "Power": "7000",
+      "Ability/Effect": "■[Equip Cost][Pay 1 gauge]",
+      "Flavor Text": "Raiga --  The tooth of a beast led by hunger.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0014EN"
+  },
+  {
+    "no": "H-TD02/0015EN",
+    "name": "Fiendish Blade, Urahonekui",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0015EN",
+      "Card Type": "Item",
+      "World": "Katana World",
+      "Attribute": "Weapon / Hundred Demons",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "■[Equip Cost][Pay 1 gauge & Pay 1 life]\n■ This card can attack even if there is a monster in your center.",
+      "Flavor Text": "Receiving the power from Yamigedo, a famous sword tainted with darkness.",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0015EN"
+  },
+  {
+    "no": "H-TD02/0016EN",
+    "name": "\"Beast Mode\", Hungry Claw War!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0016EN",
+      "Card Type": "Impact",
+      "World": "Darkness Dragon World",
+      "Attribute": "Hundred Demons",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you do not have a monster in the center, and you have a 《Weapon》 equipped.\n■[Cast Cost][Pay 3 gauge]\n■ Deal 3 damage to your opponent!",
+      "Flavor Text": "A slash by the almighty Ikazuchi! Be honored!",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0016EN"
+  },
+  {
+    "no": "H-TD02/0017EN",
+    "name": "Parade of Hundred Demons",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD02/0017EN",
+      "Card Type": "Flag",
+      "World": "-",
+      "Attribute": "-",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use cards with \"Hundred Demons\" in its attribute and ＜Generic＞ cards.",
+      "Flavor Text": "-",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_02_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD02/0017EN"
+  }
+]

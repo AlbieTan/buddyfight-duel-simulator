@@ -1,8 +1,8 @@
 /* The table distinguishes committing an action, choosing a target and advancing a phase. */
 'use strict';
 const areaName=slot=>['Left','Center','Right','Item'][slot]||'Set card';
-function abilitySource(slot,owner=0){const p=game.p(owner);return slot>=1000?p.hand.find(c=>c.uid===slot-1000):slot<3?p.field[slot]:slot===3?p.item:p.sets?.[slot-4];}
-function abilityLocation(slot){return slot>=1000?'In hand':slot<3?areaName(slot)+' monster area':slot===3?'Equipped item':'Set spell';}
+function abilitySource(slot,owner=0){const p=game.p(owner);return slot>=30000?p.drop.find(c=>c.uid===slot-30000):slot>=1000?p.hand.find(c=>c.uid===slot-1000):slot<3?p.field[slot]:slot===3?p.item:p.sets?.[slot-4];}
+function abilityLocation(slot){return slot>=30000?'In drop zone':slot>=1000?'In hand':slot<3?areaName(slot)+' monster area':slot===3||C[game.p(0).sets?.[slot-4]?.id]?.type==='Item'?'Equipped item':'Set spell';}
 const inheritedAbilityMenu=abilityMenu;
 abilityMenu=function(){
  inheritedAbilityMenu();

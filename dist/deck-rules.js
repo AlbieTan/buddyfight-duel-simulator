@@ -8,7 +8,9 @@ const canonical=new Map();
 for(const c of catalogue){const key=nameKey(c.name)+'|'+c.world;if(!canonical.has(key))canonical.set(key,c.id);}
 const canonicalId=id=>C[id]?.number?canonical.get(nameKey(C[id].name)+'|'+C[id].world):null;
 const flags=[...new Map(catalogue.filter(c=>c.type==='Flag').map(c=>[c.world,canonicalId(c.id)])).values()];
-const compatible=(id,flag)=>!!C[id]&&!!C[flag]&&(C[id].world===C[flag].world||C[id].world==='Generic');
+const nativeCompatible=(id,flag)=>!!C[id]&&!!C[flag]&&(C[id].world==='Generic'||(C[flag].rules?.deckPermission==='dragon'?/dragon/i.test(C[id].attribute||''):C[flag].rules?.deckPermission==='hundred'?C[id].attribute?.includes('Hundred Demons'):C[id].world===C[flag].world));
+const compatible=(id,flag)=>nativeCompatible(id,flag)||!!C[flag]&&!!C[id]?.rules?.omniLord;
+const initialSetup=flag=>({life:C[flag]?.rules?.initialLife||10,hand:C[flag]?.rules?.initialHand||6,gauge:2});
 function validate(input){
  const errors=[],counts=new Map(),names=new Map();let total=0;
  const name=typeof input?.name==='string'?input.name.trim():'';
@@ -28,6 +30,7 @@ function validate(input){
  }
  if(total<50)errors.push('Add '+(50-total)+' more '+(50-total===1?'card':'cards')+' to reach the 50-card minimum.');
  for(const [key,n]of names)if(n>4)errors.push('Use at most four copies of '+catalogue.find(c=>nameKey(c.name)===key).name+', across all printings.');
+ for(const [id,n]of counts)if(C[id].rules?.omniLord&&C[id].world!==C[flag]?.world&&n>1)errors.push('Use at most one copy of '+C[id].name+' with a flag of a different world.');
  const myBuddy=names.get(nameKey('My Buddy!'))||0,buddies=buddy?(names.get(nameKey(C[buddy].name))||0):0;
  if(myBuddy>1)errors.push('You may include only one My Buddy! in the draw deck.');
  if(myBuddy&&buddies>=4)errors.push('My Buddy! requires fewer than four copies of your buddy in the draw deck.');
@@ -36,6 +39,6 @@ function validate(input){
  return {valid:!errors.length,errors:[...new Set(errors)],total,definition};
 }
 function resolve(input){if(typeof input==='string'){if(!Object.hasOwn(DECKS,input))throw Error('Choose an available deck.');return DECKS[input];}const result=validate(input);if(!result.valid)throw Error(result.errors.join(' '));return result.definition;}
-const api={validate,resolve,canonicalId,compatible,flags,nameKey,catalogue:[...canonical.values()].map(id=>C[id])};
+const api={validate,resolve,canonicalId,compatible,nativeCompatible,initialSetup,flags,nameKey,catalogue:[...canonical.values()].map(id=>C[id])};
 if(typeof module!=='undefined')module.exports=api;root.BuddyDecks=api;
 })(typeof window!=='undefined'?window:globalThis);

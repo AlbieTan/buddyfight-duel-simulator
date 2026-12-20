@@ -6,7 +6,7 @@ const {Duel:Base}=node?require('./timing-engine.js'):root.BuddyDuel;
 const {C}=node?require('./cards.js'):root.BuddyCards;
 class Duel extends Base {
  static restore(data){const g=super.restore(data);Object.setPrototypeOf(g,Duel.prototype);return g;}
- isDragoenergy(c){return C[c?.id]?.name==='Dragoenergy'&&C[c.id].effect==='energy';}
+ isDragoenergy(c){return C[c?.id]?.name==='Dragoenergy'&&this.cardDefinition(c).effect==='energy';}
  isSpellNullifier(c){return C[c?.id]?.effect==='abra'||!!this.rule(c).cancelSpell;}
  batchRole(battle,owner){return owner===(battle.actor??1-(battle.defender??battle.owner))?'attacker':'defender';}
  batchUsage(b){return {attacker:!!(b.attackerCounterUsed||b.attackerWindow&&b.counterUsed),defender:!!(b.attackerWindow?b.defenderCounterUsed:b.counterUsed)};}
@@ -83,19 +83,19 @@ class Duel extends Base {
    p.drop.push(c);
    const target=this.p(t.owner).field[t.slot],b=group.battle,defender=b.defender??(b.attackerWindow?1-b.owner:b.owner);
    const inBattle=t.owner===defender?(b.target===t.slot||b.multiTargets?.includes(t.slot)):b.slots.includes(t.slot);
-   if(group.battleEnded||target?.uid!==t.uid||!inBattle||!C[target.id].attribute?.includes('Armordragon'))continue;
+   if(group.battleEnded||target?.uid!==t.uid||!inBattle||!this.cardDefinition(target).attribute?.includes('Armordragon'))continue;
    target.battlePower=(target.battlePower||0)+3000;target.turnDefense=(target.turnDefense||0)+3000;target.counterattack=true;
-   this.say(C[c.id].name+' gave '+C[target.id].name+' +3000 power and defense for this battle.');
+   this.say(this.cardDefinition(c).name+' gave '+this.cardDefinition(target).name+' +3000 power and defense for this battle.');
   }
  }
  finishDragoenergy(group){
   this.pending=null;this.resolveDragoenergy(group);
   const b=group.battle,actor=b.actor??1-(b.defender??b.owner),defender=b.defender??1-actor;
-  b.slots=b.slots.filter(s=>s===3?this.p(actor).item:this.p(actor).field[s]);
+  b.slots=b.slots.filter(s=>this.fieldCard(this.p(actor),s));
   if(!b.slots.length||b.target!=='fighter'&&!this.p(defender).field[b.target])group.battleEnded=true;
   if(group.battleEnded){b.nullified=true;super.finishBattle(b);this.pump();return;}
   b.attackerCounterUsed=group.used.attacker;b.defenderCounterUsed=group.used.defender;
-  b.power=b.slots.reduce((n,s)=>{const c=s===3?this.p(actor).item:this.p(actor).field[s];return n+(c?this.stats(c,actor,s).power:0);},0);
+  b.power=b.slots.reduce((n,s)=>{const c=this.fieldCard(this.p(actor),s);return n+(c?this.stats(c,actor,s).power:0);},0);
   if(b.attackerWindow||group.used.attacker){b.attackerWindow=true;b.owner=actor;b.counterUsed=group.used.attacker;}
   else{b.owner=defender;b.counterUsed=group.used.defender;}
   this.pending=b;this.check();this.pump();
@@ -105,7 +105,7 @@ class Duel extends Base {
   const a=this.pending;if(!a?.batch)return super.ability(slot,kind,choice);
   const entry=this.boosterAbilities(a.owner).find(x=>x.slot===slot&&x.kind===kind);this.require(entry,'Choose a legal response ability.');
   this.require(!entry.options.length||entry.options.some(o=>o.key===choice),'Choose a listed ability target or cost.');
-  const source=slot>=1000?this.p(a.owner).hand.find(c=>c.uid===slot-1000):slot<3?this.p(a.owner).field[slot]:slot===3?this.p(a.owner).item:this.p(a.owner).sets[slot-4];
+  const source=slot>=30000?this.p(a.owner).drop.find(c=>c.uid===slot-30000):slot>=1000?this.p(a.owner).hand.find(c=>c.uid===slot-1000):slot<3?this.p(a.owner).field[slot]:slot===3?this.p(a.owner).item:this.p(a.owner).sets[slot-4];
   const act=/^exp\d+$/.test(kind)?this.rule(source).acts?.[Number(kind.slice(3))]:null;
   if(act?.cancelSpell&&a.batch.records.length>1&&!a.batchCancelChosen){
    this.pending={type:'choice',owner:a.owner,effect:'bt01:batchNullify',title:'Choose one Dragoenergy to nullify',options:a.batch.records.map((r,i)=>({key:'spell:'+r.c.uid,id:r.c.id,label:'Dragoenergy '+(i+1)+' → '+C[r.target.id].name})),batchWindow:a,batchAction:{slot,kind,choice}};return;

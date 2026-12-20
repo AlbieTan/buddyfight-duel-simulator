@@ -1,0 +1,341 @@
+[
+  {
+    "no": "H-SD02/0001EN",
+    "name": "Adventure Continent, Gunvellz",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0001EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine",
+      "Size": "3",
+      "Defense": "8000",
+      "Critical": "2",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge] \n[Double Attack] (Once per turn, this card may [stand] after it attacks.)",
+      "Flavor Text": "Now, it's the start of an adventure!",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0001EN"
+  },
+  {
+    "no": "H-SD02/0002EN",
+    "name": "Rescue Dragon, Crossbuster",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0002EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "-",
+      "Flavor Text": "We do not only protect the Hero World, but all worlds.",
+      "Illustrator": "DaisukeIzuka"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0002EN"
+  },
+  {
+    "no": "H-SD02/0003EN",
+    "name": "Eco-Ｈero, Solarpanelman",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0003EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Light",
+      "Size": "2",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■“Solar Charge” The [Cast Cost] of each of your  spells is reduced by 1 gauge.\n■ When you cast a spell during a battle on your opponent's turn, choose a 《Superhero》 on your field, and for this battle, give it power+1000 and defense +1000! You may only use this ability once per turn.",
+      "Flavor Text": "",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0003EN"
+  },
+  {
+    "no": "H-SD02/0004EN",
+    "name": "Heavy Trooper, Iron Saver",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0004EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Everyone, follow me!",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0004EN"
+  },
+  {
+    "no": "H-SD02/0005EN",
+    "name": "Radio Controlled Machine, Maxstorm",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0005EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "4000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]",
+      "Flavor Text": "Radio Controlled engine, max power!",
+      "Illustrator": "汐山このむ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0005EN"
+  },
+  {
+    "no": "H-SD02/0006EN",
+    "name": "Stray Warrior, Vier",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0006EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Quartet Five",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "[Transform][Pay 1 gauge](If you do, equip this card from your hand or monster space, and this card is treated as an item instead of a monster.)",
+      "Flavor Text": "Did you misunderstand? I only follow those that win.",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0006EN"
+  },
+  {
+    "no": "H-SD02/0007EN",
+    "name": "Cyber Police, Hyper Rescue",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0007EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine",
+      "Size": "1",
+      "Defense": "6000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "We will definitely make it. We will make it!",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0007EN"
+  },
+  {
+    "no": "H-SD02/0008EN",
+    "name": "Draw Away the Lackeys!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0008EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Destroy a size 2 or less monster on the left or right of your opponent's field.",
+      "Flavor Text": "Defeat the boss after taking out the lackeys. You would expect that.",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0008EN"
+  },
+  {
+    "no": "H-SD02/0009EN",
+    "name": "There, I See It!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0009EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 1 gauge]\n■[Counter] Destroy a size 1 or less monster on your opponent's field!",
+      "Flavor Text": "Advice!\nCast this during your opponent's attack phase, right before his or her monsters attack!",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0009EN"
+  },
+  {
+    "no": "H-SD02/0010EN",
+    "name": "Justice Will Prevail!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0010EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter] Choose one of your 《Superhero》 in battle, and for this battle, give it power+3000, defense+3000, and [Counterattack]. \n([Counterattack]: If this card is still on the field after an attack, choose a monster that attacked with defense less than or equal to this card's power, and destroy it.)",
+      "Flavor Text": "Evil will never triumph for as long as I live!",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0010EN"
+  },
+  {
+    "no": "H-SD02/0011EN",
+    "name": "It's About Time I Got Serious!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0011EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Draw",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have 6 life or less.\n■[Cast Cost][Pay 1 gauge] \n■ Draw two cards. You may only cast \"It's About Time I Got Serious!!\" once per turn.",
+      "Flavor Text": "It's not the end, the battle only begins now!",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0011EN"
+  },
+  {
+    "no": "H-SD02/0012EN",
+    "name": "I've Seen Through Your Moves!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0012EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card during an attack on your opponent's turn and if you do not have a monster in the center.\n■ [Counter]Nullify the attack.",
+      "Flavor Text": "Wake up! Sieben! You have been deceived!",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0012EN"
+  },
+  {
+    "no": "H-SD02/0013EN",
+    "name": "Launch! Buddy Police",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0013EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Recovery / Charge",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Put the top card of your deck into your gauge, and you gain 1 life.",
+      "Flavor Text": "Earth has been constantly in conflict due to its diversity....... But that diversity will one day be the key to saving the world. I truly believe so.",
+      "Illustrator": "夕霧"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0013EN"
+  },
+  {
+    "no": "H-SD02/0014EN",
+    "name": "I'm Still Alive!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0014EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Recovery",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card when your life would become 0.\n■[Cast Cost][Pay 3 gauge]\n■[Counter] For this turn, the next time your life would become 0, your life becomes 1 instead. You may only cast \"I'm Still Alive!\" once per game.",
+      "Flavor Text": "As long as there is evil, justice will never die!",
+      "Illustrator": "北乃友利"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0014EN"
+  },
+  {
+    "no": "H-SD02/0015EN",
+    "name": "Army Rifle, Line Thunder",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0015EN",
+      "Card Type": "Item",
+      "World": "Hero World",
+      "Attribute": "Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■【Aｃｔ】 Pay 2 gauge. If you do, put this card into your drop zone and destroy an item on your opponent's field!",
+      "Flavor Text": "There is no need to align perfectly. Just blast away.",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0015EN"
+  },
+  {
+    "no": "H-SD02/0016EN",
+    "name": "Equation of Victory, Winning Formula!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0016EN",
+      "Card Type": "Impact",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if your opponent has 3 life or less, you have a 《Superhero》 monster on your field, and your opponent has no monsters on his or her field.\n■[Cast Cost][Pay 2 gauge] \n■ Deal 3 damage to your opponent!!",
+      "Flavor Text": "",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0016EN"
+  },
+  {
+    "no": "H-SD02/0017EN",
+    "name": "Hero World",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD02/0017EN",
+      "Card Type": "Flag",
+      "World": "Hero World",
+      "Attribute": "-",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use ＜Hero World＞ and ＜Generic＞ cards.",
+      "Flavor Text": "-"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_02_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD02/0017EN"
+  }
+]

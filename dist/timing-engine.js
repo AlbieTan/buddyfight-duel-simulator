@@ -117,7 +117,7 @@ class Duel extends Base {
  }
  deferTrialEntry(c,slot){
   if(this.resolvingTrialEntry)return false;
-  const owner=this.active,e=C[c.id].effect;
+  const owner=this.active,e=this.cardDefinition(c).effect;
   if(['dance','letsplay','noble','linzo','entryDestroy','malice','wrestler'].includes(e))this.enqueueAutomatic(owner,{kind:'trialEntry',slot,triggerSource:c});
   this.queue??=[];this.queue.push({kind:'enter',owner,slot});return true;
  }
@@ -131,7 +131,7 @@ class Duel extends Base {
   if(action==='cp01:entry'){
    const source=this.automaticSource(owner,data.uid);
    if(C[source?.id]?.effect==='inferno')this.enqueueAutomatic(owner,{kind:'legacyJob',job:{kind:'booster',owner,action,...data,skipMarch:true},triggerSource:source});
-   if(data.slot!==1&&C[source?.id]?.attribute?.includes('Armordragon'))for(const set of this.p(owner).sets)if(C[set.id].effect==='burningMarch'&&!this.p(owner).used.includes('march:'+set.uid)&&this.p(owner).gauge.length)this.enqueueAutomatic(owner,{kind:'legacyJob',job:{kind:'booster',owner,action:'cp01:march',setUid:set.uid},triggerSource:set});
+   if(data.slot!==1&&C[source?.id]?.attribute?.includes('Armordragon'))for(const set of this.p(owner).sets)if(this.cardDefinition(set).effect==='burningMarch'&&!this.p(owner).used.includes('march:'+set.uid)&&this.p(owner).gauge.length)this.enqueueAutomatic(owner,{kind:'legacyJob',job:{kind:'booster',owner,action:'cp01:march',setUid:set.uid},triggerSource:set});
    this.pump();return;
   }
   if(['entry','cp01:entry','glassart','cp01:march','cp01:hammurabi'].includes(action)){
@@ -147,12 +147,12 @@ class Duel extends Base {
   this.autoFrame={job,stage:'preparing',heldPending:this.pending,heldQueue:this.queue};this.pending=null;this.queue=[];
   const e=C[job.triggerSource?.id]?.effect;
   if(job.kind==='legacyJob'&&job.job.action==='entry'&&e==='asmodai'){
-   const options=this.p(job.owner).hand.map(c=>({key:String(c.uid),id:c.id,label:'Discard '+C[c.id].name}));
+   const options=this.p(job.owner).hand.map(c=>({key:String(c.uid),id:c.id,label:'Discard '+this.cardDefinition(c).name}));
    if(options.length&&this.allFieldTargets().some(t=>t.slot<3)){
     this.pending={type:'choice',effect:'bt01:timingDiscard',owner:job.owner,title:this.automaticTitle(job)+' — choose the discard',options:[{key:'skip',label:'Do not use this ability'},...options]};return;
    }
   }
-  if(job.kind==='legacyJob'&&(job.job.action==='cp01:hammurabi'||job.job.action==='cp01:entry'&&e==='inferno'&&job.triggerSource.souls.some(c=>C[c.id].attribute?.includes('Armordragon')))){
+  if(job.kind==='legacyJob'&&(job.job.action==='cp01:hammurabi'||job.job.action==='cp01:entry'&&e==='inferno'&&job.triggerSource.souls.some(c=>this.cardDefinition(c).attribute?.includes('Armordragon')))){
    const options=this.allFieldTargets().filter(t=>t.owner!==job.owner&&t.slot<3);
    if(options.length){job.directDestroy=true;this.pending={type:'choice',effect:'bt01:timingTarget',owner:job.owner,title:this.automaticTitle(job)+' — choose a target',options};return;}
   }

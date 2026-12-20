@@ -23,3 +23,6 @@ tools/research/eb01/
 tools/research/eb02/
 tools/research/pp01/
 tools/research/*search*.html
+
+# Reproducible Hundred publisher HTML cache.
+tools/research/hundred/

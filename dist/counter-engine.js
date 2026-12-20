@@ -86,7 +86,7 @@ class Duel extends Base {
   const c=slot<3?p.field[slot]:p.sets[slot-4];
   if(kind==='auraBoost')p.life--;
   const ctx={owner,uid:c.uid,slot,kind,battle:a?.type==='attack'?a:null};
-  if(!a||a.idle){this.pending=null;if(this.offerCounter({type:'counterWindow',owner:1-owner,legacyAbility:ctx,title:C[c.id].name+' · '+(kind==='auraBoost'?'Aura Boost':'Dragon’s Seal')}))return;}
+  if(!a||a.idle){this.pending=null;if(this.offerCounter({type:'counterWindow',owner:1-owner,legacyAbility:ctx,title:this.cardDefinition(c).name+' · '+(kind==='auraBoost'?'Aura Boost':'Dragon’s Seal')}))return;}
   if(a&&!a.idle)a.counterUsed=true;
   this.pending=ctx.battle;this.declaredEffect=true;this.resolveLegacyAbility(ctx);
  }
@@ -94,8 +94,8 @@ class Duel extends Base {
   const {owner,uid,slot,kind,battle}=ctx,p=this.p(owner),c=slot<3?p.field[slot]:p.sets.find(x=>x.uid===uid);
   if(c?.uid!==uid)return;
   if(kind==='auraBoost'){c.boostPower=(c.boostPower||0)+3000;return;}
-  this.say('Dragon’s Seal revealed: '+c.souls.map(x=>C[x.id].name).join(', ')+'.');
-  const options=[{key:'skip',label:'Call no monster'},...c.souls.filter(x=>C[x.id].type==='Monster'&&C[x.id].attribute?.includes('Armordragon')&&p.gauge.length>=C[x.id].cost).flatMap(x=>[0,1,2].map(slot=>({key:x.uid+','+slot,id:x.id,label:'Call '+C[x.id].name+' to '+['left','center','right'][slot]})))];
+  this.say('Dragon’s Seal revealed: '+c.souls.map(x=>this.cardDefinition(x).name).join(', ')+'.');
+  const options=[{key:'skip',label:'Call no monster'},...c.souls.filter(x=>this.cardDefinition(x).type==='Monster'&&this.cardDefinition(x).attribute?.includes('Armordragon')&&p.gauge.length>=this.cardDefinition(x).cost).flatMap(x=>[0,1,2].map(slot=>({key:x.uid+','+slot,id:x.id,label:'Call '+this.cardDefinition(x).name+' to '+['left','center','right'][slot]})))];
   this.offer(owner,'Dragon’s Seal: choose a revealed monster','sealCall',options,{setUid:uid,battle});
  }
  boosterJob(j){

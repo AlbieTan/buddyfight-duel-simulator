@@ -4,11 +4,14 @@
 const rules=typeof module!=='undefined'?require('./deck-rules.js'):root.BuddyDecks;
 const {C}=typeof module!=='undefined'?require('./cards.js'):root.BuddyCards;
 const MAX_IMPORT_BYTES=256*1024,format='buddyfight-deck';
-const effects=[['All','Any effect'],['counter','Counter'],['move','Move'],['double','Double Attack'],['penetrate','Penetrate'],['soulguard','Soulguard'],['set','Set spell'],['draw','Draw (card text)'],['destroy','Destroy (card text)'],['life','Gain life (card text)']];
+const effects=[['All','Any effect'],['counter','Counter'],['crossnize','Crossnize'],['thunderMine','Thunder Mine'],['omniLord','Omni Lord'],['move','Move'],['double','Double Attack'],['penetrate','Penetrate'],['soulguard','Soulguard'],['set','Set spell'],['draw','Draw (card text)'],['destroy','Destroy (card text)'],['life','Gain life (card text)']];
 const printings=new Map();
 for(const c of Object.values(C)){if(!c.number)continue;const id=rules.canonicalId(c.id);if(!printings.has(id))printings.set(id,[]);printings.get(id).push(c);}
 function effectMatches(c,effect){const t=c.text||'';switch(effect){
  case 'counter':return !!c.counter||/\[Counter\]|【Counter】/i.test(t);
+ case 'crossnize':return !!c.rules?.crossnize||/Crossnize/i.test(t);
+ case 'thunderMine':return !!c.rules?.thunderMine||/Thunder Mine/i.test(t);
+ case 'omniLord':return !!c.rules?.omniLord||/Omni Lord/i.test(t);
  case 'move':return !!c.move||/\bMove\b/i.test(t);
  case 'double':return !!c.double||/Double Attack/i.test(t);
  case 'penetrate':return !!c.penetrate||/Penetrate/i.test(t);

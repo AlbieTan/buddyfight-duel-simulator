@@ -1,0 +1,341 @@
+[
+  {
+    "no": "H-SD01/0001EN",
+    "name": "First Crimson Chieftain, Greatest General",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0001EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "3",
+      "Defense": "4000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge & Put two cards with \"Crimson\" in its card name from your drop zone into this card's soul]\n[Penetrate](If this card attacks and destroys your opponent's monster in the center, this card deals damage equal to its critical to your opponent.)  [Soulguard](If this card would leave the field, you may discard one soul to prevent it)",
+      "Flavor Text": "He is a great dragon that moulded the history of the Red Arena.",
+      "Illustrator": "KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0001EN"
+  },
+  {
+    "no": "H-SD01/0002EN",
+    "name": "Crimson Battler, Extreme Blow Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0002EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Believe in your own fists. That thought will turn into strength.",
+      "Illustrator": "douzen"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0002EN"
+  },
+  {
+    "no": "H-SD01/0003EN",
+    "name": "Crimson Battler, Boosted Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0003EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■ If you have a card equipped with \"Fist\" in its card name, this card gets [Move]. （[Move]: At the beginning of each player's attack phase, if this card is on the field, you may move this card to an open monster area.)",
+      "Flavor Text": "Leave it to me!!",
+      "Illustrator": "茶壱"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0003EN"
+  },
+  {
+    "no": "H-SD01/0004EN",
+    "name": "Crimson Battler, Grand Kick Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0004EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "3",
+      "Power": "3000",
+      "Ability/Effect": "■ If you have an item equipped, this card gets power+3000 and defense+3000!",
+      "Flavor Text": "The range of kicking moves are wide and difficult to handle. But that will be different with you as a support.",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0004EN"
+  },
+  {
+    "no": "H-SD01/0005EN",
+    "name": "Crimson Battler, Spin Nail Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0005EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■ This card cannot be called to the center.",
+      "Flavor Text": "Slashing, stabbing and parrying-- the multiple uses of the drill.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0005EN"
+  },
+  {
+    "no": "H-SD01/0006EN",
+    "name": "Crimson Battler, Hammer Bowl Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0006EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "-",
+      "Flavor Text": "With the strength to wield it, even a lump of metal can become an elegant wearpon.",
+      "Illustrator": "夕霧"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0006EN"
+  },
+  {
+    "no": "H-SD01/0007EN",
+    "name": "Crimson Battler, Starting Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0007EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Even the champion, was a challenger once.",
+      "Illustrator": "イトウヨウイチ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0007EN"
+  },
+  {
+    "no": "H-SD01/0008EN",
+    "name": "Crimson Battler, Maintenance Kid",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0008EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■ When this card enters the field, if you have another card on your field with \"Crimson\" in its card name, you gain 1 life!!",
+      "Flavor Text": "I'm fixing it now, so wait for a bit!",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0008EN"
+  },
+  {
+    "no": "H-SD01/0009EN",
+    "name": "Dragonic Gate Breaker",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0009EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 1 gauge]\n■ Destroy your opponent's monster in the center.",
+      "Flavor Text": "Gate Breaker -- A weapon originally used to destroy the gates of cities.",
+      "Illustrator": "夕霧"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0009EN"
+  },
+  {
+    "no": "H-SD01/0010EN",
+    "name": "Dragonic Directive",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0010EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Draw",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have 4 life or less.\n■ If you have two or less cards in your hand, draw cards until you have three cards. You may only cast \"Dragonic Directive\" once per turn.",
+      "Flavor Text": "Being driven into a corner, my options dwindled and I realized for the first time,  how sheltered I had been.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0010EN"
+  },
+  {
+    "no": "H-SD01/0011EN",
+    "name": "Primeval Dragon Shield",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0011EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you are being attacked.\n■[Counter] Nullify the attack, and if your life is 1, draw a card.",
+      "Flavor Text": "The Primeval Dragon Shield are thoughts. Drawing in a chance to win in the amid danger.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0011EN"
+  },
+  {
+    "no": "H-SD01/0012EN",
+    "name": "Dragonic Aura",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0012EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Charge / Recovery",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have a 《Weapon》 equipped.\n■ Put two cards from the top of your deck into your gauge, and you gain 1 life.",
+      "Flavor Text": "Heating up and burning up! The fighting spirit within me!",
+      "Illustrator": "久坂宗次"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0012EN"
+  },
+  {
+    "no": "H-SD01/0013EN",
+    "name": "Green Dragon Shield",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0013EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Green Dragon / Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card during an attack on your opponent's turn and if you do not have a monster in the center. \n■[Counter] Nullify the attack and you gain 1 life.",
+      "Flavor Text": "The history of the dragon world is incredibly rich. If read out, it may take around ten years… or so.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0013EN"
+  },
+  {
+    "no": "H-SD01/0014EN",
+    "name": "Assail Sword, Dragoraptor",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0014EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "3",
+      "Power": "4000",
+      "Ability/Effect": "■[Equip Cost][Pay 2 gauge]",
+      "Flavor Text": "Raptor… \"carnage\"",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0014EN"
+  },
+  {
+    "no": "H-SD01/0015EN",
+    "name": "Battle Spirit Fist, Dragosoul",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0015EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Soul… \"spirit\"",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0015EN"
+  },
+  {
+    "no": "H-SD01/0016EN",
+    "name": "Crimson Soul Grenade!!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0016EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if your opponent has 4 life or less, you have a 《Weapon》 equipped, and you do not have a monster in the center.\n■[Cast Cost][Pay 4 gauge]\n■ Deal 4 damage to your opponent!",
+      "Flavor Text": "This fist, will decide it!",
+      "Illustrator": "北乃友利"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0016EN"
+  },
+  {
+    "no": "H-SD01/0017EN",
+    "name": "Dragon World",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-SD01/0017EN",
+      "Card Type": "Flag",
+      "World": "Dragon World",
+      "Attribute": "-",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use ＜Dragon World＞ and ＜Generic＞ cards.",
+      "Flavor Text": "-"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hsd_01_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-SD01/0017EN"
+  }
+]

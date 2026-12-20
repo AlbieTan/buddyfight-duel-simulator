@@ -1,0 +1,361 @@
+[
+  {
+    "no": "H-TD01/0001EN",
+    "name": "Cosmo Strada, Galaxias",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0001EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost][Pay 3 gauge & Put the top card of your deck into this card's soul]\n[Penetrate](If this card attacks and destroys your opponent's monster in the center, this card deals damage equal to its critical to your opponent.)\n[Soulguard](If this card would leave the field, you may discard one soul to prevent it.)",
+      "Flavor Text": "In the future, there are legends of dragons that become galaxies.",
+      "Illustrator": "マツモトミツアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0001EN"
+  },
+  {
+    "no": "H-TD01/0002EN",
+    "name": "Demonblaze, Maxwell",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0002EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■ When this card enters the field, destroy a size 2 or less monster on your opponent's field.\n[Soulguard]",
+      "Flavor Text": "Being able to do it or not is not the problem. The important thing is believing it can be done.",
+      "Illustrator": "saikoro"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0002EN"
+  },
+  {
+    "no": "H-TD01/0003EN",
+    "name": "Stardust, Globule",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0003EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "7000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Even dust, have a chance to shine brightly in space.",
+      "Illustrator": "Gia"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0003EN"
+  },
+  {
+    "no": "H-TD01/0004EN",
+    "name": "Rainbow Vision, Shadowscare",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0004EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "-",
+      "Flavor Text": "This is a world where only the brave who continuously challenge themselves can reach.",
+      "Illustrator": "イシバシヨウスケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0004EN"
+  },
+  {
+    "no": "H-TD01/0005EN",
+    "name": "Child Star, Astrojet",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0005EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "-",
+      "Flavor Text": "From now on, no matter how far, we will fly. You, and me!",
+      "Illustrator": "KIYA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0005EN"
+  },
+  {
+    "no": "H-TD01/0006EN",
+    "name": "Dragonarms, Cavalier",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0006EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Dragonarms",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■ If this card is in the soul of your 《Neodragon》, that 《Neodragon》 gets [Penetrate]. ([Penetrate]: If this card attacks and destroys your opponent's monster in the center, this card deals damage equal to its critical to your opponent.)\n[Crossnize](Put this card from your field into the soul of a 《Neodragon》 on your field.)",
+      "Flavor Text": "Dragonarms are living organisms that support the Neodragons.",
+      "Illustrator": "種田和宏"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0006EN"
+  },
+  {
+    "no": "H-TD01/0007EN",
+    "name": "Dragonarms, Vogel",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0007EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Dragonarms",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■ If this card is in the soul of your 《Neodragon》, that 《Neodragon》 gets [Move]. ([Move]: At the beginning of each player's attack phase, if this card is on the field, you may move this card to an open monster area.)\n[Crossnize](Put this card from your field into the soul of a 《Neodragon》 on your field.)",
+      "Flavor Text": "Surprise attack! … while pretending to escape!",
+      "Illustrator": "汐山このむ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0007EN"
+  },
+  {
+    "no": "H-TD01/0008EN",
+    "name": "The Crater, Basin",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0008EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "1",
+      "Defense": "6000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "The future, shifts.",
+      "Illustrator": "イシバシヨウスケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0008EN"
+  },
+  {
+    "no": "H-TD01/0009EN",
+    "name": "Dragonarms, Divisigator",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0009EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Dragonarms",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■ If this card is in the soul of your 《Neodragon》, that 《Neodragon》 gets defense+2000!\n[Crossnize](Put this card from your field into the soul of a 《Neodragon》 on your field.)",
+      "Flavor Text": "Together with my comrades, I will stand before any enemy.",
+      "Illustrator": "種田和宏"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0009EN"
+  },
+  {
+    "no": "H-TD01/0010EN",
+    "name": "Star Blast",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0010EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 2 gauge]\n■ Destroy an item or spell on the field.",
+      "Flavor Text": "Don't sweat it. The Crater is just expanding a little.",
+      "Illustrator": "イシバシヨウスケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0010EN"
+  },
+  {
+    "no": "H-TD01/0011EN",
+    "name": "Planet Memory",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0011EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Draw",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have 5 life or less.\n■ Discard your entire hand, then draw three cards! You may only cast \"Planet Memory\" once per turn. (You can cast this card even if you do not have any cards in hand!) ）",
+      "Flavor Text": "Packed within this small fragment, is the proof of a star's existence.",
+      "Illustrator": "長崎祐子"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0011EN"
+  },
+  {
+    "no": "H-TD01/0012EN",
+    "name": "Speculight Ring",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0012EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter] Choose a 《Neodragon》in battle, and for this battle, give it power+3000, defense+3000, and [Counterattack]! ([Counterattack]: If this monster is still on the field after an attack, choose a monster that attacked with defense less than or equal to this monster's power, and destroy it.)",
+      "Flavor Text": "Even those who wield it do not understand it completely, the Star Dragon World is full of unknown powers.",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0012EN"
+  },
+  {
+    "no": "H-TD01/0013EN",
+    "name": "Shining Rain",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0013EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Magic Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card when your opponent casts a spell during his or her turn.\n■[Cast Cost][Pay 1 gauge & Pay 1 life]\n■[Counter]Nullify the spell cast by your opponent.",
+      "Flavor Text": "Disappear, into the event horizon.",
+      "Illustrator": "チェロキー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0013EN"
+  },
+  {
+    "no": "H-TD01/0014EN",
+    "name": "Proto Barrier",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0014EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■You may only cast this card if you are being attacked.\n■[Counter]Nullify the attack and put the top card of your deck into your gauge.",
+      "Flavor Text": "Proto Barrier is the origin of the barrier technology. It is supplied with energy through a built-in tank.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0014EN"
+  },
+  {
+    "no": "H-TD01/0015EN",
+    "name": "Star Saber, Reflection",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0015EN",
+      "Card Type": "Item",
+      "World": "Star Dragon World",
+      "Attribute": "Star / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■[Equip Cost][Pay 1 gauge]\n■ When you equip this card, you gain 1 life!",
+      "Flavor Text": "The reflection of a star's light, heals the body of the wounded.",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0015EN"
+  },
+  {
+    "no": "H-TD01/0016EN",
+    "name": "Photon Saber, Meteor",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0016EN",
+      "Card Type": "Item",
+      "World": "Star Dragon World",
+      "Attribute": "Light / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Unbreakable and forever sharp. So long as it is energized, the sword of light will last forever.",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0016EN"
+  },
+  {
+    "no": "H-TD01/0017EN",
+    "name": "Photon Edge Universe!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0017EN",
+      "Card Type": "Impact",
+      "World": "Star Dragon World",
+      "Attribute": "Star",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if your opponent has 4 life or less, you have a 《Weapon》 equipped, and you do not have a monster in your center.\n■[Cast Cost][Pay 4 gauge]\n■ Deal 4 damage to your opponent!!",
+      "Flavor Text": "Lights of the star! Become the soaring blade that pieｒces through evil!",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0017EN"
+  },
+  {
+    "no": "H-TD01/0018EN",
+    "name": "Star Dragon World",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-TD01/0018EN",
+      "Card Type": "Flag",
+      "World": "",
+      "Attribute": "-",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use ＜Star Dragon World＞ and ＜Generic＞ cards.",
+      "Flavor Text": "-"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/htd_01_0018.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-TD01/0018EN"
+  }
+]

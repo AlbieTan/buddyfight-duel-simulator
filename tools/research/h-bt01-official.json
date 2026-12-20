@@ -1,0 +1,2321 @@
+[
+  {
+    "no": "H-BT01/0001EN",
+    "name": "Second Crimson Chieftain, Burning Fore",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0001EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■ Items on your field with \"Fist\" in its card name get critical +1!!\n[Double Attack]",
+      "Flavor Text": "Their fists come and go like blazing fire, the next generation successors.",
+      "Illustrator": "イシバシヨウスケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0001EN"
+  },
+  {
+    "no": "H-BT01/0002EN",
+    "name": "Fifth Omni Dragon Lord, Tenbu",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0002EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "[Omni Lord] (You may use this card with all flags. You may have up to one \"Fifth Omni Dragon Lord, Tenbu\" in your deck if you use it with non-&lt;Dragon World&gt; flags.)\n■[Call Cost][Pay 2 gauge]\n■ When this card enters the field, destroy all monsters on your opponent's field!",
+      "Flavor Text": "In days of yore, they were the great beings who sealed a great evil -- they are, the Omnilords!",
+      "Illustrator": "デザイン：なかざき冬 / イラスト：萩谷薫"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0002EN"
+  },
+  {
+    "no": "H-BT01/0003EN",
+    "name": "Ultimate Neo Dragon, Drum the Future",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0003EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "3",
+      "Power": "11000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■[Counter]【Act】 When this card link attacks with you, if you have 5 life or less, you may pay 1 gauge and discard a card from your hand. If you do, the attack cannot be nullified and the damage cannot be reduced.",
+      "Flavor Text": "A possibility spun by the limitless future. A miracle.",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0003EN"
+  },
+  {
+    "no": "H-BT01/0004EN",
+    "name": "Ethereal Overlord, Gang the King",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0004EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "3",
+      "Defense": "4000",
+      "Critical": "5",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost][Pay 3 gauge]\n■ When an opponent's card attacks, change the target of the attack to this card.\n■ If there are three or more 《Raging Spirit》 in your drop zone, this card gets power+6000!\n[Penetrate] [Lifelink 2]",
+      "Flavor Text": "Leave this to me! Imperial Rear Barrett!!",
+      "Illustrator": "ショースケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0004EN"
+  },
+  {
+    "no": "H-BT01/0005EN",
+    "name": "Twin-Headed Hellhound, Orthrus",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0005EN",
+      "Card Type": "Monster",
+      "World": "Legend world",
+      "Attribute": "Olympus / Wydar Sarkal / Hundred Demons",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]\n■ When this card deals damage to your opponent, you may destroy a monster or item on your opponent's field!!",
+      "Flavor Text": "Somehow, the two heads are always at loggerheads.",
+      "Illustrator": "モレシャン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0005EN"
+  },
+  {
+    "no": "H-BT01/0006EN",
+    "name": "Rigel Orion",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0006EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Olympus / Star",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■【Act】 You may discard up to two 《Star》 from your hand. If you do, draw cards equal to the number of cards discarded. You may only use this ability once per turn.",
+      "Flavor Text": "Legend. Echoes of the past. Constellations. Their fantasies.",
+      "Illustrator": "モレシャン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0006EN"
+  },
+  {
+    "no": "H-BT01/0007EN",
+    "name": "Ultimate Card Burn",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0007EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "3",
+      "Defense": "8000",
+      "Critical": "3",
+      "Power": "12000",
+      "Ability/Effect": "■ This card cannot enter the field other than by the 【Act】 of \"Card Burn\".\n■ This card on the field cannot be destroyed, nor returned to hand.\n[Ride] [Double Attack]",
+      "Flavor Text": "Super Assault Transformation! Ultimate Card Buuuuurn!!",
+      "Illustrator": "大張正己(STUDIO G-1NEO)"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0007EN"
+  },
+  {
+    "no": "H-BT01/0008EN",
+    "name": "Captain Answer",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0008EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■【Act】 \"Answer Question\" You may pay 1 gauge. If you do, declare either monster or spell, and put the top card of your deck into your drop zone. If that card is of the declared card type, for this turn, this card gets [Double Attack]. You may only use this ability once per turn. \n[Transform][Pay 2 gauge]",
+      "Flavor Text": "The man who heeds the call of justice, Captain Answer!",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0008EN"
+  },
+  {
+    "no": "H-BT01/0009EN",
+    "name": "Dragon Knight, Calamity Jane",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0009EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■【Act】 [Rest] a 《Dragon Knight》 on your field. If you do, put a card from your opponent's gauge into his or her drop zone.",
+      "Flavor Text": "A fine lady will be able to escape barefooted, even through calamities.",
+      "Illustrator": "藤田香"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0009EN"
+  },
+  {
+    "no": "H-BT01/0010EN",
+    "name": "Crimson Battler, Guns Knuckle Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0010EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "■ If you have a card equipped with \"Fist\" in its card name, this card gets [Penetrate].",
+      "Flavor Text": "This shot will get things started!",
+      "Illustrator": "猫囃子"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0010EN"
+  },
+  {
+    "no": "H-BT01/0011EN",
+    "name": "Wicked Dragon Emperor, Billion Knuckle",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0011EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge & Put the top card of your deck into this card's soul]\n■ When an opponent's card attacks, change the target of the attack to this card.\n[Soulguard] [Counterattack] [Lifelink 2]",
+      "Flavor Text": "Whoever wants a good beating, step out right now!",
+      "Illustrator": "ショースケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0011EN"
+  },
+  {
+    "no": "H-BT01/0012EN",
+    "name": "Ice Prison Emperor, Cocytus Greed",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0012EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord　/ Hundred Demons",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■ When this card enters the field, put a card from your opponent's gauge into his or her drop zone, and put the top card of your deck into your gauge.\n■【Act】 Pay 3 gauge. If you do, destroy a card on your opponent's field.\n[Lifelink 1]",
+      "Flavor Text": "Those who oppose me, shall suffer a freezing punishment!",
+      "Illustrator": "S.kaz"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0012EN"
+  },
+  {
+    "no": "H-BT01/0013EN",
+    "name": "Dekalfar Demon Swordsman, Heim",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0013EN",
+      "Card Type": "Monster",
+      "World": "Legend world",
+      "Attribute": "Asgard / Hundred Demons",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■ When this card enters the field, you may call a size 2 &lt;Legend World&gt; monster from your drop zone by paying its [Call Cost].",
+      "Flavor Text": "Hehehehe, I'm going to cut you up!",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0013EN"
+  },
+  {
+    "no": "H-BT01/0014EN",
+    "name": "Starfall Night",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0014EN",
+      "Card Type": "Spell",
+      "World": "Legend world",
+      "Attribute": "Star / Summon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card during your opponent's turn.\n■[Counter] Call a size 1 or less 《Star》 from your drop zone by paying its [Call Cost].",
+      "Flavor Text": "That looks as though the stars are pouring down.",
+      "Illustrator": "長崎祐子"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0014EN"
+  },
+  {
+    "no": "H-BT01/0015EN",
+    "name": "Oswira Gard",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0015EN",
+      "Card Type": "Spell",
+      "World": "Legend world",
+      "Attribute": "Rune",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Put a monster from your field into your drop zone]\n■[Counter] Put the top card of your deck into your gauge, and draw a card.",
+      "Flavor Text": "Advice! By casting this counter, make full use of a monster when your opponent attacks it!",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0015EN"
+  },
+  {
+    "no": "H-BT01/0016EN",
+    "name": "Infinite Robo, Mathematics",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0016EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine / Quartet Five",
+      "Size": "3",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "10000",
+      "Ability/Effect": "■ You may only call this card if you have three or more 《Quartet Five》 on your field. \n■[Call Cost][Pay 1 gauge & Put all 《Quartet Five》 monsters from your field into this card's soul]\n[Double Attack] [Soulguard]",
+      "Flavor Text": "Now, the infinite possibilities, lies in the justice of the giant!",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0016EN"
+  },
+  {
+    "no": "H-BT01/0017EN",
+    "name": "Martian UFO, Takosuke",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0017EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "■【Act】 \"Martian Zap Beam\"If you are [Ride] on this card, pay 1 gauge. If you do, declare the name of a card, and look at all cards in your opponent's hand. If the declared card is among those cards, deal 2 damage to your opponent! You may only use \"Martian Zap Beam\" once per turn.\n[Ride][Pay 1 gauge]",
+      "Flavor Text": "Looking from here, even Mars is a handsome hero.",
+      "Illustrator": "Quily"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0017EN"
+  },
+  {
+    "no": "H-BT01/0018EN",
+    "name": "Rescue Dragon Mach Braver",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0018EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "1",
+      "Power": "1000",
+      "Ability/Effect": "■[Counter]【Act】 During an attack on your opponent's turn, pay 1 gauge. If you do, call this card from your hand to your center, and change the target of the attack to this monster.\n[Move]",
+      "Flavor Text": "Stop! I won't let you do this anymore!",
+      "Illustrator": "藤仲リュウ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0018.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0018EN"
+  },
+  {
+    "no": "H-BT01/0019EN",
+    "name": "Call, Super Machine!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0019EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Get",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 1 gauge]\n■ Search your deck for a 《Brave Machine》, put it into your hand, and shuffle your deck. You may only cast \"Call, Super Machine!\" once per turn.",
+      "Flavor Text": "In the Hero World, many machines gained hearts. The wish for peace caused a miracles.",
+      "Illustrator": "津島直人"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0019.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0019EN"
+  },
+  {
+    "no": "H-BT01/0020EN",
+    "name": "Buddy Sword",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0020EN",
+      "Card Type": "Item",
+      "World": "Generic",
+      "Attribute": "Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Equip Cost][Pay 2 gauge & Pay 1 life]\n■ If a buddy monster is on your field, this card gets [Penetrate].",
+      "Flavor Text": "If your buddy is beside you, it's as though you gained the power of a hundred men!",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0020.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0020EN"
+  },
+  {
+    "no": "H-BT01/0021EN",
+    "name": "Crimson Battler, Drum Bunker Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0021EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge & Put the top card of your deck into this card's soul]\n■ If you have a card equipped with \"Fist\" in its card name, this card gets [Penetrate].\n[Soulguard]",
+      "Flavor Text": "Fists are great! But for a man, it's got to be the drill right!?",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0021.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0021EN"
+  },
+  {
+    "no": "H-BT01/0022EN",
+    "name": "Dragon Knight, Shohashou",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0022EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "[Penetrate] (If this card attacks and destroys your opponent's monster in the center, this card deals damage equal to its critical to your opponent.)",
+      "Flavor Text": "These are our lands. And in these lands, our culture exists too.",
+      "Illustrator": "イシバシヨウスケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0022.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0022EN"
+  },
+  {
+    "no": "H-BT01/0023EN",
+    "name": "Dragodefense",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0023EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if your monster is being attacked.\n■[Counter] Choose one of your monsters in battle, and for this battle, give it defense+4000 and [Counterattack].",
+      "Flavor Text": "Do not fall behind. You will eventually run out of places to escape. Walk ahead. That is the only place you will find a place to survive.",
+      "Illustrator": "かにぱん"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0023.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0023EN"
+  },
+  {
+    "no": "H-BT01/0024EN",
+    "name": "Crimson Fist, Dragobｌaze",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0024EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "3",
+      "Power": "3000",
+      "Ability/Effect": "■[Equip Cost][Pay 1 gauge]",
+      "Flavor Text": "Burn, my fists!",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0024.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0024EN"
+  },
+  {
+    "no": "H-BT01/0025EN",
+    "name": "Gigantic Crusher!!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0025EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if your opponent has 4 life or less, you have a card equipped with \"Fist\" in its card name, and neither you nor your opponent has a monster in the center.\n■[Cast Cost][Pay 3 gauge]\n■ Deal 4 damage to your opponent! The damage dealt by this card cannot be reduced.",
+      "Flavor Text": "Brace yourselves!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0025.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0025EN"
+  },
+  {
+    "no": "H-BT01/0026EN",
+    "name": "Fifth Omni Divine Arts, Howling Storm!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0026EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have 6 life or less.\n■[Cast Cost][Pay 3 gauge]\n■ Destroy a card on your opponent's field, and deal 2 damage to your opponent!!",
+      "Flavor Text": "That is the howl of a ruler that crushes all.",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0026.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0026EN"
+  },
+  {
+    "no": "H-BT01/0027EN",
+    "name": "Bash Dragon Emperor, Champion Lord",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0027EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "9000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■ When an opponent's card attacks, change the target of the attack to this card.\n[Double Attack] [Lifelink 2]",
+      "Flavor Text": "I'm super bashing!",
+      "Illustrator": "ショースケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0027.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0027EN"
+  },
+  {
+    "no": "H-BT01/0028EN",
+    "name": "Demonic Fairy Dragon, Sorciere",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0028EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]\n■ When an attack by this card destroys your opponent's monster, for this turn, this card gets [Double Attack].",
+      "Flavor Text": "The energy of the enemies defeated, are consumed by that body.",
+      "Illustrator": "いけだ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0028.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0028EN"
+  },
+  {
+    "no": "H-BT01/0029EN",
+    "name": "Dragon Kid, Ricky",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0029EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "0",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■ Nullify the [Lifelink] of size 3 《Raging Spirit》 on your field.\n[Lifelink 1] （When this card leaves the field, you take damage equal to the Lifelink amount.）",
+      "Flavor Text": "Alright, let's have a test of courage!",
+      "Illustrator": "Quily"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0029.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0029EN"
+  },
+  {
+    "no": "H-BT01/0030EN",
+    "name": "Maximum Manliness! Palm of the Fury Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0030EN",
+      "Card Type": "Impact",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You can only cast this card if you have a size 3 monster on your field.\n■[Cast Cost][Pay 3 gauge]\n■ Destroy all monsters on your opponent's field, and deal 2 damage to your opponent!",
+      "Flavor Text": "For that, I'm counting on you!",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0030.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0030EN"
+  },
+  {
+    "no": "H-BT01/0031EN",
+    "name": "Stellar Deity, Astraeus",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0031EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Olympus / Star",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■ 《Star》 on your left and right cannot be destroyed.",
+      "Flavor Text": "Gather, children of the stars. And together, write a new legend.",
+      "Illustrator": "碧風羽"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0031.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0031EN"
+  },
+  {
+    "no": "H-BT01/0032EN",
+    "name": "Dragon Extermination Knight, Siegfried",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0032EN",
+      "Card Type": "Monster",
+      "World": "Legend world",
+      "Attribute": "Hero",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]\n■ When this card enters the field, destroy a monster on your opponent's field with \"Dragon\" in its attribute. \n[Move]",
+      "Flavor Text": "Dragons are evil creatures…… I shall hunt them down for the peace of everyone.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0032.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0032EN"
+  },
+  {
+    "no": "H-BT01/0033EN",
+    "name": "Great Fate, Frozen Stars",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0033EN",
+      "Card Type": "Spell",
+      "World": "Legend world",
+      "Attribute": "Star",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 2 gauge]\n■[Set] （This card remains on the field.）\n■ If there are 《Star》 on your left and right, nullify all abilities of cards on your opponent's field and in the soul of your opponent's cards\n■ The abilities of this card cannot be nullified.\n■ You may only set one \"Great Fate, Frozen Stars\" on our field+.",
+      "Flavor Text": "History, has stopped. The world, frozen. For the sake of the new world.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0033.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0033EN"
+  },
+  {
+    "no": "H-BT01/0034EN",
+    "name": "Buddy Police, Decker Drum",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0034EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]\n【Act】 Pay 2 gauge. If you do, destroy a monster on your opponent's field. You may only use this ability once per turn.",
+      "Flavor Text": "Embrace courage and justice, but crush evil and ambition!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0034.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0034EN"
+  },
+  {
+    "no": "H-BT01/0035EN",
+    "name": "Explosive Takedown, Rampage Sonic",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0035EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Defense": "3000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "[Transform][Pay 1 gauge](If you pay the cost, equip this card from your hand or monster space, and this card is treated as an item instead of a monster.)",
+      "Flavor Text": "Super burning speed! Round up all criminals!",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0035.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0035EN"
+  },
+  {
+    "no": "H-BT01/0036EN",
+    "name": "Cyber Police, Lightning Chaser",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0036EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■ When an attack by this card destroys your opponent's monster, put the top card of your deck into your gauge.",
+      "Flavor Text": "You, monster! Stop right there!",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0036.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0036EN"
+  },
+  {
+    "no": "H-BT01/0037EN",
+    "name": "Card Burn",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0037EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "■【Act】 You may pay 4 gauge, put a \"Card Serpent\", \"Card Rhino\", and this card from your field into your drop zone. If you do, [Ride] \"Ultimate Card Burn\" from your hand or deck. If you searched your deck, shuffle it.\n[Ride] [Pay 2 gauge]",
+      "Flavor Text": "Come, let us protect the world together!",
+      "Illustrator": "大張正己(STUDIO G-1NEO)"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0037.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0037EN"
+  },
+  {
+    "no": "H-BT01/0038EN",
+    "name": "Ninth Warrior, Nine",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0038EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Quartet Five",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■ If you are [Transform] into this card, this card can attack even if there is a 《Quartet Five》 in your center! \n[Transform][Pay 1 gauge](If you pay the cost, equip this card from your hand or monster space, and this card is treated as an item instead of a monster.)",
+      "Flavor Text": "When danger threatens, I will definitely come to your aid.",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0038.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0038EN"
+  },
+  {
+    "no": "H-BT01/0039EN",
+    "name": "Hyper Energy",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0039EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine / Charge",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Put four cards from the top of your deck into your gauge. You may only cast \"Hyper Energy\" once per turn.",
+      "Flavor Text": "Energy. That is the origin of everything. Neither good nor evil resides in it, but bends to the will of those who wields it.",
+      "Illustrator": "真時未砂"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0039.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0039EN"
+  },
+  {
+    "no": "H-BT01/0040EN",
+    "name": "Impact! Double Sword Slasher!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0040EN",
+      "Card Type": "Impact",
+      "World": "Hero World",
+      "Attribute": "Fire Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you are [Ride] on\"Ultimate Card Burn\", and neither you nor your opponent has a monster in the center.\n■[Cast Cost][Pay 4 gauge]\n■ Deal 5 damage to your opponent!!",
+      "Flavor Text": "Shout out! And burn! The smoldering spirit of justice!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0040.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0040EN"
+  },
+  {
+    "no": "H-BT01/0041EN",
+    "name": "Rampage Blaster!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0041EN",
+      "Card Type": "Impact",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if your opponent has 3 life or less, and you are [Transform] into \"Explosive Takedown, Rampage Sonic\".\n■[Cast Cost][Pay 2 gauge]\n■ Deal 3 damage to your opponent!",
+      "Flavor Text": "Take thaaaaaaaaaat!!!",
+      "Illustrator": "北乃友利"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0041.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0041EN"
+  },
+  {
+    "no": "H-BT01/0042EN",
+    "name": "Damage Control",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0042EN",
+      "Card Type": "Spell",
+      "World": "Generic",
+      "Attribute": "Battle Deity Robo / Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Set] （This card remains on the field.）\n■[Counter]【Act】 During your opponent's turn, discard a card from your hand. If you do, the next time damage would be dealt to you this turn, it is reduced by 2. If the card you discarded is 《Battle Deity Robo》, the next time damage would be dealt to you this turn, it is reduced by 4 instead. You may only use this ability once per turn.",
+      "Flavor Text": "Although Damage Control is very strong, it is also a barrier that consumes the most energy. Use it when it counts!",
+      "Illustrator": "北熊"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0042.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0042EN"
+  },
+  {
+    "no": "H-BT01/0043EN",
+    "name": "Wind Call Cavalry, Voltex Arms",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0043EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "4",
+      "Power": "7000",
+      "Ability/Effect": "■ This card cannot be called to the center.\n■[Call Cost][Pay 1 gauge]",
+      "Flavor Text": "After reaching the peak, he attained the right to use the ancient equipment.",
+      "Illustrator": "猫えモン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0043.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0043EN"
+  },
+  {
+    "no": "H-BT01/0044EN",
+    "name": "Machaela Sword Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0044EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]\n■ If you have five or more different monsters in your drop zone, this card gets power+3000, and [Penetrate].",
+      "Flavor Text": "We will fight back when we see our comrades fall!",
+      "Illustrator": "チェロキー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0044.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0044EN"
+  },
+  {
+    "no": "H-BT01/0045EN",
+    "name": "Crimson Battler, Break Shoulder Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0045EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "3",
+      "Power": "1000",
+      "Ability/Effect": "-",
+      "Flavor Text": "We do not need words if we can fight it out!",
+      "Illustrator": "いけだ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0045.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0045EN"
+  },
+  {
+    "no": "H-BT01/0046EN",
+    "name": "Dragon Knight, Bat Masterson",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0046EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "1000",
+      "Ability/Effect": "[Move] （At the beginning of each player's attack phase, if this card is on the field, you may move this card to an open monster area.)",
+      "Flavor Text": "In the process of chasing their dreams, there are also those who find other dreams.",
+      "Illustrator": "ののやなより"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0046.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0046EN"
+  },
+  {
+    "no": "H-BT01/0047EN",
+    "name": "Dragonic Air Raid",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0047EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 3 gauge & Pay 1 life]\n■[Counter] Destroy a card on the field!",
+      "Flavor Text": "Blue Sky Knights, begin quick strike operation!",
+      "Illustrator": "い～どぅ～"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0047.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0047EN"
+  },
+  {
+    "no": "H-BT01/0048EN",
+    "name": "Superior Buddy",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0048EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 1 gauge]\n■[Set] （This card remains on the field.）\n■ All buddy monsters on your field get [Penetrate].",
+      "Flavor Text": "Advice! Use this card effectively with a buddy monster that is easy to call and has high critical!",
+      "Illustrator": "夕霧"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0048.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0048EN"
+  },
+  {
+    "no": "H-BT01/0049EN",
+    "name": "Rage Thirst Emperor, Grand Wilderness",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0049EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord　/ Hundred Demons",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]\n■ When an attack by this card destroys your opponent's monster, you gain 2 life.",
+      "Flavor Text": "No matter how much it consumes, it is never satisfied.",
+      "Illustrator": "前河悠一"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0049.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0049EN"
+  },
+  {
+    "no": "H-BT01/0050EN",
+    "name": "Burning Right Bruder",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0050EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord　/ Fire",
+      "Size": "0",
+      "Defense": "1000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■【Act】 \"Explosive Fire Power Blast\" If a size 3 monster is on your field, [Rest] this card. If you do, destroy all defense 2000 or less monsters on your opponent's field.",
+      "Flavor Text": "The rampaging fire dragon, leaves its soul in its right hand on the verge of it's extinction.",
+      "Illustrator": "前河悠一"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0050.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0050EN"
+  },
+  {
+    "no": "H-BT01/0051EN",
+    "name": "Blizzard Left Bruder",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0051EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Water",
+      "Size": "0",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "1000",
+      "Ability/Effect": "■【Act】 \"Freezing Prison\" If a size 3 monster is on your field, [Rest] this card. If you do, give all monsters on your opponent's field defense-5000.",
+      "Flavor Text": "The rampaging frost dragon, leaves its soul in its left hand on the verge of it's extinction.",
+      "Illustrator": "前河悠一"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0051.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0051EN"
+  },
+  {
+    "no": "H-BT01/0052EN",
+    "name": "Soaring Dragon, Fair Skylines",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0052EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon / Draw",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 2 gauge]\n■ Draw three cards, and discard two cards from your hand. You may only cast \"Soaring Dragon, Fair Skylines\" once per turn.",
+      "Flavor Text": "A frost dragon.\n…… No, it must be a wind dragon. …… I was mistaken, they were wind currents.",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0052.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0052EN"
+  },
+  {
+    "no": "H-BT01/0053EN",
+    "name": "Dragon Arcadia",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0053EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon / Recovery",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Set] （This card remains on the field.）\n■ At the beginning of your main phase, you gain 1 life!\n■ You may only [Set] one \"Dragon Arcadia\" on your field.",
+      "Flavor Text": "Fear and peace. One who instill both emotions. That is, the Emperor.",
+      "Illustrator": "長崎祐子"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0053.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0053EN"
+  },
+  {
+    "no": "H-BT01/0054EN",
+    "name": "Taurus Aldebaran",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0054EN",
+      "Card Type": "Monster",
+      "World": "Legend world",
+      "Attribute": "Olympus / Star",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "[Penetrate] (If this card attacks and destroys your opponent's monster in the center, this card deals damage equal to its critical to your opponent.)",
+      "Flavor Text": "It comes, from the night skies in winter.",
+      "Illustrator": "碧風羽"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0054.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0054EN"
+  },
+  {
+    "no": "H-BT01/0055EN",
+    "name": "Bronze Giant, Talos",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0055EN",
+      "Card Type": "Monster",
+      "World": "Legend world",
+      "Attribute": "Olympus / Hundred Demons",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "2000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Boiling blood, in a body of bronze. A creation by the deities, exceeding the knowledge of men.",
+      "Illustrator": "モレシャン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0055.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0055EN"
+  },
+  {
+    "no": "H-BT01/0056EN",
+    "name": "Moon Celestial, Selene",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0056EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Olympus / Star",
+      "Size": "0",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "-",
+      "Flavor Text": "The Moon Celestial silently, extends a guiding hand.",
+      "Illustrator": "モレシャン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0056.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0056EN"
+  },
+  {
+    "no": "H-BT01/0057EN",
+    "name": "Star Bow, Artemis Arrow",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0057EN",
+      "Card Type": "Item",
+      "World": "Legend World",
+      "Attribute": "Star / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■[Equip Cost][Pay 1 gauge]\n■ This card can attack even if there is a monster in your center.",
+      "Flavor Text": "Guide me, thy brilliant stars. Towards the destined future.",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0057.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0057EN"
+  },
+  {
+    "no": "H-BT01/0058EN",
+    "name": "Chosen Being",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0058EN",
+      "Card Type": "Spell",
+      "World": "Legend world",
+      "Attribute": "Star / Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Choose a size 2 or greater 《Star》 on your field, and for this turn, give it [Double Attack].",
+      "Flavor Text": "Fate chooses someone, occasionally. But ruthlessly.",
+      "Illustrator": "碧風羽"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0058.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0058EN"
+  },
+  {
+    "no": "H-BT01/0059EN",
+    "name": "Type-36 Armored Convoy, Raigo",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0059EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "3",
+      "Power": "4000",
+      "Ability/Effect": "[Ride][Pay 2 gauge](If you pay the cost, equip this card from your hand or monster space, and this card is treated as an item instead of a monster.)",
+      "Flavor Text": "Speeding to battlefields even now, it is a veteran convoy.",
+      "Illustrator": "村瀬倫太郎"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0059.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0059EN"
+  },
+  {
+    "no": "H-BT01/0060EN",
+    "name": "Card Rhino",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0060EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■【Act】 \"Rhino Crush\" Pay 1 gauge. If you do, for this turn, this card gets power+2000 and [Penetrate].",
+      "Flavor Text": "Brave Machines, are specialists in saving the world!",
+      "Illustrator": "大張正己(STUDIO G-1NEO)"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0060.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0060EN"
+  },
+  {
+    "no": "H-BT01/0061EN",
+    "name": "Hero Hunter, Sieben",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0061EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Quartet Five",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■ When this card attacks, pay 1 gauge.\n[Transform][Pay 1 gauge](If you pay the cost, equip this card from your hand or monster space, and this card is treated as an item instead of a monster.)",
+      "Flavor Text": "Quartet Five. Your lives are mine!",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0061.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0061EN"
+  },
+  {
+    "no": "H-BT01/0062EN",
+    "name": "Cyber Police, Assault Leader",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0062EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Sortie, Cyber Police!",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0062.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0062EN"
+  },
+  {
+    "no": "H-BT01/0063EN",
+    "name": "New Program! 3-Man Squad Quartet Five",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0063EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Quartet Five / Get",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Search your deck for up to one size 2 or less 《Quartet Five》 monster, put it into your hand, and shuffle your deck. You may only cast \"New Program! 3-Man Squad Quartet Five\" once per turn.",
+      "Flavor Text": "3, 4, 5, 6, 7!? Exactly how many people are there in Quartet Five!",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0063.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0063EN"
+  },
+  {
+    "no": "H-BT01/0064EN",
+    "name": "… Or So the Dream I had Went",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0064EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Magic Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card when your opponent casts a spell.\n■[Cast Cost][Pay 2 gauge]\n■[Counter] Nullify the spell cast by your opponent.",
+      "Flavor Text": "That is a dream.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0064.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0064EN"
+  },
+  {
+    "no": "H-BT01/0065EN",
+    "name": "Why is there a banana peel here!?",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0065EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Magic Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card when your opponent calls a size 2 or less monster to the center.\n■[Counter] [Rest] that monster.",
+      "Flavor Text": "What a coincidence.",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0065.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0065EN"
+  },
+  {
+    "no": "H-BT01/0066EN",
+    "name": "Hero Climax!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0066EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Recovery",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if your 《Superhero》 destroyed two or more of your opponent's monsters by attacking during this turn.\n■[Counter] You gain 2 life, and [Stand] an item on your field! You may only cast \"Hero Climax!\" once per turn.",
+      "Flavor Text": "5 minutes before the show ends, the climax approaches!",
+      "Illustrator": "Mがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0066.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0066EN"
+  },
+  {
+    "no": "H-BT01/0067EN",
+    "name": "Battle Deity Robo, Genbu",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0067EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Battle Deity Robo",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "4",
+      "Power": "4000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]",
+      "Flavor Text": "They appear in battles, to stop fights. By destroying both sides.",
+      "Illustrator": "北熊"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0067.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0067EN"
+  },
+  {
+    "no": "H-BT01/0068EN",
+    "name": "Actor Knights the Star",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0068EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Tarot / Star",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "1",
+      "Power": "2000",
+      "Ability/Effect": "■ At the beginning of your main phase, you gain 1 life!",
+      "Flavor Text": "The radiant star, is the hope of men.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0068.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0068EN"
+  },
+  {
+    "no": "H-BT01/0069EN",
+    "name": "Battle Deity Support",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0069EN",
+      "Card Type": "Spell",
+      "World": "Generic",
+      "Attribute": "Battle Deity Robo / Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter]Choose a monster in battle, and for this turn, give it [Counterattack]! Then, if that monster is a 《Battle Deity Robo》, for this turn, it gets an additional power+4000 and defense +4000!",
+      "Flavor Text": "That is a bad move.",
+      "Illustrator": "北熊"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0069.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0069EN"
+  },
+  {
+    "no": "H-BT01/0070EN",
+    "name": "Disasquake Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0070EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon",
+      "Size": "2",
+      "Defense": "9000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]",
+      "Flavor Text": "The great lands, always support itself.",
+      "Illustrator": "RARE ENGINE"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0070.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0070EN"
+  },
+  {
+    "no": "H-BT01/0071EN",
+    "name": "Crimson Battler, Shield-Arm Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0071EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "7000",
+      "Critical": "3",
+      "Power": "2000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Bear with it now. Wait for the chance. However, chance will also not come so freely.",
+      "Illustrator": "辻野芳輝"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0071.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0071EN"
+  },
+  {
+    "no": "H-BT01/0072EN",
+    "name": "Crimson Battler, Bay Rush Drake",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0072EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Fist techniques. Those who use it, are polished and unyielding.",
+      "Illustrator": "モレシャン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0072.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0072EN"
+  },
+  {
+    "no": "H-BT01/0073EN",
+    "name": "Dragon Knight, Tadakatsu",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0073EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "3",
+      "Power": "4000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]",
+      "Flavor Text": "Now, come!!",
+      "Illustrator": "百舌鳥"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0073.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0073EN"
+  },
+  {
+    "no": "H-BT01/0074EN",
+    "name": "Crimson Battler, Radical Leg Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0074EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "■ If you have an item equipped, this card gets power+2000 and defense+2000.",
+      "Flavor Text": "Negligence shall lead to serious injuries you know?",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0074.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0074EN"
+  },
+  {
+    "no": "H-BT01/0075EN",
+    "name": "Dragonic Survive",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0075EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 2 gauge]\n■[Counter] Destroy a monster on the field with 6000 or less power!",
+      "Flavor Text": "Fight! In order to survive!",
+      "Illustrator": "タカヤマトシアキ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0075.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0075EN"
+  },
+  {
+    "no": "H-BT01/0076EN",
+    "name": "Dragonic Repair Weapon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0076EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Get",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Return an item from your drop zone to your hand.",
+      "Flavor Text": "Somethings once broken, can become stuｒdier. That goes for you all too.",
+      "Illustrator": "かにぱん"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0076.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0076EN"
+  },
+  {
+    "no": "H-BT01/0077EN",
+    "name": "Dragonic Repair Shield",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0077EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Get",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 2 gauge]\n■ Return a card with \"Dragon Shield\" in its card name from your drop zone to your hand.",
+      "Flavor Text": "Strike. So that life can be breathed into it once again.",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0077.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0077EN"
+  },
+  {
+    "no": "H-BT01/0078EN",
+    "name": "Blazing Dragon Fist, Dragoburst",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0078EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Equip Cost][Pay 1 life]",
+      "Flavor Text": "Burst, your heart!",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0078.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0078EN"
+  },
+  {
+    "no": "H-BT01/0079EN",
+    "name": "Blade Dragon Emperor, Vorpal Spartar",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0079EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "-",
+      "Flavor Text": "-",
+      "Illustrator": "高木"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0079.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0079EN"
+  },
+  {
+    "no": "H-BT01/0080EN",
+    "name": "Island Dragon of the Origin, Little Land Mu",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0080EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord",
+      "Size": "0",
+      "Defense": "1000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "This is just one, tiny world.",
+      "Illustrator": "豆沢"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0080.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0080EN"
+  },
+  {
+    "no": "H-BT01/0081EN",
+    "name": "Gathering of the Armed Dragons",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0081EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits / Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Counter] Choose a 《Raging Spirit》 in battle, and for this battle, give it power+3000, defense+3000, and [Counterattack].",
+      "Flavor Text": "Youuuuuuu! Do you like draaagooooons!? Completelyyyyyy!?",
+      "Illustrator": "ショースケ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0081.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0081EN"
+  },
+  {
+    "no": "H-BT01/0082EN",
+    "name": "Dragon Prudent",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0082EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon / Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■You may only cast this card during an attack on your opponent's turn and if you do not have a monster in your center. \n■[Counter] Nullify the attack.",
+      "Flavor Text": "You say its wide open? I'm just setting it up.",
+      "Illustrator": "かんくろう"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0082.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0082EN"
+  },
+  {
+    "no": "H-BT01/0083EN",
+    "name": "Sky Splitting Armor, Masurao",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0083EN",
+      "Card Type": "Item",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Between men, they can't decide on things unless they fight over it.",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0083.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0083EN"
+  },
+  {
+    "no": "H-BT01/0084EN",
+    "name": "Sirius Lailaps",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0084EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Olympus / Star",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Her heart is frozen. Yet it brings comfort to ours.",
+      "Illustrator": "モレシャン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0084.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0084EN"
+  },
+  {
+    "no": "H-BT01/0085EN",
+    "name": "Capella Origar",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0085EN",
+      "Card Type": "Monster",
+      "World": "Legend world",
+      "Attribute": "Olympus / Star",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "I want to shine, like that star.",
+      "Illustrator": "モレシャン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0085.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0085EN"
+  },
+  {
+    "no": "H-BT01/0086EN",
+    "name": "Procyon Melampus",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0086EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Olympus / Star",
+      "Size": "0",
+      "Defense": "2000",
+      "Critical": "1",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "She saw a dream. The destruction of the world, and becoming a legend.",
+      "Illustrator": "モレシャン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0086.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0086EN"
+  },
+  {
+    "no": "H-BT01/0087EN",
+    "name": "Sulizers Gard",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0087EN",
+      "Card Type": "Spell",
+      "World": "Legend world",
+      "Attribute": "Rune / Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Choose a monster on your field, and for this turn, give it power+2000, and [Penetrate].",
+      "Flavor Text": "So, it is said that the meaning of \"Gard\", is \"attaining the power of giants\".",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0087.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0087EN"
+  },
+  {
+    "no": "H-BT01/0088EN",
+    "name": "Mobile Berserker, Gomaguts",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0088EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "7000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Beating back evil, destroying the wicked. That is a rage greater than magic!",
+      "Illustrator": "作画：平塚知哉 （動画工房）/仕上げ：村口美保"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0088.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0088EN"
+  },
+  {
+    "no": "H-BT01/0089EN",
+    "name": "Card Serpent",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0089EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "-",
+      "Flavor Text": "My sword is sharp, but only to your wickedness and ambitions!",
+      "Illustrator": "大張正己(STUDIO G-1NEO)"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0089.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0089EN"
+  },
+  {
+    "no": "H-BT01/0090EN",
+    "name": "First Warrior, Einder",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0090EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Quartet Five",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "[Transform][Pay 1 gauge](If you pay the cost, equip this card from your hand or monster space, and this card is treated as an item instead of a monster.)",
+      "Flavor Text": "The strength of justice that fortifies the future, Addition Power.",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0090.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0090EN"
+  },
+  {
+    "no": "H-BT01/0091EN",
+    "name": "Second Warrior, Zweider",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0091EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Quartet Five",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "In this world, there is nothjng that cannot be cut.",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0091.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0091EN"
+  },
+  {
+    "no": "H-BT01/0092EN",
+    "name": "Heavy Trooper, Metal Prisoner",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0092EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "[Ride][Pay 1 gauge](If you pay the cost, equip this card from your hand or monster space, and this card is treated as an item instead of a monster.)",
+      "Flavor Text": "Everytime you go into battle, the cockpit will have the smell of gunpowder.",
+      "Illustrator": "K2商会"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0092.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0092EN"
+  },
+  {
+    "no": "H-BT01/0093EN",
+    "name": "Third Warrior, Dreider",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0093EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Quartet Five",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "-",
+      "Flavor Text": "One, two, three! I win!",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0093.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0093EN"
+  },
+  {
+    "no": "H-BT01/0094EN",
+    "name": "Fire All Cannons!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0094EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost][Pay 2 gauge]\n■ Destroy all monsters on your opponent's field with 3000 or less power or 3000 or less defense.",
+      "Flavor Text": "Take, everything!",
+      "Illustrator": "K2商会"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0094.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0094EN"
+  },
+  {
+    "no": "H-BT01/0095EN",
+    "name": "Reckless Bravery……",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0095EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Enhance",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Choose a monster on your field, and for this turn, give it power+5000 and [Penetrate]. At end of turn, put that monster into your gauge.",
+      "Flavor Text": "Farewell, friend.",
+      "Illustrator": "おぶい"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0095.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0095EN"
+  },
+  {
+    "no": "H-BT01/0096EN",
+    "name": "Actor Knights the Sun",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0096EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Tarot / Star",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "The sun shines upon you. It is also testing you.",
+      "Illustrator": "おにねこ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0096.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0096EN"
+  },
+  {
+    "no": "H-BT01/0097EN",
+    "name": "Actor Knights the Moon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0097EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Tarot / Star",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]",
+      "Flavor Text": "The moon is a mirror of your heart. To progress, or to return? Decide for yourself.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0097.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0097EN"
+  },
+  {
+    "no": "H-BT01/0098EN",
+    "name": "Battle Deity Robo, Sky Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0098EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Battle Deity Robo",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]",
+      "Flavor Text": "Their bodies, were formed from the pieces of a board game.",
+      "Illustrator": "北熊"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0098.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0098EN"
+  },
+  {
+    "no": "H-BT01/0099EN",
+    "name": "Battle Deity Robo, Nightmare",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0099EN",
+      "Card Type": "Monster",
+      "World": "Generic",
+      "Attribute": "Battle Deity Robo",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "0",
+      "Ability/Effect": "-",
+      "Flavor Text": "Nobody knows, when and where the Battle Deity Robo are made.",
+      "Illustrator": "村瀬倫太郎"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0099.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0099EN"
+  },
+  {
+    "no": "H-BT01/0100EN",
+    "name": "Crimson Battler, Drum Bunker Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0100EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge & Put the top card of your deck into this card's soul]\n■ If you have a card equipped with \"Fist\" in its card name, this card gets [Penetrate].\n[Soulguard]",
+      "Flavor Text": "Scorching his body with flames, he pioneered his own fist technique!",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0100EN"
+  },
+  {
+    "no": "H-BT01/0101EN",
+    "name": "Demonic Demise Dragon, Azi Dahaka",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0101EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Dragon / Deity",
+      "Size": "4",
+      "Defense": "10000",
+      "Critical": "3",
+      "Power": "10000",
+      "Ability/Effect": "■[Call Cost][Put a card from your field into your drop zone & Pay 3 gauge]\n■ \"Erasure of History\" When this card attacks, it attacks all of your opponent's monsters and your opponent instead. When this card deals damage to your opponent, destroy all items on your opponent's field.\n■ When this card is destroyed, search your hand or deck for a \"Demonic Demise Sword, Aqulta Gwaneff\" and equip it. If you searched your deck, shuffle it.",
+      "Flavor Text": "I've thought about it hundreds of times. Do you have the resolution to destroy the world?",
+      "Illustrator": "北熊"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0101EN"
+  },
+  {
+    "no": "H-BT01/0102EN",
+    "name": "Twin Demon Dragon, Zahhak",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0102EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Dragon",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■ When this card enters the field, you may pay 2 life. If you do, search your deck for up to one \"Demonic Demise Dragon, Azi Dahaka\" or \"Dragon Throne\", put it into your hand, and shuffle your deck.",
+      "Flavor Text": "The third demon lord. Reborn, its demonic fate befalls onto a child of taboo.",
+      "Illustrator": "かにぱん"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0102EN"
+  },
+  {
+    "no": "H-BT01/0103EN",
+    "name": "Dragon Throne",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0103EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Set] （This card remains on the field.）\n■ You may only cast this card if your flag is \"Dragon Ein\".\n■ You may put monsters of up to a total of size 4 on your field. \n■ This card and items on your field cannot be returned to hand, nor destroyed.\n■ The ability of this card cannot be nullified.",
+      "Flavor Text": "I,  Kyoya Gaen! Shall decide this world's rules, order, and logic!",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0103EN"
+  },
+  {
+    "no": "H-BT01/0104EN",
+    "name": "Demonic Demise Sword, Aqulta Gwaneff",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0104EN",
+      "Card Type": "Item",
+      "World": "Darkness Dragon World",
+      "Attribute": "Dragon / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "6",
+      "Power": "12000",
+      "Ability/Effect": "■ You may not equip this card other than by the ability of \"Demonic Demise Dragon, Azi Dahaka\".\n■ For this turn, nullify the [Soulguard] of monsters this card attacks.\n■[Counter]【Act】 If your opponent's card attacks you alone, nullfiy the attack.",
+      "Flavor Text": "I believe in the future. That is why, I must destroy the present.",
+      "Illustrator": "真時未砂"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0104EN"
+  },
+  {
+    "no": "H-BT01/0105EN",
+    "name": "Dragon Ein",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0105EN",
+      "Card Type": "Flag",
+      "World": "-",
+      "Attribute": "-",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use cards with \"Dragon\" in its attribute, and &lt;Generic&gt; cards.\n■ Your initial hand becomes four cards, your initial gauge becomes two cards, and your initial life becomes 12!",
+      "Flavor Text": "-"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0105EN"
+  },
+  {
+    "no": "H-BT01/0106EN",
+    "name": "Super Armordragon, Vajra  Blaster Dragon",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0106EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "2",
+      "Power": "9000",
+      "Ability/Effect": "■ You may only call this card if you have four or more 《Red Dragon》 in your drop zone.\n■[Call Cost][Pay 3 gauge & Put the top card of your deck into this card's soul]\n■ When this card is attacked, for this turn, nullify the attacking card's [Penetrate].\n[Double Attack] [Soulguard]",
+      "Flavor Text": "",
+      "Illustrator": "DaisukeIzuka"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0106.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0106EN"
+  },
+  {
+    "no": "H-BT01/0107EN",
+    "name": "Loki the Ehrgeiz",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0107EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Asgard",
+      "Size": "0",
+      "Defense": "5000",
+      "Critical": "0",
+      "Power": "3000",
+      "Ability/Effect": "■ When this card enters the field, put all souls from a card on the field into its owner's drop zone.",
+      "Flavor Text": "",
+      "Illustrator": "末弥純"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0107.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0107EN"
+  },
+  {
+    "no": "H-BT01/0108EN",
+    "name": "Dragon Return System",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0108EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ [Set](This card remains on the field.)\n■ When a monster on your field is returned to your hand or deck, put the top card of your deck into your gauge. This ability only activates once per turn.\n■ If your life would become 0, put this card into your drop zone, and put the top card of your deck into your drop zone. If that card is a spell, your life becomes 2!\n■ You may only [Set] one \"Dragon Return System\" on your field.",
+      "Flavor Text": "",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0108.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0108EN"
+  },
+  {
+    "no": "H-BT01/0109EN",
+    "name": "Dragonblade, Drumsword",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0109EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Red Dragon / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Equip Cost] [Pay 1 life. If you do not have a monster with \"Drum\" in its card name on your field, pay another 1 life]\n■ When a monster on your field is returned to your hand or deck, for this turn, this card gets critical+1. This ability only activates once per turn.",
+      "Flavor Text": "",
+      "Illustrator": "デザイン：安達洋介/イラスト：みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0109.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0109EN"
+  },
+  {
+    "no": "H-BT01/0110EN",
+    "name": "Fang Slade Drum",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0110EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "[Move] （At the beginning of each player's attack phase, if this card is on the field, you may move this card to an open monster area.)",
+      "Flavor Text": "",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0110.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0110EN"
+  },
+  {
+    "no": "H-BT01/0111EN",
+    "name": "Moon Wolf, Managarmr",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0111EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Asgard",
+      "Size": "3",
+      "Defense": "6000",
+      "Critical": "3",
+      "Power": "9000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■ This card on the field is not affected by the effects of \"Gleipnir\"and can attack.\n[Penetrate]",
+      "Flavor Text": "",
+      "Illustrator": "末弥純"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0111.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0111EN"
+  },
+  {
+    "no": "H-BT01/0112EN",
+    "name": "Frost Wall, Nevel Vans",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0112EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Asgard / Water",
+      "Size": "0",
+      "Defense": "1000",
+      "Critical": "0",
+      "Power": "0",
+      "Ability/Effect": "■ If another 《Asgard》 monster is on your field and this card is in your center, this card cannot be destroyed by an attack.",
+      "Flavor Text": "",
+      "Illustrator": "末弥純"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0112.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0112EN"
+  },
+  {
+    "no": "H-BT01/0113EN",
+    "name": "Red Dragon Shield",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0113EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Red Dragon / Fire Power / Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card during an attack on your opponent's turn and if you do not have a monster in your center.\n■[Cast Cost][Pay 2 gauge]\n■[Counter] Nullify the attack and deal 1 damage to your opponent!",
+      "Flavor Text": "",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0113.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0113EN"
+  },
+  {
+    "no": "H-BT01/0114EN",
+    "name": "Ice Emperor, Thrudgelmir",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0114EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Asgard / Water",
+      "Size": "2",
+      "Defense": "2000",
+      "Critical": "3",
+      "Power": "6000",
+      "Ability/Effect": "-",
+      "Flavor Text": "",
+      "Illustrator": "末弥純"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0114.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0114EN"
+  },
+  {
+    "no": "H-BT01/0115EN",
+    "name": "Secret Army of the Divine King, Vodan Shadow",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0115EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Asgard",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■ When this card enters the field, you may use one of the following abilities.\n・ Choose a 《Weapon》 from your drop zone and equip it by paying its Equip Cost@.\n・ Choose a spell with [Set] from your drop zone and cast it by paying its [Cast Cost].",
+      "Flavor Text": "",
+      "Illustrator": "末弥純"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0115.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0115EN"
+  },
+  {
+    "no": "H-BT01/0116EN",
+    "name": "Horn of Demise, Gjallarhorn",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-BT01/0116EN",
+      "Card Type": "Spell",
+      "World": "Legend World",
+      "Attribute": "Spell",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast cost][Pay 1 gauge]\n■ Search your deck for up to one \"Great Spell, Fimbulwinter\", put it into your hand, and shuffle your deck.",
+      "Flavor Text": "",
+      "Illustrator": "真時未砂"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/hbt_01_0116.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-BT01/0116EN"
+  }
+]

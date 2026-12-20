@@ -1,0 +1,83 @@
+{
+  "attribution": "Future Card Buddyfight Wiki contributors, CC BY-SA; see each source page for revision history.",
+  "releases": [
+    {
+      "code": "H-SD01",
+      "records": 17,
+      "publisher": 17,
+      "wiki": 0
+    },
+    {
+      "code": "H-SD02",
+      "records": 17,
+      "publisher": 17,
+      "wiki": 0
+    },
+    {
+      "code": "H-BT01",
+      "records": 116,
+      "publisher": 116,
+      "wiki": 0
+    },
+    {
+      "code": "H-EB01",
+      "records": 66,
+      "publisher": 66,
+      "wiki": 0
+    },
+    {
+      "code": "H-TD01",
+      "records": 18,
+      "publisher": 18,
+      "wiki": 0
+    },
+    {
+      "code": "H-TD02",
+      "records": 17,
+      "publisher": 17,
+      "wiki": 0
+    },
+    {
+      "code": "H-BT02",
+      "records": 122,
+      "publisher": 122,
+      "wiki": 0
+    },
+    {
+      "code": "H-EB02",
+      "records": 69,
+      "publisher": 4,
+      "wiki": 65
+    },
+    {
+      "code": "H-EB03",
+      "records": 66,
+      "publisher": 0,
+      "wiki": 66
+    },
+    {
+      "code": "H-BT03",
+      "records": 135,
+      "publisher": 0,
+      "wiki": 135
+    },
+    {
+      "code": "H-EB04",
+      "records": 108,
+      "publisher": 0,
+      "wiki": 108
+    },
+    {
+      "code": "H-BT04",
+      "records": 122,
+      "publisher": 0,
+      "wiki": 122
+    },
+    {
+      "code": "H-PP01",
+      "records": 77,
+      "publisher": 0,
+      "wiki": 77
+    }
+  ]
+}

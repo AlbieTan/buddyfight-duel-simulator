@@ -1,0 +1,1388 @@
+[
+  {
+    "no": "H-PP01/0001EN",
+    "name": "INV First Omni Beast Lord, Kage Ziun",
+    "fields": {
+      "Card No.": "H-PP01/0001EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Skull Warrior",
+      "Size": "3",
+      "Power": "6000",
+      "Defense": "1000",
+      "Critical": "4",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 1 gauge]\r\n\n[Counter][Act] You may pay 1 gauge. If you do, for this turn, this card's attack cannot be nullified if it is attacking alone."
+    },
+    "image": "X-SS01-0044.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_First_Omni_Beast_Lord%2C_Kage_Ziun",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0002EN",
+    "name": "INV Second Omni Demon Lord, Death Asmodai",
+    "fields": {
+      "Card No.": "H-PP01/0002EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars / Demon Lord",
+      "Size": "3",
+      "Power": "50000",
+      "Defense": "10000",
+      "Critical": "3",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 2 gauge]\r\n\nWhen this card is destroyed, put the top three cards of your deck into your drop zone. Call up to three monsters from among them on separate areas without paying the [Call Cost].\r\n\n[Penetrate] [Lifelink 2]"
+    },
+    "image": "X-SS01-0045.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Second_Omni_Demon_Lord%2C_Death_Asmodai",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0003EN",
+    "name": "INV Third Omni Water Lord, Dark Miserea",
+    "fields": {
+      "Card No.": "H-PP01/0003EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Demon Lord / Water",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 2 gauge & Put up to one spell from your drop zone into this card's soul]\r\n\nWhen this card is destroyed, you gain 1 life!\r\n\n[Move] [Soulguard]"
+    },
+    "image": "X-SS01-0046.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Third_Omni_Water_Lord%2C_Dark_Miserea",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0004EN",
+    "name": "INV Fourth Omni Fire Lord, Venom Nova",
+    "fields": {
+      "Card No.": "H-PP01/0004EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits / Fire",
+      "Size": "3",
+      "Power": "9000",
+      "Defense": "6000",
+      "Critical": "3",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 2 gauge]\r\n\nIf this card would leave the field, you may pay 2 gauge, if you do, this card remains on the field!\r\n\n[Penetrate] [Lifelink 5]"
+    },
+    "image": "X-SS01-0047.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Fourth_Omni_Fire_Lord%2C_Venom_Nova",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0005EN",
+    "name": "INV Fifth Omni Dragon Lord, Crazed Tenbu",
+    "fields": {
+      "Card No.": "H-PP01/0005EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "3",
+      "Power": "6000",
+      "Defense": "6000",
+      "Critical": "3",
+      "Ability/Effect": "[Omni Lord] \r\n\n[Call Cost] [Pay 2 gauge]\r\n\nWhen this card enters the field, choose a monster or item on your opponent's field, put a soul from that card into his or her drop zone, and destroy that card."
+    },
+    "image": "X-SS01-0048.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Fifth_Omni_Dragon_Lord%2C_Crazed_Tenbu",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0006EN",
+    "name": "INV Sixth Omni Storm Lord, Catastrophe Cord",
+    "fields": {
+      "Card No.": "H-PP01/0006EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "2",
+      "Power": "7000",
+      "Defense": "2000",
+      "Critical": "3",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 2 gauge & Put the top card of your deck into this card's soul]\r\n\n[Act] Pay 2 gauge. If you do, search your deck for a card, put it into this card's soul, and shuffle your deck.\r\n\n[Move] [Soulguard]"
+    },
+    "image": "X-SS01-0049.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Sixth_Omni_Storm_Lord%2C_Catastrophe_Cord",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0007EN",
+    "name": "INV Seventh Omni Earth Lord, Twilight Count",
+    "fields": {
+      "Card No.": "H-PP01/0007EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal",
+      "Size": "0",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "[Omni Lord]\r\n\nWhen you are dealt damage, you gain 1 life, and deal 1 damage to your opponent! This ability only activates once per turn."
+    },
+    "image": "X-SS01-0050.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Seventh_Omni_Earth_Lord%2C_Twilight_Count",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0008EN",
+    "name": "INV Eighth Omni Deity Lord, Devilgadez",
+    "fields": {
+      "Card No.": "H-PP01/0008EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Deity",
+      "Size": "3",
+      "Power": "10000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 3 gauge]\r\n\nWhen this card enters the field, put the top card of your deck into this card's soul. \r\n\nWhen this card attacks, deal 1 damage to your opponent!\r\n\n[Double Attack] [Soulguard] [Lifelink 3]"
+    },
+    "image": "X-SS01-0051.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Eighth_Omni_Deity_Lord%2C_Devilgadez",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0009EN",
+    "name": "Ninth Omni Brave Lord, Mukuro",
+    "fields": {
+      "Card No.": "H-PP01/0009EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Omni Lord]\r\n\nAt the end of the battle of this card, if you have no monsters on your field, you may pay 1 gauge. If you do, [Stand] this card, and for this turn, this card gets critical+1! You may only use this ability once per turn.\r\n\n[Transform] [Pay 1 gauge]"
+    },
+    "image": "X-SS01-0020.png",
+    "source": "https://buddyfight.fandom.com/wiki/Ninth_Omni_Brave_Lord%2C_Mukuro",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0010EN",
+    "name": "Kazuchika Okada!!",
+    "fields": {
+      "Card No.": "H-PP01/0010EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Official Strongest Supporter",
+      "Size": "3",
+      "Power": "6000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge & Put the top card of your deck into this card's soul]\r\n\n\"Rainmaker\" When this card attacks, if you have 5 life or less, you may discard a card from your hand. If you do, deal 2 damage to your opponent!\r\n\n[Move] [Penetrate] [Soulguard]"
+    },
+    "image": "H-PP01-0010EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Kazuchika_Okada!!",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0011EN",
+    "name": "Armorknight Black Drake \"A\"",
+    "fields": {
+      "Card No.": "H-PP01/0011EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight",
+      "Size": "3",
+      "Power": "8000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge & Put the top card of your deck into this card's soul]\r\n\nFor each card in the souls of cards on your field, the size of this card on your field is reduced by 1.\r\nWhen this card attacks, if there are a total of three or more cards in the souls of cards on your field, for this turn, this card gets [Double Attack].\r\n\n[Penetrate]"
+    },
+    "image": "H-PP01-0011EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Armorknight_Black_Drake_%22A%22",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0012EN",
+    "name": "Boy Transformation! Asmodai",
+    "fields": {
+      "Card No.": "H-PP01/0012EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "0",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "When this card enters the field, you may discard a card from your hand. If you do, return a card on your opponent's field into his or her hand."
+    },
+    "image": "H-PP01-0012EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Boy_Transformation!_Asmodai",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0013EN",
+    "name": "Crystal Dragon, Adamanquartz",
+    "fields": {
+      "Card No.": "H-PP01/0013EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon",
+      "Size": "3",
+      "Power": "9000",
+      "Defense": "7000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\n[Act] Pay 1 gauge. If you do, call a size 1 or less  monster from your drop zone without paying its [Call Cost] to an area without this card. That card becomes a size 0 until it leaves the field.\r\n\n[Double Attack] [Lifelink 2]"
+    },
+    "image": "H-PP01-0013EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Crystal_Dragon%2C_Adamanquartz",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0014EN",
+    "name": "Marchioness, Elizabeth",
+    "fields": {
+      "Card No.": "H-PP01/0014EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Act] “Absolute Queen’s Dominance” Put 1 «Wydar Sarkal» monster on your field into the drop zone. If you do, choose a size 1 or less «Wydar Sarkal» monster in your drop zone and call it by paying its call cost. You may only use “Absolute Queen’s Dominance” once per turn."
+    },
+    "image": "H-PP01-0014.png",
+    "source": "https://buddyfight.fandom.com/wiki/Marchioness%2C_Elizabeth",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0015EN",
+    "name": "Void Omni Wicked Lord, Negulbalz",
+    "fields": {
+      "Card No.": "H-PP01/0015EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon / Deep / Destruction",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 1 gauge]\r\n\nWhen a monster on your opponent's field is destroyed, deal damage to your opponent equal to the size of that card!"
+    },
+    "image": "X-SS01-0052.png",
+    "source": "https://buddyfight.fandom.com/wiki/Void_Omni_Wicked_Lord%2C_Negulbalz",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0016EN",
+    "name": "Death Trap",
+    "fields": {
+      "Card No.": "H-PP01/0016EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Destruction",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 life]\r\n\nDestroy a monster on your opponent's field. If the destroyed monster is size 2 or less, you may pay 1 gauge. If you do, return this card to your hand."
+    },
+    "image": "HPP_01_016.jpeg",
+    "source": "https://buddyfight.fandom.com/wiki/Death_Trap",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0017EN",
+    "name": "Captain Answer, \"Overlord\"",
+    "fields": {
+      "Card No.": "H-PP01/0017EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "3",
+      "Power": "8000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\n[Act] Put the top card of your opponent's deck into his or her drop zone. If that card is a monster, for this turn, this card gets [Double Attack]. If that card is a spell and you pay 1 gauge, destroy a monster or item on your opponent's field. You may only use this ability once per turn.\r\n\n[Transform] [Pay 2 gauge]"
+    },
+    "image": "H-PP01-0017EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Captain_Answer%2C_%22Overlord%22",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0018EN",
+    "name": "Great Dragonarms, the Main Force",
+    "fields": {
+      "Card No.": "H-PP01/0018EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Dragonarms",
+      "Size": "3",
+      "Power": "4000",
+      "Defense": "6000",
+      "Critical": "3",
+      "Ability/Effect": "{{Call Cost|Pay 2 gauge}}\n{{Counter}} {{Act}} {{AN|Force Liberate}} If this card is in the soul of a {{AT|Neodragon|S}}, you may pay 1 gauge. If you do, for this turn, the next time that 《Neodragon》 would be destroyed, that 《Neodragon》 remains on the field. {{Once|AN}}\n[Crossnize]"
+    },
+    "image": "X-SS02-0008.png",
+    "source": "https://buddyfight.fandom.com/wiki/Great_Dragonarms%2C_the_Main_Force",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0019EN",
+    "name": "Fifth Omni Armored Dragon, Flame Summoner Rando",
+    "fields": {
+      "Card No.": "H-PP01/0019EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "Ability / Effect:\r\n\n[Call Cost] [Pay 1 gauge]\r\n\nWhen this card enters the field, you may put up to one monster with \"Fifth Omni\" in its card name from your drop zone into your hand. If you do, you take 1 damage."
+    },
+    "image": "H-PP01-0019EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Armored_Dragon%2C_Flame_Summoner_Rando",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0020EN",
+    "name": "Dragoguts!",
+    "fields": {
+      "Card No.": "H-PP01/0020EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Recovery",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [You take 1 damage!]\r\n\n[Counter] You gain 3 life!"
+    },
+    "image": "X-BT02A-SS01-0010EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragoguts!",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0021EN",
+    "name": "Mythical Dragon, Perger",
+    "fields": {
+      "Card No.": "H-PP01/0021EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Hundred Demons",
+      "Size": "3",
+      "Power": "7000",
+      "Defense": "6000",
+      "Critical": "3",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\n“Thunder Mine” When you opponent uses a spell, deal 1 damage to your opponent! This ability only activates once per turn.\r\n\n[Penetrate]"
+    },
+    "image": "H-PP01-0021.png",
+    "source": "https://buddyfight.fandom.com/wiki/Mythical_Dragon%2C_Perger",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0022EN",
+    "name": "Eighth Omni Duel Dragon, Speardos",
+    "fields": {
+      "Card No.": "H-PP01/0022EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "[Act] Pay 1 gauge. If you do, put this card on the field into the soul of another «Duel Dragon» on your field.\r\n\nIf this card is in the soul of your «Duel Dragon», that «Duel Dragon» gets [Penetrate]."
+    },
+    "image": "H-PP01-0022EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Eighth_Omni_Duel_Dragon%2C_Speardos",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0023EN",
+    "name": "Amassed Spinning Aura",
+    "fields": {
+      "Card No.": "H-PP01/0023EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Charge / Draw",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Place the top card of your deck into the gauge. Then, if you have 6 life or less, draw a card. You may only cast “Spiral Spirit Collection” once per turn."
+    },
+    "image": "H-PP01-0023EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Amassed_Spinning_Aura",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0024EN",
+    "name": "BAR King Solomon",
+    "fields": {
+      "Card No.": "H-PP01/0024EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 gauge]\r\n\n[Set] (This card remains on the field.)\r\n\nDuring your opponent’s turn outside of their Start Phase, when the amount of cards in their hand increases, you may choose 1 card in your opponent’s hand and discard it. This ability only activates once per turn.\r\n\nYou may only set one “BAR King Solomon” on the field."
+    },
+    "image": "H-PP01-0024E.png",
+    "source": "https://buddyfight.fandom.com/wiki/BAR_King_Solomon",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0025EN",
+    "name": "Fire Ploy Ninja, Toranosuke",
+    "fields": {
+      "Card No.": "H-PP01/0025EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja / Fire",
+      "Size": "2",
+      "Power": "4000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "When this card enters the field, if you have a «Ninja Arts» on your field, destroy a monster on your opponent's field!\r\n\n[Move]"
+    },
+    "image": "H-PP01-0025EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Fire_Ploy_Ninja%2C_Toranosuke",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0026EN",
+    "name": "Demon Way, Jugonrensa",
+    "fields": {
+      "Card No.": "H-PP01/0026EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Demon Way",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Put the top card of your deck into your gauge. Then, if you have two or more «Skull Warrior» on your field, draw a card. If you have three or more, you gain 1 life! You may only cast \"Demon Way, Jugonrensa\" once per turn!"
+    },
+    "image": "H-PP01-0026EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Demon_Way%2C_Jugonrensa",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0027EN",
+    "name": "Dragon Kid, Zack",
+    "fields": {
+      "Card No.": "H-PP01/0027EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "0",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "You may only call this card if you have a size 3 «Raging Spirits» on the field.\r\n\nWhen this card enters the field, put the top card of your deck into the gauge."
+    },
+    "image": "H-PP01-0027EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragon_Kid%2C_Zack",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0028EN",
+    "name": "Trap Room",
+    "fields": {
+      "Card No.": "H-PP01/0028EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Trap / Destruction",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 2 gauge]\r\n\nIf you have an «Adventurer» on your field, destroy an item on your opponent’s field. If you have a «Dungeon Enemy» on your field, destroy a spell on your opponent’s field. If you have a «Demon Lord» on your field, destroy a monster on your opponent’s field."
+    },
+    "image": "H-PP01-0028EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Trap_Room",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0029EN",
+    "name": "Flying Duchmon",
+    "fields": {
+      "Card No.": "H-PP01/0029EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Hero / Hundred Demons",
+      "Size": "3",
+      "Power": "9000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\nWhen this card enters the field, place a monster from your deck into the drop zone then shuffle your deck.\r\n\n[Double Attack]"
+    },
+    "image": "H-PP01-0029EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Flying_Duchmon",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0030EN",
+    "name": "Deity of Buddyfight Realm (Self-Proclaimed), Goddo★Funayama",
+    "fields": {
+      "Card No.": "H-PP01/0030EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Deity",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "\"Wha-wha-Whassup\" When this card enters the field, both players may say \"Wha-Wha-Whassup\". The player who said it gains 1 life, and discards a card from his or her hand. The player who did not said it puts the top card of his or her deck into his or her gauge!"
+    },
+    "image": "H-PP01-0030EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Deity_of_Buddyfight_Realm_(Self-Proclaimed)%2C_Goddo%E2%98%85Funayama",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0031EN",
+    "name": "Gemini Castor & Pollux",
+    "fields": {
+      "Card No.": "H-PP01/0031EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Star",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "When this card enters the field from your hand, you may pay 1 gauge. If you do, search your deck for up to one \"Gemini Castor & Pollux\", call it, and shuffle your deck."
+    },
+    "image": "H-PP01-0031EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Gemini_Castor_%26_Pollux",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0032EN",
+    "name": "Nausciss Gard",
+    "fields": {
+      "Card No.": "H-PP01/0032EN",
+      "Card Type": "Spell",
+      "World": "Legend World",
+      "Attribute": "Rune",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Discard a card from your hand, then choose a Size 0 monster from your drop zone and add it to your hand. You may only cast “Naudhiz Gard” once per turn."
+    },
+    "image": "H-PP01-0032EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Nausciss_Gard",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0033EN",
+    "name": "Servant of the Wicked Lord, Nightmare",
+    "fields": {
+      "Card No.": "H-PP01/0033EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon / Destruction",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\nWhen this card enters the field, put up to one «Destruction» from your drop zone into your hand."
+    },
+    "image": "H-PP01-0033EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Servant_of_the_Wicked_Lord%2C_Nightmare",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0034EN",
+    "name": "Gate Guider, Stiju",
+    "fields": {
+      "Card No.": "H-PP01/0034EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Deep",
+      "Size": "0",
+      "Power": "1000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "\"Shadow Dive\" This card can attack your opponent even if there is a monster in your opponent's center!\r\n\n[Lifelink 1]"
+    },
+    "image": "H-PP01-0034EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Gate_Guider%2C_Stiju",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0035EN",
+    "name": "Blue Valor, Lord Lancer",
+    "fields": {
+      "Card No.": "H-PP01/0035EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "[Counter] [Act] If you are not [Transform] into this card, you may pay the [Transform] cost, if you do you may [Transform] into this card from the field.\r\n\n[Transform] [Pay 1 gauge]"
+    },
+    "image": "H-PP01-0035.png",
+    "source": "https://buddyfight.fandom.com/wiki/Blue_Valor%2C_Lord_Lancer",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0036EN",
+    "name": "Shadow Hero, Weiss",
+    "fields": {
+      "Card No.": "H-PP01/0036EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\nWhen this card enters the field, you may discard a «Darkhero» from your hand. If you do, destroy an item on your opponent's field.\r\n\nAt the end of the battle of this card, return this card to your hand!"
+    },
+    "image": "HPP_01_0036.jpeg",
+    "source": "https://buddyfight.fandom.com/wiki/Shadow_Hero%2C_Weiss",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0037EN",
+    "name": "Hold Star, Envelope",
+    "fields": {
+      "Card No.": "H-PP01/0037EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] Pay 2 gauge & Put the top card of your deck into this card's soul]\r\n\nWhen this card attacks and destroys your opponent's monster, put up to one \"Dragonarms\" from your drop zone into this card's soul. \r\n\n[Soulguard]"
+    },
+    "image": "H-PP01-0037EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hold_Star%2C_Envelope",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0038EN",
+    "name": "Cosmo Saber, Dark Matter",
+    "fields": {
+      "Card No.": "H-PP01/0038EN",
+      "Card Type": "Item",
+      "World": "Star Dragon World",
+      "Attribute": "Star / Weapon",
+      "Size": "-",
+      "Power": "3000",
+      "Defense": "-",
+      "Critical": "2",
+      "Ability/Effect": "[Equip Cost] [Pay 1 gauge & Pay 1 life]\r\n\nThis card can attack even if there is a monster in your center."
+    },
+    "image": "H-PP01-0038EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Cosmo_Saber%2C_Dark_Matter",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0039EN",
+    "name": "Dragon Knight, Nataku",
+    "fields": {
+      "Card No.": "H-PP01/0039EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "When this card enters the field and you have another «Dragon Knight» on the field, choose an item in your drop zone and equip it by paying its [Equip Cost]."
+    },
+    "image": "H-PP01-0039EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragon_Knight%2C_Nataku",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0040EN",
+    "name": "Knight Assault",
+    "fields": {
+      "Card No.": "H-PP01/0040EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Choose a «Dragon Knight» on your field. For this turn, if that card is the only card attacking, its attack cannot be nullified."
+    },
+    "image": "H-PP01-0040EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Knight_Assault",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0041EN",
+    "name": "Armorknight Evil Eye",
+    "fields": {
+      "Card No.": "H-PP01/0041EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight / Hundred Demons",
+      "Size": "0",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "\"Thunder Mine\" When a monster with [Move] enters your opponent’s field or when a monster on your opponent’s field uses [Move], deal 1 damage to your opponent! This ability only activates once per turn."
+    },
+    "image": "H-PP01-0041EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Armorknight_Evil_Eye",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0042EN",
+    "name": "Bound Ruler Fist",
+    "fields": {
+      "Card No.": "H-PP01/0042EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Battle Aura",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] Choose an «Duel Dragon» in battle, and for this battle, give it power+3000, defense+3000, and Counterattack! (Counterattack: If this monster is still on the field after an attack, choose a monster that attacked with defense less than or equal to this monster's power, and destroy it.)"
+    },
+    "image": "H-PP01-0042EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Bound_Ruler_Fist",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0043EN",
+    "name": "Eighth Omni Spear, Stormthrust",
+    "fields": {
+      "Card No.": "H-PP01/0043EN",
+      "Card Type": "Item",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Weapon",
+      "Size": "-",
+      "Power": "6000",
+      "Defense": "-",
+      "Critical": "2",
+      "Ability/Effect": "[Equip Cost] [Pay 1 gauge & Pay 1 life]\r\nWhen this attacks and destroys your opponent's monster, for this turn, this card gets [Double Attack]."
+    },
+    "image": "H-PP01-0043EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Eighth_Omni_Spear%2C_Stormthrust",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0044EN",
+    "name": "Demon Dealer, Haagenti",
+    "fields": {
+      "Card No.": "H-PP01/0044EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "When this card enters the field due to an effect, put the top card of your deck into the gauge and gain +1 life."
+    },
+    "image": "H-PP01-0044EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Demon_Dealer%2C_Haagenti",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0045EN",
+    "name": "On Fleek!",
+    "fields": {
+      "Card No.": "H-PP01/0045EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Enhance",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 Life]\r\n\nPut this card into the soul of a originally size 2 or higher «72 Pillars» monster.\r\n\nWhen this card is in the soul of a «72 Pillars» monster, that monster gets power +1000, defense +1000 and [Soulguard]."
+    },
+    "image": "H-PP01-0045EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/On_Fleek!",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0046EN",
+    "name": "Great Spell, Demon’s Concert",
+    "fields": {
+      "Card No.": "H-PP01/0046EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "72 Pillars / Destruction",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "This card’s [Cast Cost] is reduced by 1 gauge for each «72 Pillars» on your field.\r\n\n[Cast Cost] [Pay 6 gauge]\r\n\n[Counter] Destroy all monsters on your opponent’s field!"
+    },
+    "image": "H-PP01-0046EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Great_Spell%2C_Demon%E2%80%99s_Concert",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0047EN",
+    "name": "Elusive Phantom, Kirimogura",
+    "fields": {
+      "Card No.": "H-PP01/0047EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Skull Warrior / Hundred Demons",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "1000",
+      "Critical": "3",
+      "Ability/Effect": "When this card enters the field, put a card from your opponent's gauge into his or her drop zone.\r\nAt end of turn, destroy this card."
+    },
+    "image": "H-PP01-0047EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Elusive_Phantom%2C_Kirimogura",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0048EN",
+    "name": "Song Heart Ninja, Kogetsu",
+    "fields": {
+      "Card No.": "H-PP01/0048EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja / Hundred Demons",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "When this card deals damage to your opponent, choose up to two cards from your opponent's drop zone, and put them on the bottom of his or her deck in any order.\r\n\n\"Thunder Mine\" When a size 2 monster enters your opponent's field, deal 1 damage to your opponent!. This ability only activates once per turn."
+    },
+    "image": "H-PP01-0048EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Song_Heart_Ninja%2C_Kogetsu",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0049EN",
+    "name": "First Omni Beast Messenger, Goishi Goma",
+    "fields": {
+      "Card No.": "H-PP01/0049EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Skull Warrior",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "If a size 2 or greater \"Katana World\" monster would be called from your hand, its [Call Cost] is reduced by 1 gauge."
+    },
+    "image": "H-PP01-0049EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/First_Omni_Beast_Messenger%2C_Goishi_Goma",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0050EN",
+    "name": "Water Ploy, Kyokusuinoen",
+    "fields": {
+      "Card No.": "H-PP01/0050EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Ninja Arts / Demon Way / Water",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card when a monster on your field is destroyed.\r\n\n[Counter] Put either a \"Water\" monster or a size 1 or less monster from your drop zone into your hand."
+    },
+    "image": "H-PP01-0050EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Water_Ploy%2C_Kyokusuinoen",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0051EN",
+    "name": "Ninja Blade, Chirizakura",
+    "fields": {
+      "Card No.": "H-PP01/0051EN",
+      "Card Type": "Item",
+      "World": "Katana World",
+      "Attribute": "Weapon",
+      "Size": "-",
+      "Power": "2000",
+      "Defense": "-",
+      "Critical": "2",
+      "Ability/Effect": "[Counter][Act] During your attack phase, destroy a monster on your field. If you do, for this turn, this card gets power+5000!"
+    },
+    "image": "H-PP01-0051EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Ninja_Blade%2C_Chirizakura",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0052EN",
+    "name": "Death Reanimated, Dragon Reborn",
+    "fields": {
+      "Card No.": "H-PP01/0052EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have 5 life or less.\r\nDiscard your entire hand, then draw three cards! You may only cast \"Undead Dragon Reincarnation\" once per turn. (You can cast this card even if you do not have any cards in hand!)"
+    },
+    "image": "H-PP01-0052EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Death_Reanimated%2C_Dragon_Reborn",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0053EN",
+    "name": "Enduring Hardships and Dragons",
+    "fields": {
+      "Card No.": "H-PP01/0053EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have a size 3 monster on your field.\r\n\n[Counter] The next time damage would be dealt to you this turn, it is reduced by 3."
+    },
+    "image": "H-PP01-0053EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Enduring_Hardships_and_Dragons",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0054EN",
+    "name": "Poison Flame Armor, Mushibami",
+    "fields": {
+      "Card No.": "H-PP01/0054EN",
+      "Card Type": "Item",
+      "World": "Ancient World",
+      "Attribute": "Weapon",
+      "Size": "-",
+      "Power": "3000",
+      "Defense": "-",
+      "Critical": "1",
+      "Ability/Effect": "[Act] Pay 1 life. If you do, deal 1 damage to your opponent! You may only use this ability once per turn."
+    },
+    "image": "H-PP01-0054EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Poison_Flame_Armor%2C_Mushibami",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0055EN",
+    "name": "Shadow Break Knight, Leonid",
+    "fields": {
+      "Card No.": "H-PP01/0055EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Knight",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\nWhen this card attacks, if you have an «Adventurer» item equipped, for this turn, this card gets \n[Penetrate], and if you have two items equipped, this card gets [Double Attack]!"
+    },
+    "image": "H-PP01-0055EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Shadow_Break_Knight%2C_Leonid",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0056EN",
+    "name": "Blessing of Nereus",
+    "fields": {
+      "Card No.": "H-PP01/0056EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Enhance",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Put this card into the soul of a «Dungeon Enemy» monster on your field.\r\n\nIf this card is in the soul of a monster, that monster gets power+3000."
+    },
+    "image": "H-PP01-0056EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Blessing_of_Nereus",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0057EN",
+    "name": "Enemin Gold α",
+    "fields": {
+      "Card No.": "H-PP01/0057EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Enhance",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] Choose a «Dungeon Enemy» monster on your field, and for this turn, that monster gets power+1000, defense+1000, and [Counterattack]!"
+    },
+    "image": "H-PP01-0057EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Enemin_Gold_%CE%B1",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0058EN",
+    "name": "A Fleeting Dream",
+    "fields": {
+      "Card No.": "H-PP01/0058EN",
+      "Card Type": "Spell",
+      "World": "Legend World",
+      "Attribute": "Hero",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "{{Cast Cost|Pay 1 gauge}}\n{{Set|Text}}\nWhen a size 2 or greater  monster enters your field, call up to one size 1 or less 《Hero》 monster from your deck by paying its {{Call Cost}}, and shuffle your deck. {{Once|1}}\n{{Once|Set}}"
+    },
+    "image": "H-PP01-0058EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/A_Fleeting_Dream",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0059EN",
+    "name": "Magic Sword, Azoth",
+    "fields": {
+      "Card No.": "H-PP01/0059EN",
+      "Card Type": "Item",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal / Weapon",
+      "Size": "-",
+      "Power": "1000",
+      "Defense": "-",
+      "Critical": "1",
+      "Ability/Effect": "[Equip Cost] [Pay 1 gauge]\r\n\nThis card can attack even if there is a «Wydar Sarkal» monster in your center.\r\n\nOther than damage dealt by an attack, damage dealt to you is reduced by 1."
+    },
+    "image": "H-PP01-0059EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Magic_Sword%2C_Azoth",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0060EN",
+    "name": "Deadly Boost",
+    "fields": {
+      "Card No.": "H-PP01/0060EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Deep / Charge",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] Put the top three cards of your deck into your gauge. At the end of turn, put all cards from your gauge into your drop zone. You may only cast \"Deadly Boost\" once per turn."
+    },
+    "image": "H-PP01-0060EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Deadly_Boost",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0061EN",
+    "name": "Ability Shift",
+    "fields": {
+      "Card No.": "H-PP01/0061EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Deep",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] Choose a monster on your field in battle, and for this battle, the defense of that card is increased by its power."
+    },
+    "image": "H-PP01-0061EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Ability_Shift",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0062EN",
+    "name": "Rampage Express, Gundiesel",
+    "fields": {
+      "Card No.": "H-PP01/0062EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine / Darkhero",
+      "Size": "2",
+      "Power": "7000",
+      "Defense": "4000",
+      "Critical": "2",
+      "Ability/Effect": "At the end of the battle of this card, destroy this card.\r\n\n[Penetrate]"
+    },
+    "image": "H-PP01-0062EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Rampage_Express%2C_Gundiesel",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0063EN",
+    "name": "Noble of Darkness, Killnight",
+    "fields": {
+      "Card No.": "H-PP01/0063EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "When this card is put into your drop zone from hand, either put the top card of your deck in your gauge, or put a card from your opponent's gauge into his or her drop zone.\r\n\nAt the end of the battle of this card, if you have a «Darkhero» item equipped, return this card to your hand."
+    },
+    "image": "H-PP01-0063EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Noble_of_Darkness%2C_Killnight",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0064EN",
+    "name": "It's About Time I Got Serious!",
+    "fields": {
+      "Card No.": "H-PP01/0064EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Draw",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this if you have 6 life or less.\r\n\n[Cast Cost] [Pay 1 gauge]\r\n\nDraw two cards. You may only cast \"It's About Time I Got Serious!\" once per turn."
+    },
+    "image": "D-SS03-0032.png",
+    "source": "https://buddyfight.fandom.com/wiki/It's_About_Time_I_Got_Serious!",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0065EN",
+    "name": "I Won't Die From Just That!",
+    "fields": {
+      "Card No.": "H-PP01/0065EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Destruction",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card during an attack phase when a monster leaves your field.\r\n\n[Cast Cost] [Pay 1 gauge]\r\n\n[Counter] Destroy a monster on your opponent's field."
+    },
+    "image": "H-PP01-0065EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/I_Won't_Die_From_Just_That!",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0066EN",
+    "name": "I've Seen Through Your Moves!",
+    "fields": {
+      "Card No.": "H-PP01/0066EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Defense",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card during an attack on your opponent's turn and if you do not have a monster in the center.\r\n\n[Counter] Nullify the attack."
+    },
+    "image": "X-UB02-0057.png",
+    "source": "https://buddyfight.fandom.com/wiki/I've_Seen_Through_Your_Moves!",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0067EN",
+    "name": "Spectrum Body",
+    "fields": {
+      "Card No.": "H-PP01/0067EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Charge / Move (Attribute){{!}}Move",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card during an attack on a size 2 or less monster without a soul on your field.\r\n[Counter] Return that monster to your hand, and put the top card of your deck into your gauge."
+    },
+    "image": "H-PP01-0067EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Spectrum_Body",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0068EN",
+    "name": "Automatic Save",
+    "fields": {
+      "Card No.": "H-PP01/0068EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Charge",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Put cards from the top of your deck into your gauge equal to the number of monsters on your field."
+    },
+    "image": "H-PP01-0068EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Automatic_Save",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0069EN",
+    "name": "INV First Omni Beast Lord, Kage Ziun",
+    "fields": {
+      "Card No.": "H-PP01/0069EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Skull Warrior",
+      "Size": "3",
+      "Power": "6000",
+      "Defense": "1000",
+      "Critical": "4",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 1 gauge]\r\n\n[Counter][Act] You may pay 1 gauge. If you do, for this turn, this card's attack cannot be nullified if it is attacking alone."
+    },
+    "image": "X-SS01-0044.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_First_Omni_Beast_Lord%2C_Kage_Ziun",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0070EN",
+    "name": "INV Second Omni Demon Lord, Death Asmodai",
+    "fields": {
+      "Card No.": "H-PP01/0070EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars / Demon Lord",
+      "Size": "3",
+      "Power": "50000",
+      "Defense": "10000",
+      "Critical": "3",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 2 gauge]\r\n\nWhen this card is destroyed, put the top three cards of your deck into your drop zone. Call up to three monsters from among them on separate areas without paying the [Call Cost].\r\n\n[Penetrate] [Lifelink 2]"
+    },
+    "image": "X-SS01-0045.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Second_Omni_Demon_Lord%2C_Death_Asmodai",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0071EN",
+    "name": "INV Third Omni Water Lord, Dark Miserea",
+    "fields": {
+      "Card No.": "H-PP01/0071EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Demon Lord / Water",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 2 gauge & Put up to one spell from your drop zone into this card's soul]\r\n\nWhen this card is destroyed, you gain 1 life!\r\n\n[Move] [Soulguard]"
+    },
+    "image": "X-SS01-0046.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Third_Omni_Water_Lord%2C_Dark_Miserea",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0072EN",
+    "name": "INV Fourth Omni Fire Lord, Venom Nova",
+    "fields": {
+      "Card No.": "H-PP01/0072EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits / Fire",
+      "Size": "3",
+      "Power": "9000",
+      "Defense": "6000",
+      "Critical": "3",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 2 gauge]\r\n\nIf this card would leave the field, you may pay 2 gauge, if you do, this card remains on the field!\r\n\n[Penetrate] [Lifelink 5]"
+    },
+    "image": "X-SS01-0047.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Fourth_Omni_Fire_Lord%2C_Venom_Nova",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0073EN",
+    "name": "INV Fifth Omni Dragon Lord, Crazed Tenbu",
+    "fields": {
+      "Card No.": "H-PP01/0073EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "3",
+      "Power": "6000",
+      "Defense": "6000",
+      "Critical": "3",
+      "Ability/Effect": "[Omni Lord] \r\n\n[Call Cost] [Pay 2 gauge]\r\n\nWhen this card enters the field, choose a monster or item on your opponent's field, put a soul from that card into his or her drop zone, and destroy that card."
+    },
+    "image": "X-SS01-0048.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Fifth_Omni_Dragon_Lord%2C_Crazed_Tenbu",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0074EN",
+    "name": "INV Sixth Omni Storm Lord, Catastrophe Cord",
+    "fields": {
+      "Card No.": "H-PP01/0074EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "2",
+      "Power": "7000",
+      "Defense": "2000",
+      "Critical": "3",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 2 gauge & Put the top card of your deck into this card's soul]\r\n\n[Act] Pay 2 gauge. If you do, search your deck for a card, put it into this card's soul, and shuffle your deck.\r\n\n[Move] [Soulguard]"
+    },
+    "image": "X-SS01-0049.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Sixth_Omni_Storm_Lord%2C_Catastrophe_Cord",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0075EN",
+    "name": "INV Seventh Omni Earth Lord, Twilight Count",
+    "fields": {
+      "Card No.": "H-PP01/0075EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal",
+      "Size": "0",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "[Omni Lord]\r\n\nWhen you are dealt damage, you gain 1 life, and deal 1 damage to your opponent! This ability only activates once per turn."
+    },
+    "image": "X-SS01-0050.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Seventh_Omni_Earth_Lord%2C_Twilight_Count",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0076EN",
+    "name": "INV Eighth Omni Deity Lord, Devilgadez",
+    "fields": {
+      "Card No.": "H-PP01/0076EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Deity",
+      "Size": "3",
+      "Power": "10000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 3 gauge]\r\n\nWhen this card enters the field, put the top card of your deck into this card's soul. \r\n\nWhen this card attacks, deal 1 damage to your opponent!\r\n\n[Double Attack] [Soulguard] [Lifelink 3]"
+    },
+    "image": "X-SS01-0051.png",
+    "source": "https://buddyfight.fandom.com/wiki/INV_Eighth_Omni_Deity_Lord%2C_Devilgadez",
+    "supplement": true
+  },
+  {
+    "no": "H-PP01/0077EN",
+    "name": "Ninth Omni Brave Lord, Mukuro",
+    "fields": {
+      "Card No.": "H-PP01/0077EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Omni Lord]\r\n\nAt the end of the battle of this card, if you have no monsters on your field, you may pay 1 gauge. If you do, [Stand] this card, and for this turn, this card gets critical+1! You may only use this ability once per turn.\r\n\n[Transform] [Pay 1 gauge]"
+    },
+    "image": "X-SS01-0020.png",
+    "source": "https://buddyfight.fandom.com/wiki/Ninth_Omni_Brave_Lord%2C_Mukuro",
+    "supplement": true
+  }
+]

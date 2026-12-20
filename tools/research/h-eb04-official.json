@@ -1,0 +1,1921 @@
+[
+  {
+    "no": "H-EB04/★☆☆☆☆EN",
+    "name": "Dragon World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Dragon World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Dragon World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/113646_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/113646/future-card-buddyfight-buddy-allstarsplus-dragon-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/☆★☆☆☆EN",
+    "name": "Dungeon World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Dungeon World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Dungeon World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/113647_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/113647/future-card-buddyfight-buddy-allstarsplus-dungeon-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/☆☆★☆☆EN",
+    "name": "Darkness Dragon World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Darkness Dragon World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Darkness Dragon World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/113648_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/113648/future-card-buddyfight-buddy-allstarsplus-darkness-dragon-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/☆☆☆★☆EN",
+    "name": "Star Dragon World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Star Dragon World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Star Dragon World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/113649_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/113649/future-card-buddyfight-buddy-allstarsplus-star-dragon-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/☆☆☆☆★EN",
+    "name": "Dragon Ein",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Dragon Ein",
+      "Attribute": "-",
+      "Ability/Effect": "You may use cards with Dragon in their attribute, and Generic cards. Your initial hand is four cards, gauge two and life 12."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/113650_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/113650/future-card-buddyfight-buddy-allstarsplus-dragon-ein",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0001EN",
+    "name": "Jackknife, \"Drum Bunker\"",
+    "fields": {
+      "Card No.": "H-EB04/0001EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "2",
+      "Power": "7000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge & Put this card on top of a monster with \"Jackknife\" or \"Drum\" in its card name on your field]\n\r\nIf there is a card with \"Jackknife\" in its card name in this card's soul, this gets [Move] and [Double Attack]. If there is a card with \"Drum\" in its card name in this card's soul, this gets critical+1, and [Penetrate].\n\r\n[Soulguard]"
+    },
+    "image": "H-EB04-0001EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Jackknife%2C_%22Drum_Bunker%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0002EN",
+    "name": "Art of Body Duplication! Asmodai",
+    "fields": {
+      "Card No.": "H-EB04/0002EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Counter] [Act] \"Art of Body Duplication!\" During your turn, you may put this card from your field into your drop zone. If you do, call a monster with \"Asmodai\" in its card name from your drop zone by paying its [Call Cost]. You may only use \"Art of Body Duplication!\" once per turn."
+    },
+    "image": "H-EB04-0002EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Art_of_Body_Duplication!_Asmodai",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0003EN",
+    "name": "Magical Beast Tamer, Kazane",
+    "fields": {
+      "Card No.": "H-EB04/0003EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer",
+      "Size": "1",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\n\r\nWhen this card attacks, if you have a \"Dungeon Enemy\" on your field, for this turn, this card gets [Double Attack]."
+    },
+    "image": "H-EB04-0003EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Magical_Beast_Tamer%2C_Kazane",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0004EN",
+    "name": "Star Guardian, Jackknife \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0004EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "3000",
+      "Critical": "1",
+      "Ability/Effect": "[Act] You may put a size 2 \"Neodragon\" from your drop zone on top of this card by paying its [Call Cost]."
+    },
+    "image": "H-EB04-0004EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Star_Guardian%2C_Jackknife_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0005EN",
+    "name": "Drum Bunker Dragon \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0005EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "\"GO, Towards Tomorrow!\" When a monster with \"Drum\" in its card name enters your field, if this card is in your drop zone, you may pay 1 gauge. If you do, put this card from your drop zone into the soul of that card, or call it. \"GO, Towards Tomorrow!\" only activates once per turn."
+    },
+    "image": "H-EB04-0005EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Drum_Bunker_Dragon_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0006EN",
+    "name": "Fifth Omni Dragon Lord, Tenbu \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0006EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "[Omni Lord] (You may use this card with all flags. You may have up to one \"Fifth Omni Dragon Lord, Tenbu \"SD\"\" in your deck if you use it with non-\"Dragon World\" flags.)\n\r\nWhen this card enters the field, either destroy a size 1 or less monster on your opponent's field or put a soul from a card on your opponent's field into his or her drop zone."
+    },
+    "image": "X-SS01-0016.png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Dragon_Lord%2C_Tenbu_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0007EN",
+    "name": "Nanomachine Ninja, Tsukikage \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0007EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "When this card enters the field, you may pay 1 gauge. If you do, call a monster with \"Byakuya\" in its card name from your drop zone by paying its [Call Cost].\n\r\nIf this card is in the soul of a \"Ninja\" monster, that monster gets power+1000 and defense+1000!"
+    },
+    "image": "H-EB04-0007EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Nanomachine_Ninja%2C_Tsukikage_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0008EN",
+    "name": "Count Dawn of the Distant Days",
+    "fields": {
+      "Card No.": "H-EB04/0008EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "[Omni Lord] (You may use this card with all flags. You may have up to one \"Count Dawn of the Distant Days\" in your deck if you use it with non-\"Legend World\" flags.)\n\r\nAt the end of the battle of this card, you may return this card to your hand."
+    },
+    "image": "H-EB04-0008EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Count_Dawn_of_the_Distant_Days",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0009EN",
+    "name": "Emissary of Ruin, Megiddo Death Tallica",
+    "fields": {
+      "Card No.": "H-EB04/0009EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon / Deep",
+      "Size": "3",
+      "Power": "12000",
+      "Defense": "4000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge & Put this card on top of a size 3 \"Deep\" monster on your field & Put the top three cards of your deck into this card's soul]\n\r\nWhen this card is attacked or when this card would leave the field, you may put two cards from this card's soul to the bottom of your deck to nullify that attack, or prevent this card from leaving the field.\n\r\nThis card cannot get Soulguard.\n\r\n[Double Attack]"
+    },
+    "image": "H-EB04-0009EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Emissary_of_Ruin%2C_Megiddo_Death_Tallica",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0010EN",
+    "name": "Purgatory Knights Leader, Demios Sword \"Inferno\"",
+    "fields": {
+      "Card No.": "H-EB04/0010EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Armordragon / White Dragon",
+      "Size": "2",
+      "Power": "7000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge & Put this card on top of an originally size 2 or greater monster with \"Purgatory Knights\" in its card name on your field]\n\r\n[Counter][Act] During your turn, destroy a monster with \"Purgatory Knights\" in its card name on your field. If you do, [Stand] this card and destroy a size 2 or less monster on your opponent's field.\n\r\n[Soulguard]"
+    },
+    "image": "X-SS02-0033-RRR.png",
+    "source": "https://buddyfight.fandom.com/wiki/Purgatory_Knights_Leader%2C_Demios_Sword_%22Inferno%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0011EN",
+    "name": "Schwarz \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0011EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "When this card enters the field, you may discard a \"Darkhero\" from your hand. If you do, put the top two cards of your deck into the gauge.\n\r\nAt the end of the battle of this card, return this card to your hand."
+    },
+    "image": "H-EB04-0011EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Schwarz_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0012EN",
+    "name": "Hasted Evolution, Yamigedo",
+    "fields": {
+      "Card No.": "H-EB04/0012EN",
+      "Card Type": "Monster",
+      "World": "-",
+      "Attribute": "Hundred Demons",
+      "Size": "0",
+      "Power": "1000",
+      "Defense": "1000",
+      "Critical": "0",
+      "Ability/Effect": "[Counter] [Act] During your final phase, search your deck for up to one size 3 monster with \"Yamigedo\" in its card name, call it by paying its [Call Cost], and shuffle your deck. You may only use this ability once per turn.\n\r\n\"Thunder Mine\" When an item on your opponent attacks, if this card is in the soul of a monster, deal 1 damage to your opponent!. This ability only activates once per turn."
+    },
+    "image": "X-SS01-0043.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hasted_Evolution%2C_Yamigedo",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0013EN",
+    "name": "Sorrowful Face Dragon Knight, El Quixote",
+    "fields": {
+      "Card No.": "H-EB04/0013EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Dragon Knight",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "4000",
+      "Critical": "2",
+      "Ability/Effect": "When this card attacks and deals damage to your opponent, put the top card of your deck into your gauge, and draw a card."
+    },
+    "image": "H-EB04-0013EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Sorrowful_Face_Dragon_Knight%2C_El_Quixote",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0014EN",
+    "name": "Origin Fighting Dragon, Demongodol",
+    "fields": {
+      "Card No.": "H-EB04/0014EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "\"Founder of the Dragon Style Martial Arts\" When this card enters the field, search your deck for a card with 'Demongodol' in its card name and add it to your hand. You may only use \"Founder of the Dragon Style Martial Arts\" once per turn.\n\r\nIf this card is in the soul of a monster with 'Demongodol' in its card name, it gains Power +2000 and Defense +2000!"
+    },
+    "image": "H-EB04-0014EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Origin_Fighting_Dragon%2C_Demongodol",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0015EN",
+    "name": "Armorknight Cerberus \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0015EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "[Act] Put this card from your field into the soul of another «Armorknight» monster on your field.\r\nWhen the \"Armorknight\" with this card in its soul attacks, you may pay 1 gauge. If you do, destroy a monster on your opponent's field."
+    },
+    "image": "H-EB04-0015EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Armorknight_Cerberus_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0016EN",
+    "name": "Burst Deity Calling Ritual",
+    "fields": {
+      "Card No.": "H-EB04/0016EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Draw",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 gauge & Pay 1 life]\n\r\nDraw a card. Then, if you have an item equipped, draw a card. You may only cast \"Burst Deity Calling Ritual\" once per turn."
+    },
+    "image": "S-PR-152 (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Burst_Deity_Calling_Ritual",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0017EN",
+    "name": "Ideal Girl, Mary Sue",
+    "fields": {
+      "Card No.": "H-EB04/0017EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "3000",
+      "Critical": "1",
+      "Ability/Effect": "\"All Mine\" When this card enters the field, you may return a size 2 or less monster from the field to its owner's hand. \"All Mine\" only activates once per turn."
+    },
+    "image": "H-EB04-0017EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Ideal_Girl%2C_Mary_Sue",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0018EN",
+    "name": "Nothing to It!",
+    "fields": {
+      "Card No.": "H-EB04/0018EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Wizard / Destruction",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have a size 2 «Wizard» on your field.\n\r\n[Cast Cost] [Pay 1 gauge]\n\r\n[Counter] Destroy a size 3 monster on your opponent's field."
+    },
+    "image": "H-EB04-0018EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Nothing_to_It!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0019EN",
+    "name": "Nanomachine Ninja, Byakuya \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0019EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "\"Shadow Dive\" This card can attack your opponent even if there is a monster in your opponent's center!\r\n\nIf you have a monster with \"Tsukikage\" in its card name on your field, this card gets critical+1!"
+    },
+    "image": "H-EB04-0019EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Nanomachine_Ninja%2C_Byakuya_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0020EN",
+    "name": "Boy Transformation, Yamigitsune",
+    "fields": {
+      "Card No.": "H-EB04/0020EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Skull Warrior",
+      "Size": "0",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\n\r\n\"Sense Synchronization\" When a \"Skull Warrior\" monster on your field deals damage to your opponent, you may put that monster from your field into your drop zone. If you do, deal damage to your opponent equal to that card's size! \"Sense Synchronization\" only activates once per turn."
+    },
+    "image": "H-EB04-0020EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Boy_Transformation%2C_Yamigitsune",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0021EN",
+    "name": "Demon Way, Arakuyou",
+    "fields": {
+      "Card No.": "H-EB04/0021EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Demon Way / Draw",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if two or more \"Skull Warrior\" on your field were destroyed during this turn.\n\r\n[Cast Cost] [Pay 1 gauge]\n\r\n[Counter] Draw three cards. You may only cast \"Demon Way, Arakuyou\" once per turn."
+    },
+    "image": "H-EB04-0021EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Demon_Way%2C_Arakuyou",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0022EN",
+    "name": "Duel Sieger \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0022EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord",
+      "Size": "3",
+      "Power": "6000",
+      "Defense": "6000",
+      "Critical": "3",
+      "Ability/Effect": "This card is also regarded as \"Martial Arts Dragon Emperor, Duel Sieger\" on your field or in your drop zone.\n\r\n[Act] You may discard this card from your hand and pay 1 gauge. If you do, search your deck for up to one card with \"Duel Sieger\" in its card name, put it into your hand, and shuffle your deck.\n\r\n[Lifelink 1]"
+    },
+    "image": "H-EB04-0022EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Duel_Sieger_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0023EN",
+    "name": "Gang the King \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0023EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "3",
+      "Power": "6000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\n\r\nIf you have an originally size 3 \"Raging Spirits\" on your field, reduce the size of this card by 3.\r\n\n[Penetrate] [Lifelink 2]"
+    },
+    "image": "H-EB04-0023EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Gang_the_King_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0024EN",
+    "name": "Dragon Baby, Ricky",
+    "fields": {
+      "Card No.": "H-EB04/0024EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "0",
+      "Power": "3000",
+      "Defense": "3000",
+      "Critical": "1",
+      "Ability/Effect": "If another \"Raging Spirits\" on your field would leave the field, you may put this card into your drop zone, if you do, that card remains on the field.\n\r\n[Lifelink 1]"
+    },
+    "image": "H-EB04-0024EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragon_Baby%2C_Ricky",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0025EN",
+    "name": "Bladewing Phoenix \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0025EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Construct",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\n\r\nWhen this card enters the field, if you have an \"Adventurer\" on your field, destroy a monster on your opponent's field."
+    },
+    "image": "H-EB04-0025EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Bladewing_Phoenix_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0026EN",
+    "name": "Heat Blade, Joker",
+    "fields": {
+      "Card No.": "H-EB04/0026EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Demon Lord / Fire",
+      "Size": "0",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "[Act] Put this into the soul of a size 2 or greater \"Demon Lord\" on your field that has no cards in its soul.\n\r\nWhen this is in the soul of a \"Demon Lord\", it gets Soulguard."
+    },
+    "image": "H-EB04-0026EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Heat_Blade%2C_Joker",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0027EN",
+    "name": "Secret Arts of the Water Lord",
+    "fields": {
+      "Card No.": "H-EB04/0027EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Demon Lord",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 life]\n\r\nUse one of the following abilities. You may only cast \"Secret Arts of the Water Lord\" once per turn.\n\r\n-Put a \"Demon Lord\" monster from your drop zone into your hand. \n\r\n-Put the top card of your deck into your gauge and deal 1 damage to the opponent!"
+    },
+    "image": "H-EB04-0027EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Secret_Arts_of_the_Water_Lord",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0028EN",
+    "name": "Great Wind Fairy, Sylph",
+    "fields": {
+      "Card No.": "H-EB04/0028EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal / Fairy",
+      "Size": "1",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge & Pay 1 life]\n\r\nWhen this card enters the field, you may use one of the following abilities.\n\r\n-Equip an item from your drop zone by paying its [Equip Cost].\n\r\n-Call a \"Wydar Sarkal\" monster from your drop zone by paying its [Call Cost]."
+    },
+    "image": "H-EB04-0028EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Great_Wind_Fairy%2C_Sylph",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0029EN",
+    "name": "Deathgaze Dragon \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0029EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon / Death / Deep",
+      "Size": "1",
+      "Power": "6000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "You may only call this card if your buddy monster is a \"Black Dragon\".\n\r\n\"Spectral Strike\" When an attack by this card destroys your opponent's monster, deal 1 damage to your opponent!\n\r\nWhen an attack by this card destroys your opponent's monster, put a card from your opponent's gauge into his or her drop zone."
+    },
+    "image": "H-EB04-0029EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Deathgaze_Dragon_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0030EN",
+    "name": "Decker Drum \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0030EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "[Counter] [Act] Put this card from your field into the drop zone. If you do, destroy a size 1 or less monster on your opponents field."
+    },
+    "image": "H-EB04-0030EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Decker_Drum_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0031EN",
+    "name": "Respective Battles",
+    "fields": {
+      "Card No.": "H-EB04/0031EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Recovery / Get",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Use one of the following abilities. You may only cast \"Respective Battles\" once per turn.\n\r\n-You gain 2 life.\n\r\n-Choose a card with [Ride] from your drop zone, and [Ride] it by paying its [Ride] cost."
+    },
+    "image": "H-EB04-0031EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Respective_Battles",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0032EN",
+    "name": "Star Jack Boost",
+    "fields": {
+      "Card No.": "H-EB04/0032EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Charge / Draw",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if your life is 7 or more.\n\r\nPut the top card from your deck into your gauge, and draw a card. You may only cast \"Star Jack Boost\" once per turn."
+    },
+    "image": "S-BT01-0046EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Star_Jack_Boost",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0033EN",
+    "name": "Speed of Light, Tri Elements",
+    "fields": {
+      "Card No.": "H-EB04/0033EN",
+      "Card Type": "Impact",
+      "World": "Star Dragon World",
+      "Attribute": "Fire Power / Summon",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have a \"Neodragon\" monster on your field.\n\r\n[Cast Cost] [Pay 2 gauge]\n\r\nCall a \"Neodragon\" monster from your hand or drop zone by paying its [Call Cost]. Then, if you have three or more \"Neodragon\" monsters on your field, deal 3 damage to your opponent!"
+    },
+    "image": "H-EB04-0033EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Speed_of_Light%2C_Tri_Elements",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0034EN",
+    "name": "Shrine of the Corrupted Fuchigami",
+    "fields": {
+      "Card No.": "H-EB04/0034EN",
+      "Card Type": "Spell",
+      "World": "-",
+      "Attribute": "Draw / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\n\r\nDuring your turn, when your monster with \"Thunder Mine\" enters the field, draw a card. This ability only activates once per turn.\n\r\nYou may only [Set] one \"Shrine of the Corrupted Fuchigami\" on your field."
+    },
+    "image": "X-SS01-0056.png",
+    "source": "https://buddyfight.fandom.com/wiki/Shrine_of_the_Corrupted_Fuchigami",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0035EN",
+    "name": "Crimson Battler, Halberd Gauntlet",
+    "fields": {
+      "Card No.": "H-EB04/0035EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "If you have a card equipped with \"Fist\" in its card name, this card gets power+2000, defense+2000 and [Move]."
+    },
+    "image": "H-EB04-0035EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Crimson_Battler%2C_Halberd_Gauntlet",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0036EN",
+    "name": "Dragonic Endure",
+    "fields": {
+      "Card No.": "H-EB04/0036EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Charge",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you are dealt damage.\n\r\n[Counter] Put three cards from the top of your deck into your gauge. You may only cast \"Dragonic Endure\" once per turn."
+    },
+    "image": "H-EB04-0036EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragonic_Endure",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0037EN",
+    "name": "Divine Crash",
+    "fields": {
+      "Card No.": "H-EB04/0037EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Destruction",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] Pay 1 gauge.\n\r\nYou may only cast this card if you do not have a monster in the center and you have a Weapon equipped.\n\r\n[Counter] Destroy a size 2 or less monster on your opponent's field!"
+    },
+    "image": "H-EB04-0037EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Divine_Crash",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0038EN",
+    "name": "Hades Axe, Demon Wind Slash",
+    "fields": {
+      "Card No.": "H-EB04/0038EN",
+      "Card Type": "Item",
+      "World": "Danger World",
+      "Attribute": "Demon Slay / Battle Aura / Weapon",
+      "Size": "-",
+      "Power": "4000",
+      "Defense": "-",
+      "Critical": "3",
+      "Ability/Effect": "[Equip Cost] [Pay 1 gauge]\n\r\nYou may not call monsters to the center.\n\r\nWhen this card attacks, destroy a size 1 or less monster on your opponent's field."
+    },
+    "image": "H-EB04-0038EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hades_Axe%2C_Demon_Wind_Slash",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0039EN",
+    "name": "Qinus Axia \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0039EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard",
+      "Size": "1",
+      "Power": "1000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\n\r\nWhen this card attacks, deal 1 damage to you or your opponent!"
+    },
+    "image": "HEB04.7.png",
+    "source": "https://buddyfight.fandom.com/wiki/Qinus_Axia_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0040EN",
+    "name": "Make Some Noise!",
+    "fields": {
+      "Card No.": "H-EB04/0040EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have three or more \"72 Pillars\" on your field. \n\r\n[Cast Cost] [Pay 2 gauge] \n\r\n[Counter] Return up to 2 monsters on the field to its owners hand."
+    },
+    "image": "H-EB04-0040EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Make_Some_Noise!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0041EN",
+    "name": "One More Set!",
+    "fields": {
+      "Card No.": "H-EB04/0041EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "72 Pillars",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] [Stand] a monster with \"Asmodai\" on your field. You may only cast \"One More Set!\" once per turn."
+    },
+    "image": "H-EB04-0041EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/One_More_Set!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0042EN",
+    "name": "Hidden Secret Sword, \"Cloud Billow\"",
+    "fields": {
+      "Card No.": "H-EB04/0042EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Ninja Arts",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Put the top two cards of your deck into your gauge. Then, you may return a \"Secret Sword\" or a card with 'Lethal Formation' in its card name from your drop zone into your deck. If you do, shuffle your deck."
+    },
+    "image": "H-EB04-0042EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hidden_Secret_Sword%2C_%22Cloud_Billow%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0043EN",
+    "name": "Secret Sword, Starlight",
+    "fields": {
+      "Card No.": "H-EB04/0043EN",
+      "Card Type": "Impact",
+      "World": "Katana World",
+      "Attribute": "Ninja Arts / Secret Sword",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "When a monster on your field is destroyed, and this card is in the soul of \"Secret Sword, Lethal Formation\", you may cast it. (You may not cast it from your hand.)\n\r\n[Cast Cost] [Pay 2 gauge.]\n\r\n[Counter] Destroy a size 2 or less monster, or an item on your opponent's field. If you do, deal 2 damage to your opponent!!"
+    },
+    "image": "H-EB04-0043EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Secret_Sword%2C_Starlight",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0044EN",
+    "name": "Loyal Dragons and Courage",
+    "fields": {
+      "Card No.": "H-EB04/0044EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have a size 3 \"Ancient World\" monster on your field.\n\r\nUse one of the following abilities.\n\r\n- Search your deck for a size 0 monster, call it without paying its [Call Cost], and shuffle your deck.\n\r\n- Put this card into the soul of a size 3 \"Dragon Lord\" on your field.\n\r\nWhen your \"Dragon Lord\" with this card in its soul attacks, put the top card of your deck into your gauge. This ability only activates once per turn."
+    },
+    "image": "H-EB04-0044EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Loyal_Dragons_and_Courage",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0045EN",
+    "name": "Result of Dragonwork",
+    "fields": {
+      "Card No.": "H-EB04/0045EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits / Enhance",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] Choose an \"Raging Spirits\" in battle, and for this battle, give it power+6000 and defense+6000!"
+    },
+    "image": "H-EB04-0045EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Result_of_Dragonwork",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0046EN",
+    "name": "Champion of Arena, Rouga",
+    "fields": {
+      "Card No.": "H-EB04/0046EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer",
+      "Size": "1",
+      "Power": "5000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "This card cannot be called to the center.\n\r\n[Call Cost] [Pay 1 gauge]\n\r\nIf you have 5 life or less, this card gets power+1000 and critical+1!\n\r\n[Penetrate]"
+    },
+    "image": "H-EB04-0046EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Champion_of_Arena%2C_Rouga",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0047EN",
+    "name": "A Handful of Rewards",
+    "fields": {
+      "Card No.": "H-EB04/0047EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Knight / Get",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card when a \"Knight\" on your field is destroyed.\n\r\n[Counter] Gain 1 life, and add a monster or item with \"Knight\" from your drop zone to your hand."
+    },
+    "image": "H-EB04-0047EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/A_Handful_of_Rewards",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0048EN",
+    "name": "Colossal Deity of Phantom Star, Astraeus",
+    "fields": {
+      "Card No.": "H-EB04/0048EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Olympus / Star",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "At the beginning of your main phase, if there are «Star» on your left and right, draw a card, and deal 1 damage to your opponent!"
+    },
+    "image": "H-EB04-0048EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Colossal_Deity_of_Phantom_Star%2C_Astraeus",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0049EN",
+    "name": "Shield of Knowledge, Tetra Vibrion",
+    "fields": {
+      "Card No.": "H-EB04/0049EN",
+      "Card Type": "Spell",
+      "World": "Legend World",
+      "Attribute": "Star",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "{{Counter}} Choose a 《Star》 on your field. During this turn, the next time that card would be destroyed, you may prevent it from leaving the field, then, if there are 《Star》 on your left and right, put the top card of your deck into your gauge."
+    },
+    "image": "H-EB04-0049EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Shield_of_Knowledge%2C_Tetra_Vibrion",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0050EN",
+    "name": "Final Battle Ground, Vigrior",
+    "fields": {
+      "Card No.": "H-EB04/0050EN",
+      "Card Type": "Spell",
+      "World": "Legend World",
+      "Attribute": "Asgard / Rune",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\r\n\nWhen you cast a card with \"Great Spell\" in its card name, draw two cards, and put this card into your drop zone. This ability only activates once per turn.\r\n\nYou may only [Set] one \"Final Battle Ground, Vigrior\" on your field."
+    },
+    "image": "H-EB04-0050EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Final_Battle_Ground%2C_Vigrior",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0051EN",
+    "name": "Death Ruler, Gallows \"SD\"",
+    "fields": {
+      "Card No.": "H-EB04/0051EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Deep",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "You may only call this card if you have a \"Death\" in your drop zone.\r\n\n\"Shadow Dive\" This card can attack your opponent even if there is a monster in your opponent's center!\r\n\nWhen this card attacks and deals damage to your opponent, if you have another \"Death\" in your field, you gain 1 life!"
+    },
+    "image": "H-EB04-0051EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Death_Ruler%2C_Gallows_%22SD%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0052EN",
+    "name": "Shield of Knowledge, Tetra Vibrion",
+    "fields": {
+      "Card No.": "H-EB04/0052EN",
+      "Card Type": "Spell",
+      "World": "Legend World",
+      "Attribute": "Star",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] Choose 1 \"Star\" on your field. During this turn, the next time that card would be destroyed, it remains on the field, and if you have a \"Star\" on your left and on your right, put the top card of your deck into your gauge."
+    },
+    "image": "H-EB04-0049EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Shield_of_Knowledge%2C_Tetra_Vibrion",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0053EN",
+    "name": "Death Hiding",
+    "fields": {
+      "Card No.": "H-EB04/0053EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Death / Deep",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Put a monster with \"Shadow Dive\" from your drop zone into your hand."
+    },
+    "image": "H-EB04-0053EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Death_Hiding",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0054EN",
+    "name": "Nameless Assassin",
+    "fields": {
+      "Card No.": "H-EB04/0054EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "1",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\nWhen this card enters the field, if you have another \"Darkhero\" on your field, you may put a card from the soul of a monster on your opponent's field into the drop zone.\r\n\nAt the end of the battle of this card, return this card to your hand."
+    },
+    "image": "H-EB04-0054EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Nameless_Assassin",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0055EN",
+    "name": "Man Who Answers for Justice!",
+    "fields": {
+      "Card No.": "H-EB04/0055EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Charge",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Put the top card of your deck into your gauge. Then, look at the top card of your deck, and either put it on the top of your deck, or into your drop zone."
+    },
+    "image": "H-EB04-0055EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Man_Who_Answers_for_Justice!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0056EN",
+    "name": "Stop Right There!",
+    "fields": {
+      "Card No.": "H-EB04/0056EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Defense",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 gauge & pay 1 life]\r\n\nYou may only cast this card if you do not have monsters on your field.\r\n\n[Counter] [Rest] a monster on your opponent's field."
+    },
+    "image": "H-EB04-0056EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Stop_Right_There!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0057EN",
+    "name": "All Deus, Sfellmion",
+    "fields": {
+      "Card No.": "H-EB04/0057EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "3",
+      "Power": "5000",
+      "Defense": "5000",
+      "Critical": "3",
+      "Ability/Effect": "[Act] \"Aldo Seeker\" If you have a size 2 \"Neodragon\" on your field, you may discard this card from your hand. If you do, you gain 1 life. Then, if you have two or more \"Neodragon\" on your field, draw a card. Then, if you have three or more \"Neodragon\" on your field, return a card from your drop zone to your hand. You may only use \"Aldo Seeker\" once per turn."
+    },
+    "image": "H-EB04-0057EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/All_Deus%2C_Sfellmion",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0058EN",
+    "name": "Dragonarms, Nanobreak",
+    "fields": {
+      "Card No.": "H-EB04/0058EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Dragonarms",
+      "Size": "1",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Act] If this card is in the soul of your \"Neodragon\", you may pay 2 gauge. If you do, destroy a monster on your opponent's field.\r\n\n[Crossnize]"
+    },
+    "image": "H-EB04-0058EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragonarms%2C_Nanobreak",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0059EN",
+    "name": "Arms Reboot",
+    "fields": {
+      "Card No.": "H-EB04/0059EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Get",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Put a \"Dragonarms\" monster from your drop zone into your hand."
+    },
+    "image": "H-EB04-0059EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Arms_Reboot",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0060EN",
+    "name": "Hundred Demons Sorcery, Raijogeki",
+    "fields": {
+      "Card No.": "H-EB04/0060EN",
+      "Card Type": "Spell",
+      "World": "-",
+      "Attribute": "Get / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if your life is 6 or less.\r\n\n[Cast Cost][Pay 1 gauge]\r\n\nPut up to two size 1 or lower \"Hundred Demons\" from your drop zone into your hand. You may only cast \"Hundred Demons Sorcery, Raijogeki\" once per turn."
+    },
+    "image": "H-EB04-0060EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Raijogeki",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0061EN",
+    "name": "Jackknife, \"Drum Bunker\"",
+    "fields": {
+      "Card No.": "H-EB04/0061EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "2",
+      "Power": "7000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge & Put this card on top of a monster with \"Jackknife\" or \"Drum\" in its card name on your field]\n\r\nIf there is a card with \"Jackknife\" in its card name in this card's soul, this gets [Move] and [Double Attack]. If there is a card with \"Drum\" in its card name in this card's soul, this gets critical+1, and [Penetrate].\n\r\n[Soulguard]"
+    },
+    "image": "H-EB04-0001EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Jackknife%2C_%22Drum_Bunker%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0062EN",
+    "name": "Fifth Omni Cavalry Dragon, Light Rim Alliot",
+    "fields": {
+      "Card No.": "H-EB04/0062EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "1",
+      "Power": "4000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "This card cannot be called to the center.\r\n\nWhen a card with \"Fifth Omni\" in its card name on your field attacks, you gain 1 life! This ability only activates once per turn.\r\n\nIf you have a monster with \"Fifth Omni\" in its card name on your field other than \"Fifth Omni Cavalry Dragon, Light Rim Alliot\", this card gets critical+1!"
+    },
+    "image": "H-EB04-0062EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Cavalry_Dragon%2C_Light_Rim_Alliot",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0063EN",
+    "name": "Commandant of Enma Alliance, Burn Nova",
+    "fields": {
+      "Card No.": "H-EB04/0063EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "3",
+      "Power": "9000",
+      "Defense": "7000",
+      "Critical": "3",
+      "Ability/Effect": "[Omni Lord]\r\n\n[Call Cost] [Pay 2 gauge]\r\n\n[Counter][Act] You may discard a \"Raging Spirits\" monster from your hand. If you do, for this turn, this card gets all abilities written on the discarded card. You may only use this ability once per turn.\r\n\n[Penetrate] [Lifelink 5]"
+    },
+    "image": "H-EB04-0063EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Commandant_of_Enma_Alliance%2C_Burn_Nova",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0064EN",
+    "name": "Jackknife, \"Superior Plasma\"",
+    "fields": {
+      "Card No.": "H-EB04/0064EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "5000",
+      "Critical": "3",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\nWhen this card enters the field, you may call up to one size 1 and up to one size 0 \"Dragonarms\" from your drop zone on separate open areas by paying its [Call Cost].\r\n\n[Soulguard]"
+    },
+    "image": "H-EB04-0064EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Jackknife%2C_%22Superior_Plasma%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0065EN",
+    "name": "Fifth Omni Armored Dragon, Furious Iron Kongo",
+    "fields": {
+      "Card No.": "H-EB04/0065EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "3",
+      "Power": "9000",
+      "Defense": "7000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\nIf you have three or more different cards in your drop zone with \"Fifth Omni\" in its card name, this card gets [Double Attack]. Then, if you have four or more, this card gets critical+1. Then, if you have five or more, this card gets [Penetrate]!!"
+    },
+    "image": "H-EB04-0065EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Armored_Dragon%2C_Furious_Iron_Kongo",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0066EN",
+    "name": "Fifth Omni Dragon Lord, Crimson Drum",
+    "fields": {
+      "Card No.": "H-EB04/0066EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "[Omni Lord] (You may use this card with all flags. You may have up to one \"Fifth Omni Dragon Lord, Crimson Drum\" in your deck if you use it with non-\"Dragon World\" flags.)\r\n\n[Call Cost] [Pay 2 gauge & Put the top card of your deck into this card's soul]\r\nWhen you are attacked, you may pay 1 life. If you do, change the target of the attack to this card.\r\n\n[Soulguard]"
+    },
+    "image": "H-EB04-0066EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Dragon_Lord%2C_Crimson_Drum",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0067EN",
+    "name": "An Encounter with a Dragon",
+    "fields": {
+      "Card No.": "H-EB04/0067EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 gauge & Discard a card from your hand]\r\n\nSearch your deck for up to one size 3 \"Raging Spirits\", put it into your hand, and shuffle your deck. You may only cast \"An Encounter with a Dragon\" once per turn."
+    },
+    "image": "H-EB04-0067EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/An_Encounter_with_a_Dragon",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0068EN",
+    "name": "Divine Dragon Creation",
+    "fields": {
+      "Card No.": "H-EB04/0068EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 2 life]\r\n\nDraw two cards. You may only cast \"Divine Dragon Creation\" once per turn."
+    },
+    "image": "S-SP02-SR04.png",
+    "source": "https://buddyfight.fandom.com/wiki/Divine_Dragon_Creation",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0069EN",
+    "name": "Dragonarms, Radiant Alma",
+    "fields": {
+      "Card No.": "H-EB04/0069EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Dragonarms",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Act] If you have 6 life or less and this card is in the soul of your \"Neodragon\", you may pay 1 gauge. If you do, for this turn, that \"Neodragon\" gets [Double Attack].\r\n\n[Crossnize] (Put this card from your field into the soul of a \"Neodragon\" on your field.)"
+    },
+    "image": "X-BT02A-0030EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragonarms%2C_Radiant_Alma",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0070EN",
+    "name": "Cosmo Saber, Gold Ritter",
+    "fields": {
+      "Card No.": "H-EB04/0070EN",
+      "Card Type": "Item",
+      "World": "Star Dragon World",
+      "Attribute": "Weapon",
+      "Size": "-",
+      "Power": "5000",
+      "Defense": "-",
+      "Critical": "2",
+      "Ability/Effect": "[Equip Cost] [Pay 1 gauge]\r\n\nIf there are three or more cards in the soul of cards on your field, this card gets critical+2!\r\n\n[Act] Discard this card from your hand and pay 2 gauge. If you do, search your deck for up to one monster with \"Jackknife\" in its card name, put it into your hand, and shuffle your deck."
+    },
+    "image": "S-BT02A-UB04-0041EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Cosmo_Saber%2C_Gold_Ritter",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0071EN",
+    "name": "Fifth Omni Armored Dragon, Mountain Crush Gon",
+    "fields": {
+      "Card No.": "H-EB04/0071EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "1",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Counter][Act] During your turn, you take 1 damage, choose and use one of the following two. You may only use this ability once per turn.\r\n\n- For this turn, this card gets critical+1!\r\n\n- For this turn, this card gets power+3000!"
+    },
+    "image": "H-EB04-0071EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Armored_Dragon%2C_Mountain_Crush_Gon",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0072EN",
+    "name": "Fifth Omni Divine Arts, Giga Howling Phantom!",
+    "fields": {
+      "Card No.": "H-EB04/0072EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you are being attacked and you have an Item equipped\r\n\n[Cast Cost] [Pay 3 gauge]\r\n\n[Counter] Nullify the attack and deal 2 damage to your opponent!"
+    },
+    "image": "H-EB04-0072EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Divine_Arts%2C_Giga_Howling_Phantom!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0073EN",
+    "name": "Enma Alliance, Regenthorn",
+    "fields": {
+      "Card No.": "H-EB04/0073EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "You may only call this card if you have a \"Raging Spirits\" buddy monster.\r\n\nWhen this card enters the field, you may put up to one \"Raging Spirits\" monster from your deck into your drop zone, and shuffle your deck.\r\n\nWhen this card is put from your field or deck into your drop zone, put the top card of your deck into your gauge."
+    },
+    "image": "H-EB04-0073EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Enma_Alliance%2C_Regenthorn",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0074EN",
+    "name": "Charging Head-first Ricky",
+    "fields": {
+      "Card No.": "H-EB04/0074EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "0",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "Size 3 \"Raging Spirits\" on your field get critical+1\r\n\n[Lifelink 1] (When this card leaves the field, you take damage equal to the Lifelink amount.)"
+    },
+    "image": "H-EB04-0074EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Charging_Head-first_Ricky",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0075EN",
+    "name": "Dragon Emperor Legend",
+    "fields": {
+      "Card No.": "H-EB04/0075EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Put the top card from your deck into your gauge, you gain 1 life, draw a card. You may only cast \"Dragon Emperor Legend\" once per turn."
+    },
+    "image": "S-SP02-SR03.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragon_Emperor_Legend",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0076EN",
+    "name": "Disposition of the Chief",
+    "fields": {
+      "Card No.": "H-EB04/0076EN",
+      "Card Type": "Item",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits / Weapon",
+      "Size": "-",
+      "Power": "5000",
+      "Defense": "-",
+      "Critical": "2",
+      "Ability/Effect": "[Equip Cost] [Pay 1 gauge]\r\n\nWhen this card attacks, if you have a size 3 \"Raging Spirits\" on your field, put the top card of your deck into your gauge."
+    },
+    "image": "H-EB04-0076EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Disposition_of_the_Chief",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0077EN",
+    "name": "Our Friendship Will Never Perish!",
+    "fields": {
+      "Card No.": "H-EB04/0077EN",
+      "Card Type": "Impact",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have 6 life or less, and you have a size 0 and size 3 \"Raging Spirits\" on your field.\r\n\n[Cast Cost] [Pay 2 gauge]\r\n\nDestroy a card on your opponent's field, and deal 2 damage to your opponent!!"
+    },
+    "image": "H-SS01-0042.png",
+    "source": "https://buddyfight.fandom.com/wiki/Our_Friendship_Will_Never_Perish!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0078EN",
+    "name": "Dragonarms, Garbel Anchor",
+    "fields": {
+      "Card No.": "H-EB04/0078EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Dragonarms",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "[Counter][Act] When your opponent casts a spell, you may put this card from the soul of your \"Neodragon\" into your drop zone, and pay 1 gauge and 1 life. If you do, nullify the spell cast by your opponent.\r\n\n[Crossnize] (Put this card from your field into the soul of a \"Neodragon\" on your field.)"
+    },
+    "image": "X-SS02-0017.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragonarms%2C_Garbel_Anchor",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0079EN",
+    "name": "Fifth Omni Armored Dragon, Thousand Tachis Yoko",
+    "fields": {
+      "Card No.": "H-EB04/0079EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Red Dragon",
+      "Size": "3",
+      "Power": "7000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "This card cannot be called to the center.\r\n\n[Call Cost] [Pay 3 gauge & Put two monsters with \"Fifth Omni\" in its card name from your drop zone into this card's soul]\r\n\n[Act] Put a card from this card's soul into your drop zone. If you do, destroy a size 2 or less monster on your opponent's field!\r\n\n[Double Attack] [Soulguard]"
+    },
+    "image": "H-SS01-0003.png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Armored_Dragon%2C_Thousand_Tachis_Yoko",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0080EN",
+    "name": "Fifth Omni Armored Dragon, Thunder Blade Kokuyo",
+    "fields": {
+      "Card No.": "H-EB04/0080EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Black Dragon",
+      "Size": "2",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "[Act] \"Black Thunder Light\" Put the top two cards of your deck into your gauge, and you take 2 damage! You may only use \"Black Thunder Light\" once per turn."
+    },
+    "image": "X-BT01-0056.png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Armored_Dragon%2C_Thunder_Blade_Kokuyo",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0081EN",
+    "name": "Fifth Omni Armored Dragon, Holy Scripture Hisui",
+    "fields": {
+      "Card No.": "H-EB04/0081EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon",
+      "Size": "1",
+      "Power": "0",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Counter] [Act] When you are dealt damage, you may pay 1 gauge. If you do, call this card from your hand to your center, and you gain 1 life!"
+    },
+    "image": "H-SS01-0008.png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Armored_Dragon%2C_Holy_Scripture_Hisui",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0082EN",
+    "name": "Dragodesperate",
+    "fields": {
+      "Card No.": "H-EB04/0082EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 gauge & You take 1 damage]\r\n\n[Counter] [Rest] a size 2 or less monster or an item on your opponent's field."
+    },
+    "image": "X-SS01-0024.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragodesperate",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0083EN",
+    "name": "Dragorevival",
+    "fields": {
+      "Card No.": "H-EB04/0083EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Recovery",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have five or more different \"Armordragon\" in your drop zone.\r\nYou gain 4 life."
+    },
+    "image": "H-SS01-0014.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragorevival",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0084EN",
+    "name": "Fifth Omni Dragon Fist, Roaring Fire",
+    "fields": {
+      "Card No.": "H-EB04/0084EN",
+      "Card Type": "Item",
+      "World": "Dragon World",
+      "Attribute": "Dragon / Weapon",
+      "Size": "-",
+      "Power": "4000",
+      "Defense": "-",
+      "Critical": "2",
+      "Ability/Effect": "[Equip Cost] [Pay 1 gauge]\r\n\nAll \"Armordragon\" on your field get power+1000 and defense+1000!"
+    },
+    "image": "H-SS01-0017.png",
+    "source": "https://buddyfight.fandom.com/wiki/Fifth_Omni_Dragon_Fist%2C_Roaring_Fire",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0085EN",
+    "name": "Hungry Wolf Dragon Emperor, Edgeknuckle",
+    "fields": {
+      "Card No.": "H-EB04/0085EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "3",
+      "Power": "5000",
+      "Defense": "6000",
+      "Critical": "3",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\nWhen an opponent's card attacks, change the target of the attack to this card.\r\n\nIf this is the only card attacking, this card's attack cannot be nullified.\r\n\n[Lifelink 2]"
+    },
+    "image": "H-EB04-0085EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Hungry_Wolf_Dragon_Emperor%2C_Edgeknuckle",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0086EN",
+    "name": "Enma Alliance, Jetcowl",
+    "fields": {
+      "Card No.": "H-EB04/0086EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "2",
+      "Power": "7000",
+      "Defense": "4000",
+      "Critical": "1",
+      "Ability/Effect": "[Act] If you have a size 3 \"Raging Spirits\" on your field, you may pay 1 gauge. If you do, put this card from your hand into the soul of a size 3 monster on your field.\r\n\nWhen the \"Raging Spirits\" with this card in its soul attacks, for this turn, that \"Raging Spirits\" gets power+3000, and put a soul from a card on your opponent's field into his or her drop zone."
+    },
+    "image": "H-SS01-0027.png",
+    "source": "https://buddyfight.fandom.com/wiki/Enma_Alliance%2C_Jetcowl",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0087EN",
+    "name": "Enma Alliance, Onizorihead",
+    "fields": {
+      "Card No.": "H-EB04/0087EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "2",
+      "Power": "4000",
+      "Defense": "4000",
+      "Critical": "2",
+      "Ability/Effect": "[Counter][Act] If you have a size 3 monster on the field, you may discard this card from your hand and pay 1 life. If you do, choose a monster in battle on your field, and for this battle, that monster gets defense+5000!\r\n\n[Lifelink 1]"
+    },
+    "image": "H-SS01-0030.png",
+    "source": "https://buddyfight.fandom.com/wiki/Enma_Alliance%2C_Onizorihead",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0088EN",
+    "name": "Enma Alliance, Kilmince",
+    "fields": {
+      "Card No.": "H-EB04/0088EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "[Act] Put this card from your field into your drop zone, and discard a card from your hand. If you do, call a \"Raging Spirits\" monster from your drop zone by paying its [Call Cost].\r\n\n[Lifelink 1]"
+    },
+    "image": "H-SS01-0032.png",
+    "source": "https://buddyfight.fandom.com/wiki/Enma_Alliance%2C_Kilmince",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0089EN",
+    "name": "Enma Alliance, Cutbilly",
+    "fields": {
+      "Card No.": "H-EB04/0089EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "1000",
+      "Critical": "3",
+      "Ability/Effect": "If you have an originally size 3 \"Raging Spirits\" on your field, reduce the size of this card by 1.\r\n\n[Lifelink 1] (When this card leaves the field, you take damage equal to the Lifelink amount.)"
+    },
+    "image": "H-SS01-0033.png",
+    "source": "https://buddyfight.fandom.com/wiki/Enma_Alliance%2C_Cutbilly",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0090EN",
+    "name": "Dragon Kid, Giry",
+    "fields": {
+      "Card No.": "H-EB04/0090EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "0",
+      "Power": "1000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "-"
+    },
+    "image": "H-SS01-0035.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragon_Kid%2C_Giry",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0091EN",
+    "name": "Surges and Dragons of Life",
+    "fields": {
+      "Card No.": "H-EB04/0091EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 Gauge]\r\n\n[Counter] Choose a \"Raging Spirits\" on your field. During this turn, the next time that card would be destroyed, it remains on the field."
+    },
+    "image": "H-SS01-0040.png",
+    "source": "https://buddyfight.fandom.com/wiki/Surges_and_Dragons_of_Life",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0092EN",
+    "name": "Radiate Burst, Gamma Radius",
+    "fields": {
+      "Card No.": "H-EB04/0092EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "3",
+      "Power": "8000",
+      "Defense": "6000",
+      "Critical": "3",
+      "Ability/Effect": "[Call Cost] [Pay 3 gauge & Put up to three \"Dragonarms\" from your field into this card's soul]\r\n\n[Soulguard]"
+    },
+    "image": "H-SS01-0044.png",
+    "source": "https://buddyfight.fandom.com/wiki/Radiate_Burst%2C_Gamma_Radius",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0093EN",
+    "name": "Fix Star, Athtress",
+    "fields": {
+      "Card No.": "H-EB04/0093EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Soulguard] (If this card would leave the field, you may discard one soul to prevent it)"
+    },
+    "image": "H-SS01-0046.png",
+    "source": "https://buddyfight.fandom.com/wiki/Fix_Star%2C_Athtress",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0094EN",
+    "name": "Clustar, Magma Ocean",
+    "fields": {
+      "Card No.": "H-EB04/0094EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "2",
+      "Power": "4000",
+      "Defense": "4000",
+      "Critical": "3",
+      "Ability/Effect": "When this card enters the field or is destroyed, put two cards from the top of your deck into your drop zone, and you gain 1 life."
+    },
+    "image": "H-EB04-0094EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Clustar%2C_Magma_Ocean",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0095EN",
+    "name": "Dragonarms, Charger",
+    "fields": {
+      "Card No.": "H-EB04/0095EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Dragonarms",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "\"Crackling Charge!\" When this card is put into the soul of a \"Neodragon\" from your field or drop zone, you may pay 1 gauge. If you do, draw a card. \"Crackling Charge!\" only activates once per turn.\r\n\n[Crossnize] (Put this card from your field into the soul of a \"Neodragon\" on your field.)"
+    },
+    "image": "X-SS02-0014.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragonarms%2C_Charger",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0096EN",
+    "name": "Dustring, Mini Spiral",
+    "fields": {
+      "Card No.": "H-EB04/0096EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "1",
+      "Power": "1000",
+      "Defense": "1000",
+      "Critical": "3",
+      "Ability/Effect": "[Soulguard] (If this card would leave the field, you may discard one soul to prevent it)"
+    },
+    "image": "H-EB04-0096EN.png‎",
+    "source": "https://buddyfight.fandom.com/wiki/Dustring%2C_Mini_Spiral",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0097EN",
+    "name": "Brown Dwarf, Crewgar",
+    "fields": {
+      "Card No.": "H-EB04/0097EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Neodragon",
+      "Size": "0",
+      "Power": "4000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "-"
+    },
+    "image": "H-EB04-0097EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Brown_Dwarf%2C_Crewgar",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0098EN",
+    "name": "Dragonarms, Edge Shooter",
+    "fields": {
+      "Card No.": "H-EB04/0098EN",
+      "Card Type": "Monster",
+      "World": "Star Dragon World",
+      "Attribute": "Dragonarms",
+      "Size": "0",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "\"Edge Shoot\" When your \"Neodragon\" with this card in its soul attacks, deal 1 damage to your opponent! \"Edge Shoot\" only activates once per turn.\r\n\n[Crossnize] (Put this card from your field into the soul of a \"Neodragon\" on your field.)"
+    },
+    "image": "H-EB04-0098EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Dragonarms%2C_Edge_Shooter",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0099EN",
+    "name": "Space Building, Bulge",
+    "fields": {
+      "Card No.": "H-EB04/0099EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Charge",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\r\n\nWhen a \"Dragonarms\" enters your field, put the top card of your deck into your gauge. This ability only activates once per turn.\r\n\nIf your life would become 0, put this card into your drop zone, and put the top card of your deck into your drop zone. If that card is a spell, your life becomes 2!\r\n\nYou may only [Set] one \"Space Building, Bulge\" on your field."
+    },
+    "image": "H-EB04-0099EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Space_Building%2C_Bulge",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0100EN",
+    "name": "Space Elevator",
+    "fields": {
+      "Card No.": "H-EB04/0100EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Star",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Search your deck for up to one monster, put it into your drop zone, and shuffle your deck. Then, you may put that card on the top of your deck."
+    },
+    "image": "H-EB04-0100EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Space_Elevator",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0101EN",
+    "name": "Terraforming",
+    "fields": {
+      "Card No.": "H-EB04/0101EN",
+      "Card Type": "Spell",
+      "World": "Star Dragon World",
+      "Attribute": "Recovery",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Put a \"Dragonarms\" from your field or a \"Dragonarms\" from the soul of a card on your field into your drop zone]\r\n\nYou gain 4 life."
+    },
+    "image": "H-EB04-0101EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Terraforming",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0102EN",
+    "name": "Star Hand, Arms Controller",
+    "fields": {
+      "Card No.": "H-EB04/0102EN",
+      "Card Type": "Item",
+      "World": "Star Dragon World",
+      "Attribute": "Star / Weapon",
+      "Size": "-",
+      "Power": "3000",
+      "Defense": "-",
+      "Critical": "1",
+      "Ability/Effect": "[Act] Pay 1 gauge and discard a card from your hand. If you do, put a \"Dragonarms\" from your drop zone into the soul of a \"Neodragon\" on your field. You may only use this ability once per turn."
+    },
+    "image": "H-EB04-0102EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Star_Hand%2C_Arms_Controller",
+    "supplement": true
+  },
+  {
+    "no": "H-EB04/0103EN",
+    "name": "The Radiant Guardians!",
+    "fields": {
+      "Card No.": "H-EB04/0103EN",
+      "Card Type": "Impact",
+      "World": "Star Dragon World",
+      "Attribute": "Star",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have 5 life or less, you have a size 2 or greater \"Neodragon\" in your center, and if there are no monsters in your opponent's center.\r\n\n[Cast Cost] [Pay 3 gauge]\r\n\nDeal 2 damage to your opponent! Then, put up to three cards from the soul of a card on your field into your drop zone. If you do, deal damage to your opponent equal to the number of cards you put into your drop zone!"
+    },
+    "image": "H-EB04-0103EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/The_Radiant_Guardians!",
+    "supplement": true
+  }
+]

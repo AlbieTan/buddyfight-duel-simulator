@@ -1,0 +1,1322 @@
+[
+  {
+    "no": "H-EB01/★☆☆☆☆EN",
+    "name": "Dragon World",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/★☆☆☆☆EN",
+      "Card Type": "Flag",
+      "World": "-",
+      "Attribute": "-",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use ＜Dragon World＞ and ＜Generic＞ cards.",
+      "Flavor Text": "The Mighty Sun Fighter is here!",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/%E2%98%85%E2%98%86%E2%98%86%E2%98%86%E2%98%86EN"
+  },
+  {
+    "no": "H-EB01/☆★☆☆☆EN",
+    "name": "Danger World",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/☆★☆☆☆EN",
+      "Card Type": "Flag",
+      "World": "-",
+      "Attribute": "-",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use ＜Danger World＞ and ＜Generic＞ cards.",
+      "Flavor Text": "Strength is power!",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/%E2%98%86%E2%98%85%E2%98%86%E2%98%86%E2%98%86EN"
+  },
+  {
+    "no": "H-EB01/☆☆★☆☆EN",
+    "name": "Magic World",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/☆☆★☆☆EN",
+      "Card Type": "Flag",
+      "World": "-",
+      "Attribute": "-",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use ＜Magic World＞ and ＜Generic＞ cards.",
+      "Flavor Text": "Unbeatable, if we dance together YO!",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/%E2%98%86%E2%98%86%E2%98%85%E2%98%86%E2%98%86EN"
+  },
+  {
+    "no": "H-EB01/☆☆☆★☆EN",
+    "name": "Katana World",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/☆☆☆★☆EN",
+      "Card Type": "Flag",
+      "World": "-",
+      "Attribute": "-",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use ＜Katana World＞ and ＜Generic＞ cards.",
+      "Flavor Text": "You have… fallen right into my trap.",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/%E2%98%86%E2%98%86%E2%98%86%E2%98%85%E2%98%86EN"
+  },
+  {
+    "no": "H-EB01/☆☆☆☆★EN",
+    "name": "Dungeon World",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/☆☆☆☆★EN",
+      "Card Type": "Flag",
+      "World": "-",
+      "Attribute": "-",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may use ＜Dungeon World＞ and ＜Generic＞ cards.",
+      "Flavor Text": "I Buddyfight to make a hundred friends!",
+      "Illustrator": "XEBEC"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/%E2%98%86%E2%98%86%E2%98%86%E2%98%86%E2%98%85EN"
+  },
+  {
+    "no": "H-EB01/0001EN",
+    "name": "Armorknight Archangel",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0001EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■ This card cannot be called to the center.\n■[Call Cost] [You may put as many 《Armorknight》 as you like from your field into this card's soul]\n■ This card gets power+3000 for each card in this card's soul.\n[Double Attack] [Soulguard]",
+      "Flavor Text": "This is a world where even angels cannot do without being clad in steel armor.",
+      "Illustrator": "前河悠一"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0001EN"
+  },
+  {
+    "no": "H-EB01/0002EN",
+    "name": "Blue Knight, Noboru",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0002EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Knight",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "1",
+      "Power": "6000",
+      "Ability/Effect": "■ You cannot attack the left or right with this card.\n[Move] [Double Attack]",
+      "Flavor Text": "If you insist, I could come along with you?",
+      "Illustrator": "田村光久"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0002EN"
+  },
+  {
+    "no": "H-EB01/0003EN",
+    "name": "Legendary Messiah, Tasuku",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0003EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Brave / Dragon",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■ When this card enters the field, put the top card of your deck into your gauge, and you gain 1 life.\n■ At the end of the battle of this card, put this card into your drop zone.",
+      "Flavor Text": "Let's go. The world is awaiting us.",
+      "Illustrator": "田村光久"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0003EN"
+  },
+  {
+    "no": "H-EB01/0004EN",
+    "name": "Emergency Launch! Decker Drum",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0004EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■ When this card link attacks with another 《Superhero》, choose a card in the link attack, and [Stand] it. If the card that [Stand] is a card that you are [Transform] into, deal 1 damage to your opponent!! This ability only activates once per turn.",
+      "Flavor Text": "Decker Road, Open!!",
+      "Illustrator": "夕霧"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0004EN"
+  },
+  {
+    "no": "H-EB01/0005EN",
+    "name": "Super Combidragon, Brainbaltes",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0005EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Hundred Demons",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "3",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge & Put a \"Sibling Dragon, Foonbaltes\" and a \"Sibling Dragon, Kibaltes\" from your field into this card's soul]\n[Move] [Penetrate] [Soulguard] [Counterattack]",
+      "Flavor Text": "Brothers! Combine! This is the true form of us brothers!",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0005.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0005EN"
+  },
+  {
+    "no": "H-EB01/0006EN",
+    "name": "Armorknight Iblis",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0006EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight",
+      "Size": "3",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge & Put the top card of your deck into this card's soul]\n■ If there are three or more cards in the soul of your 《Weapon》, this card gets [Penetrate]. If there are five or more, this card gets an additional critical+1!\n[Double Attack] [Soulguard]",
+      "Flavor Text": "Toys made by humans are surprisingly useful.",
+      "Illustrator": "NAKAGAWA"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0006.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0006EN"
+  },
+  {
+    "no": "H-EB01/0007EN",
+    "name": "Infinite Armament, Dangerous Cradle",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0007EN",
+      "Card Type": "Item",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "1",
+      "Power": "5000",
+      "Ability/Effect": "■【Act】 Pay 1 gauge. If you do, put a 《Weapon》 from your hand or drop zone into this card's soul. You may only use this ability once per turn.\n■This card gets critical equal to the sum of the critical of 《Weapon》 in this card's soul!\n■ If there are three or more cards in this card's soul, this card gets [Penetrate].",
+      "Flavor Text": "-",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0007.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0007EN"
+  },
+  {
+    "no": "H-EB01/0008EN",
+    "name": "Death Master, Lelag Monarch",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0008EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Demon Lord / Hundred Demons",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "3",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]\n■ When this card enters the field, you may call up to two size 0 《Dungeon Enemy》 from your drop zone without paying their [Call Cost] .\n[Penetrate] [Lifelink 2]",
+      "Flavor Text": "Death is the greatest gratification. Let us savor it, time and time again……",
+      "Illustrator": "茶壱"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0008.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0008EN"
+  },
+  {
+    "no": "H-EB01/0009EN",
+    "name": "Province Baron, Shido",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0009EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Darkness",
+      "Size": "1",
+      "Defense": "410",
+      "Critical": "2",
+      "Power": "410",
+      "Ability/Effect": "■ \"hadow Dive\" This card can attack your opponent even if there is a monster in your opponent's center! \n■ When this card deals damage to your opponent, you gain 1 life..",
+      "Flavor Text": "Come, bring me more tribute～～!",
+      "Illustrator": "田村光久"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0009.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0009EN"
+  },
+  {
+    "no": "H-EB01/0010EN",
+    "name": "Mech Army Demon Lord, Agos Marh",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0010EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Demon Lord / Construct",
+      "Size": "0",
+      "Defense": "5000",
+      "Critical": "1",
+      "Power": "1000",
+      "Ability/Effect": "■【Act】 [Rest] this card. If you do, call a 《Construct》 monster from your drop zone without paying its [Call Cost] .\n[Lifelink 1]",
+      "Flavor Text": "I am the Demon Lord of the Mech Army. The master of all demonic puppets.",
+      "Illustrator": "BISAI"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0010.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0010EN"
+  },
+  {
+    "no": "H-EB01/0011EN",
+    "name": "King's Wave, Caliburn Grief",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0011EN",
+      "Card Type": "Impact",
+      "World": "Legend World",
+      "Attribute": "Hero / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have four or more different 《Hero》 in your drop zone.\n■[Cast Cost] [Pay 2 gauge]\n■【[Counter] 】 Destroy all monsters and spells on the field!",
+      "Flavor Text": "By the name of our king's sword, we will drive back all enemies!",
+      "Illustrator": "JSK"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0011.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0011EN"
+  },
+  {
+    "no": "H-EB01/0012EN",
+    "name": "Red Warrior, Road Blader",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0012EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge]\n■ When this card enters the field or [Transform], destroy a monster on your opponent's field.\n[Transform]〔Pay 2 gauge〕",
+      "Flavor Text": "The red blade slashes demons! Road Blader!",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0012.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0012EN"
+  },
+  {
+    "no": "H-EB01/0013EN",
+    "name": "Dragon Secret Arts, Dragonic Resurrection",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0013EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if the card in your buddy zone is [Rest].\n■ Call your buddy monster from your drop zone by paying its [Call Cost] , and you gain 1 life.",
+      "Flavor Text": "Once more, one more time!",
+      "Illustrator": "安達洋介"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0013.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0013EN"
+  },
+  {
+    "no": "H-EB01/0014EN",
+    "name": "Battle Aura Dragon, Extreme-Aura",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0014EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "■ \"uper Beast Aura\" When this card enters the field on  the left or right, you may pay 2 gauge. If you do, you gain 2 life..",
+      "Flavor Text": "Its body evolves with every passing day. Sometimes a sword, sometimes a shield.",
+      "Illustrator": "ナブランジャ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0014.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0014EN"
+  },
+  {
+    "no": "H-EB01/0015EN",
+    "name": "Battle Dragon Slaying Crush",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0015EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 1 gauge & Pay 2 life]\n■ Destroy a card on the field!",
+      "Flavor Text": "With just a roar of spirit, the legs cower.",
+      "Illustrator": "かにぱん"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0015.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0015EN"
+  },
+  {
+    "no": "H-EB01/0016EN",
+    "name": "Unyielding Spirit",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0016EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Get",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Put a 《Duel Dragon》 monster from your drop zone into your hand.",
+      "Flavor Text": "Never let the fire of your spirit be extinguished. \nFor when it does, you become a true loser.",
+      "Illustrator": "ナブランジャ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0016.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0016EN"
+  },
+  {
+    "no": "H-EB01/0017EN",
+    "name": "Battle Dragon Bursting Charge!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0017EN",
+      "Card Type": "Impact",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Battle Aura",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have three or more different 《Duel Dragon》 in your drop zone.\n■ Call a 《Duel Dragon》 monster from your deck by paying its [Call Cost] , and shuffle your deck.",
+      "Flavor Text": "Useless, useless, useless! Bring an army of a million if you think of stopping me!",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0017.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0017EN"
+  },
+  {
+    "no": "H-EB01/0018EN",
+    "name": "Shredding Battle Wall",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0018EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card when you are attacked and you have a 《Weapon》 equipped.\n■[Counter] Nullify the attack and you gain 1 life.",
+      "Flavor Text": "The shredding roar summons an unimaginable battle aura from deep within.",
+      "Illustrator": "久坂宗次"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0018.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0018EN"
+  },
+  {
+    "no": "H-EB01/0019EN",
+    "name": "Judge Asmodai's Super Impartial 3 Rounds, Rock! Paper! Scissors!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0019EN",
+      "Card Type": "Impact",
+      "World": "Magic World",
+      "Attribute": "72 Pillars / Draw",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 1 gauge]\n■Play \"ck-Paper-Scissors\" with your opponent three times. Draw cards equal to the number of times you win. If you lose three times, your opponent draws three cards! (Draws do not count! To count, all three times must be played until there is a winner!)",
+      "Flavor Text": "That is the correct way Solomon's lineage is passed on --",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0019.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0019EN"
+  },
+  {
+    "no": "H-EB01/0020EN",
+    "name": "New-Era Great Spell, The Creation",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0020EN",
+      "Card Type": "Impact",
+      "World": "Magic World",
+      "Attribute": "Wizard / Charge / Recovery",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Set]（This card remains on the field.）\n■[Cast Cost] [Pay 1 gauge]\n■ When you draw by the effect of a card, put the top card of your deck into your gauge, and you gain 1 life. This ability only activates once per turn. \n■ You may only [Set] one \"a Great Spell, The Creation\" on your field.rrd ge",
+      "Flavor Text": "At long last, magic has reached the realms of creation.",
+      "Illustrator": "ぴよ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0020.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0020EN"
+  },
+  {
+    "no": "H-EB01/0021EN",
+    "name": "Ninja Arts, Art of Bursting Machine Gun",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0021EN",
+      "Card Type": "Impact",
+      "World": "Katana World",
+      "Attribute": "Ninja Arts",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 gauge]\n■ Choose a size 1 or less monster on your field, search your deck for up to 3 monsters with the same card name as that monster, put them into your hand, and shuffle your deck.",
+      "Flavor Text": "Also known as, Ninja Arts, Art of Great Multiplication!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0021.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0021EN"
+  },
+  {
+    "no": "H-EB01/0022EN",
+    "name": "Dragon's Life and Death, Future and Past!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0022EN",
+      "Card Type": "Impact",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Put a monster with [Lifelink] from your field into your drop zone]\n■ Call a size 3 《Wild Dragon》 from your deck by paying its [Call Cost] , and shuffle your deck.",
+      "Flavor Text": "Where does a dragon hatch, where does it perish, where does it go, and where does it come from?",
+      "Illustrator": "かにぱん"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0022.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0022EN"
+  },
+  {
+    "no": "H-EB01/0023EN",
+    "name": "Hades Dragon Chief, Red Arrogant",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0023EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Hundred Demons",
+      "Size": "3",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "10000",
+      "Ability/Effect": "■[Call Cost] [Pay 2 gauge & Put the top card of your deck into this card's soul]\n■[Counter] 【Act】 You may discard two 《Dungeon Enemy》 from your hand. If you do, destroy a monster on the field.\n[Double Attack] [Soulguard] [Lifelink 3]",
+      "Flavor Text": "I only feast on steaks. Rare and lightly roasted. That's because I'm a rare card!",
+      "Illustrator": "イトウヨウイチ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0023.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0023EN"
+  },
+  {
+    "no": "H-EB01/0024EN",
+    "name": "Dragon Tooth Warrior",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0024EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Hundred Demons",
+      "Size": "0",
+      "Defense": "1000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■ If a size 3  monster on your field would be destroyed, you may put this card into your drop zone. If you do, that card remains on your field.",
+      "Flavor Text": "It is an undead born from the bones of a dragon. Don't think of it as just a regular skeleton!",
+      "Illustrator": "藤沢孝"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0024.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0024EN"
+  },
+  {
+    "no": "H-EB01/0025EN",
+    "name": "Bronze Golem, Jaish",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0025EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Construct",
+      "Size": "0",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "-",
+      "Flavor Text": "There exists a series of golems in the magical conquering nation, and within it, a mass-production model, \"Battle\".",
+      "Illustrator": "シロガネウサギ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0025.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0025EN"
+  },
+  {
+    "no": "H-EB01/0026EN",
+    "name": "Hidden Crossbow",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0026EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Trap / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■【[Counter] 】 Destroy a monster on your opponent's field with 3000 or less defense!",
+      "Flavor Text": "Yeowch!!?\nMy buttocks are split into two!!",
+      "Illustrator": "田村光久"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0026.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0026EN"
+  },
+  {
+    "no": "H-EB01/0027EN",
+    "name": "Adventurer's Staff, Alcsbane",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0027EN",
+      "Card Type": "Item",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Staff / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Equip Cost] [Pay 1 gauge]\n■When this card attacks and destroys your opponent's monster, or deals damage to your opponent, if you have a 《Dungeon Enemy》 on your field, put the top card of your deck into your gauge.",
+      "Flavor Text": "The fun-to-strike magical wand is now on sale in all major weapon stores across the country!",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0027.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0027EN"
+  },
+  {
+    "no": "H-EB01/0028EN",
+    "name": "Phoenix Radiation!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0028EN",
+      "Card Type": "Impact",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Dungeon Enemy",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have five life or less, you have a 《Dungeon Enemy》 monster on your field, and you have an 《Adventurer》 item equipped.\n■[Cast Cost] [Pay 3 gauge]\n■ Destroy all monsters on your opponent's field, and deal 3 damage to your opponent!!",
+      "Flavor Text": "That is an undying bird of flame that wipes out all.",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0028.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0028EN"
+  },
+  {
+    "no": "H-EB01/0029EN",
+    "name": "Asgard Saga",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0029EN",
+      "Card Type": "Impact",
+      "World": "Legend World",
+      "Attribute": "Asgard",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have two or more 《Asgard》 monsters on your field.\n■ Choose and use one of the following two. You may only cast \"rd Saga\" once per turn. \n・ Put the top card of your deck into your gauge, and draw a card.\n・ If you have 4 life or less, search your deck for up to one 《Asgard》 spell, put it into your hand, and shuffle your deck..??",
+      "Flavor Text": "Good and evil ―― will only be decided when it becomes history.",
+      "Illustrator": "一日郎"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0029.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0029EN"
+  },
+  {
+    "no": "H-EB01/0030EN",
+    "name": "Violence Familiar!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0030EN",
+      "Card Type": "Impact",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have two or more 《Black Dragon》 on your field.\n■[Cast Cost] [Pay 1 gauge]\n■【[Counter] 】 For this turn, damage dealt to your opponent from \"l Strike\" is increased by 1!!!o your",
+      "Flavor Text": "Take that! Or what?",
+      "Illustrator": "HALTO"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0030.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0030EN"
+  },
+  {
+    "no": "H-EB01/0031EN",
+    "name": "Unmovable Steel Mech, Ganzallar",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0031EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■ This card on the field cannot be destroyed nor returned to hand by card effects.\n[Ride]〔Pay 1 life〕",
+      "Flavor Text": "Tough as steel! The Unmovable Steel Mech! Ganzallar",
+      "Illustrator": "日十川麻呂"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0031.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0031EN"
+  },
+  {
+    "no": "H-EB01/0032EN",
+    "name": "Prepped and OK to Launch!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0032EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Draw",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Set]（This card remains on the field.）\n■ When you [Ride], draw two cards. Then, put this card into your drop zone. For this turn, you cannot [Set] \"ped and OK to Launch!\".\n■ You may only [Set] one \"repped and OK to Launch!\" on your field.. If",
+      "Flavor Text": "Alright, we're good to go anytime!",
+      "Illustrator": "藤沢孝"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0032.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0032EN"
+  },
+  {
+    "no": "H-EB01/0033EN",
+    "name": "Determination of the Fist Fighter, Grapple Soul",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0033EN",
+      "Card Type": "Impact",
+      "World": "Dragon World",
+      "Attribute": "Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Put an item from your field with \"ist\" in its card name into your drop zone & Pay 2 gauge]\n■【[Counter] 】 For this turn, damage dealt to you by an attack becomes 0..",
+      "Flavor Text": "If you're a man, get ready!",
+      "Illustrator": "きゃきゃ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0033.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0033EN"
+  },
+  {
+    "no": "H-EB01/0034EN",
+    "name": "Armorknight Centaur",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0034EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight",
+      "Size": "1",
+      "Defense": "4000",
+      "Critical": "1",
+      "Power": "7000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Get kicked by a horse to the drop zone!",
+      "Illustrator": "しろー大野"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0034.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0034EN"
+  },
+  {
+    "no": "H-EB01/0035EN",
+    "name": "Armorknight Salamander",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0035EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Mandeeeeeer!!",
+      "Illustrator": "猫えモン"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0035.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0035EN"
+  },
+  {
+    "no": "H-EB01/0036EN",
+    "name": "Sibling Dragon, Foonbaltes",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0036EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Hundred Demons",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Brace yourselves!",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0036.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0036EN"
+  },
+  {
+    "no": "H-EB01/0037EN",
+    "name": "Armorknight Ogre \"A\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0037EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "3",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■【Act】 If you have 5 life or less, put this card from the field into the soul of your 《Weapon》.\n■ If this card is in the soul of your 《Weapon》, that 《Weapon》 gets power+5000!",
+      "Flavor Text": "-",
+      "Illustrator": "添田一平"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0037.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0037EN"
+  },
+  {
+    "no": "H-EB01/0038EN",
+    "name": "Armorknight Jetfighter",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0038EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight",
+      "Size": "1",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n[Move]（At the beginning of each player's attack phase, if this card is on the field, you may move this card to an open monster area.)",
+      "Flavor Text": "An automated battling machine. Of course it is fitted to the brim with weapons.",
+      "Illustrator": "K2商会"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0038.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0038EN"
+  },
+  {
+    "no": "H-EB01/0039EN",
+    "name": "Sibling Dragon, Kibaltes",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0039EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Hundred Demons",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "[Move]（At the beginning of each player's attack phase, if this card is on the field, you may move this card to an open monster area.)",
+      "Flavor Text": "I'll do my best!",
+      "Illustrator": "ムラナコ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0039.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0039EN"
+  },
+  {
+    "no": "H-EB01/0040EN",
+    "name": "Infinite Demon Slay Slash",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0040EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Demon Slay / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have an item equipped.\n■[Cast Cost] [Pay 2 gauge]\n■ Destroy all size 2 or less monsters on your opponent's field!",
+      "Flavor Text": "You're in the way! Get lost!",
+      "Illustrator": "凪子"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0040.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0040EN"
+  },
+  {
+    "no": "H-EB01/0041EN",
+    "name": "Training of Skill and Life",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0041EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Charge / Recovery",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have an item equipped.\n■ Put the top two cards of your deck into your gauge, and you gain 1 life.",
+      "Flavor Text": "In the past, unknown powers were called \"Demons\", and people distanced themselves from them. Demons were then countered by \"Demon Slayers\", but when they finished their roles, they were said to have been sealed out of reach from humans.",
+      "Illustrator": "真時未砂"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0041.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0041EN"
+  },
+  {
+    "no": "H-EB01/0042EN",
+    "name": "Spear of Will, Agito",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0042EN",
+      "Card Type": "Item",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Weapon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "1",
+      "Power": "6000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Pierce, hold it, and then draw it out. It's simple isn't it?",
+      "Illustrator": "みがお"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0042.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0042EN"
+  },
+  {
+    "no": "H-EB01/0043EN",
+    "name": "Demon Arms Door, ArMoreD Gate!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0043EN",
+      "Card Type": "Impact",
+      "World": "Danger World",
+      "Attribute": "Armorknight",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have an item equipped.\n■[Cast Cost] [Put the top five cards of your deck into your drop zone]\n■ Put a card from your drop zone into the soul of a card on your field.",
+      "Flavor Text": "Come! Under me!",
+      "Illustrator": "てつこ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0043.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0043EN"
+  },
+  {
+    "no": "H-EB01/0044EN",
+    "name": "Demon Way, Ukishizumi Ikusabune",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0044EN",
+      "Card Type": "Impact",
+      "World": "Katana World",
+      "Attribute": "Demon Way",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Cast Cost] [Pay 2 gauge]\n■ Put as many 《Skull Warrior》 monsters as you like from your field into your drop zone. If you do, draw cards equal to the same number of 《Skull Warrior》 monsters put into your drop zone.",
+      "Flavor Text": "Come, come, float and sink, drop and sink, begins this merry ferry trip ♪",
+      "Illustrator": "かにぱん"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0044.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0044EN"
+  },
+  {
+    "no": "H-EB01/0045EN",
+    "name": "Charge of Virtuous Blood!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0045EN",
+      "Card Type": "Impact",
+      "World": "Ancient World",
+      "Attribute": "Raging Spirits / Dragon",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ Put the top four cards of your deck into your gauge, and put the top four cards of your opponent's deck into his or her gauge. You may only cast \"harge of Virtuous Blood!\" once per turn.",
+      "Flavor Text": "Why not just charge in heads first! Both of us!",
+      "Illustrator": "yazwo"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0045.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0045EN"
+  },
+  {
+    "no": "H-EB01/0046EN",
+    "name": "Diamond Golem, Fluud",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0046EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Construct",
+      "Size": "3",
+      "Defense": "7000",
+      "Critical": "3",
+      "Power": "9000",
+      "Ability/Effect": "■[Call Cost]  [Pay 2 gauge & Put the top card of your deck into this card's soul]\n■ When this card is attacked, for this turn, nullify the attacking card's [Penetrate]. \n[Penetrate] [Soulguard] [Lifelink 3]",
+      "Flavor Text": "Diamond, the mech army that pursues extremity, \"Eternity\".",
+      "Illustrator": "シロガネウサギ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0046.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0046EN"
+  },
+  {
+    "no": "H-EB01/0047EN",
+    "name": "Steel Golem, Futoff",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0047EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Construct",
+      "Size": "2",
+      "Defense": "7000",
+      "Critical": "3",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost] [Pay 3 gauge]\n■ When an opponent's card attacks, change the target of the attack to this card.\n[Lifelink 2]",
+      "Flavor Text": "There exists a series of golems in the magical conquering nation, and within it, a high-end model, \"Conquest\".",
+      "Illustrator": "シロガネウサギ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0047.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0047EN"
+  },
+  {
+    "no": "H-EB01/0048EN",
+    "name": "Trouble Ghost, Shuffler X",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0048EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy",
+      "Size": "2",
+      "Defense": "6000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "-",
+      "Flavor Text": "Shuffle, shuffle!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0048.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0048EN"
+  },
+  {
+    "no": "H-EB01/0049EN",
+    "name": "Iron Golem, Nasr",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0049EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Construct",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "4000",
+      "Ability/Effect": "-",
+      "Flavor Text": "There exists a series of golems in the magical conquering nation, and within it, a commander model, \"Victory\".",
+      "Illustrator": "シロガネウサギ"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0049.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0049EN"
+  },
+  {
+    "no": "H-EB01/0050EN",
+    "name": "Swordsman of the East, Zanya",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0050EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■ You may only call this card if your buddy monster is an 《Adventurer》.\n■ If there is a card on your field with \"suki\" in its card name, or if there is a card in your drop zone with \"Mission\" in its card name, this card gets [Move].. fi",
+      "Flavor Text": "Cut them all down. Let's go, Tsukikage!",
+      "Illustrator": "田村光久"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0050.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0050EN"
+  },
+  {
+    "no": "H-EB01/0051EN",
+    "name": "Apprentice Ninja, Akatsuki",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0051EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Ninja",
+      "Size": "1",
+      "Defense": "3000",
+      "Critical": "1",
+      "Power": "3000",
+      "Ability/Effect": "■ When this card links attack with another 《Adventurer》, choose a card on your field with \"sion\" in its card name, and put the top card of your deck into that card's soul face down.. \"",
+      "Flavor Text": "Leave it to m…… I can't draw it~!",
+      "Illustrator": "田村光久"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0051.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0051EN"
+  },
+  {
+    "no": "H-EB01/0052EN",
+    "name": "Entangle Roper",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0052EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy",
+      "Size": "1",
+      "Defense": "1000",
+      "Critical": "2",
+      "Power": "2000",
+      "Ability/Effect": "■ When this card is attacked, for this turn, nullify the [Penetrate] of all cards on your opponent's field.",
+      "Flavor Text": "Licky licky lick～～ン♪",
+      "Illustrator": "ケタル"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0052.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0052EN"
+  },
+  {
+    "no": "H-EB01/0053EN",
+    "name": "Quiescence of Cassiade",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0053EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you do not have a monster in the center.\n■[Counter]The next time damage would be dealt to you this turn, it is reduced by 3.",
+      "Flavor Text": "The goddess of night, Cassiade, embrace the world of eternal with that silence.",
+      "Illustrator": "日暮央"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0053.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0053EN"
+  },
+  {
+    "no": "H-EB01/0054EN",
+    "name": "Mission Card \"THE Teamwork\"",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0054EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Draw / Charge / Recovery",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■[Set]（This card remains on the field.）\n■ When an 《Adventurer》 on your field link attacks, put the top card of your deck face down into this card's soul. This ability only activates once per turn. \n■ When there are two or more cards in this card's soul, put a card from this card's soul into your hand, the rest into your gauge, and this card to your drop zone. If you do, you gain 1 life!",
+      "Flavor Text": "If we combine our powers, there will be no one we cannot beat!",
+      "Illustrator": "ceco"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0054.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0054EN"
+  },
+  {
+    "no": "H-EB01/0055EN",
+    "name": "Fortune Select!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0055EN",
+      "Card Type": "Impact",
+      "World": "Dungeon World",
+      "Attribute": "Draw / Get",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you have 4 life or less.\n■[Cast Cost] [Pay 2 gauge]\n■ Use one of the following abilities. You may only cast \"tune Select!\" once per turn. \n・ Draw two cards.\n・【[Counter] 】 Put a card from your drop zone on the top of your deck..d",
+      "Flavor Text": "This decision, will decide your future! … Well, maybe.",
+      "Illustrator": "久坂宗次"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0055.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0055EN"
+  },
+  {
+    "no": "H-EB01/0056EN",
+    "name": "Dark Interment, Over the Grudge",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0056EN",
+      "Card Type": "Impact",
+      "World": "Darkness Dragon World",
+      "Attribute": "Deep / Destruction",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if there is a size 3 《Deep》 monster on your field.\n■[Cast Cost] [Pay 1 life]\n■ Destroy an item on your opponent's field, and put this card into the soul of a monster on your field or into your gauge.",
+      "Flavor Text": "Black Dragon of Demise ―― Those find out where the name comes from will perish,",
+      "Illustrator": "Azul"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0056.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0056EN"
+  },
+  {
+    "no": "H-EB01/0057EN",
+    "name": "White Valor, Lord Takuto",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0057EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "1",
+      "Defense": "2000",
+      "Critical": "2",
+      "Power": "3000",
+      "Ability/Effect": "■ All cards with [Transform] or [Ride] on your field get power+1000 and defense+1000!",
+      "Flavor Text": "The White Melody to celebrate victories! Lord Takuto",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0057.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0057EN"
+  },
+  {
+    "no": "H-EB01/0058EN",
+    "name": "That is an Afterimage",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0058EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Defense",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■【[Counter] 】 Choose a 《Superhero》 on your field. During this turn, the next time that card on your field would be destroyed, you may prevent it from leaving the field.",
+      "Flavor Text": "Where are you looking!",
+      "Illustrator": "藤原ひさし"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0058.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0058EN"
+  },
+  {
+    "no": "H-EB01/0059EN",
+    "name": "Rock Splitter Sword, Gaia Crush!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0059EN",
+      "Card Type": "Impact",
+      "World": "Hero World",
+      "Attribute": "Fire Power",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card when your opponent has 3 life or less, and you are [Ride].\n■[Cast Cost] [Pay 2 gauge]\n■ Deal 3 damage to your opponent!!",
+      "Flavor Text": "The strike of the righteous sword splits the great lands!",
+      "Illustrator": "日十川麻呂"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0059.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0059EN"
+  },
+  {
+    "no": "H-EB01/0060EN",
+    "name": "Emergency Trans!",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0060EN",
+      "Card Type": "Impact",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Power": "-",
+      "Ability/Effect": "■ You may only cast this card if you are [Transform], and when you deal damage to your opponent.\n■[Cast Cost] [Pay 1 gauge]\n■【[Counter] 】 Put a card you are [Transform] into, into your drop zone. If you do, choose a card from your hand, [Transform] into that card by paying its [Transform] cost.",
+      "Flavor Text": "If you come this way… take this!",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_01_0060.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0060EN"
+  },
+  {
+    "no": "H-EB01/0061EN",
+    "name": "Emergency Launch! Decker Drum",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB01/0061EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "6000",
+      "Ability/Effect": "■[Call Cost] [Pay 1 gauge]\n■ When this card link attacks with another 《Superhero》, choose a card in the link attack, and [Stand] it. If the card that [Stand] is a card that you are [Transform] into, deal 1 damage to your opponent!! This ability only activates once per turn.",
+      "Flavor Text": "Decker Drum, moving out!",
+      "Illustrator": "夕霧"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/bf_h00.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB01/0061EN"
+  }
+]

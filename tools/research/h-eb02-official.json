@@ -1,0 +1,1227 @@
+[
+  {
+    "no": "H-EB02/★☆☆☆☆EN",
+    "name": "Magic World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Magic World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Magic World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/114111_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/114111/future-card-buddyfight-shadow-vs-hero-magic-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/☆★☆☆☆EN",
+    "name": "Ancient World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Ancient World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Ancient World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/114113_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/114113/future-card-buddyfight-shadow-vs-hero-ancient-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/☆☆★☆☆EN",
+    "name": "Hero World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Hero World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Hero World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/114115_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/114115/future-card-buddyfight-shadow-vs-hero-hero-world-paruko",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/☆☆☆★☆EN",
+    "name": "Hero World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Hero World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Hero World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/114116_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/114116/future-card-buddyfight-shadow-vs-hero-hero-world-mukuro",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/☆☆☆☆★EN",
+    "name": "Star Dragon World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Star Dragon World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Star Dragon World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/114117_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/114117/future-card-buddyfight-shadow-vs-hero-star-dragon-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0001EN",
+    "name": "Great Sword Deity, Kaizerion",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB02/0001EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "3",
+      "Defense": "5000",
+      "Critical": "3",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost][Pay 2 gauge]\n■ When this card enters the field or [Ride], put up to one 《Brave Machine》 from your drop zone into this card's soul.\n■ If there are three or more cards in this card's soul, this card gets critical+1!\n[Soulguard][Ride][Pay 2 gauge]",
+      "Flavor Text": "Sword Deity Combination! Kaizerioooon!!",
+      "Illustrator": "晃一"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_02_0001.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB02/0001EN"
+  },
+  {
+    "no": "H-EB02/0002EN",
+    "name": "Captain Answer Final Mode",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB02/0002EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "3",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "8000",
+      "Ability/Effect": "■[Call Cost][Pay 3 gauge]\n■【Act】If you have two or more different 《Superhero》 in your drop zone, pay 1 gauge. If you do, declare either monster or spell, and put the top card of your deck into your drop zone. If that card is of the declared card type, destroy a monster on your opponent's field, and for this turn, this card gets [Double Attack]. You may only use this ability once per turn.\n[Transform][Pay 2 gauge]",
+      "Flavor Text": "-",
+      "Illustrator": "Ｍがんぢー"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_02_0002.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB02/0002EN"
+  },
+  {
+    "no": "H-EB02/0003EN",
+    "name": "Shadow Hero, Schwarz",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB02/0003EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "2",
+      "Defense": "4000",
+      "Critical": "2",
+      "Power": "7000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge & Discard a 《Darkhero》 from your hand]\n■\"Dumb Strike\" When this card enters the field, destroy a monster on your opponent's field.\n■ At the end of the battle of this card, return this card to your hand!",
+      "Flavor Text": "Even in a world of heroes, there exist many types of people.",
+      "Illustrator": "デザイン：Mがんぢー / イラスト：Hokuto"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_02_0003.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB02/0003EN"
+  },
+  {
+    "no": "H-EB02/0004EN",
+    "name": "Rescue Dragon, Justice Drum",
+    "fields": {
+      "Expansion": "",
+      "Card No.": "H-EB02/0004EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Dragon",
+      "Size": "2",
+      "Defense": "5000",
+      "Critical": "2",
+      "Power": "5000",
+      "Ability/Effect": "■[Call Cost][Pay 1 gauge]\n■ When this card attacks and destroys your opponent's monster, if you are [Transform] into a card, [Stand] this card.",
+      "Flavor Text": "The foundation of rescuing, is a heart of justice that saves all.",
+      "Illustrator": "なかざき冬"
+    },
+    "image": "/wordpress/wp-content/images/cardlist/s/heb_02_0004.png",
+    "source": "https://en.fc-buddyfight.com/cardlist/cardDetail/?cardno=H-EB02/0004EN"
+  },
+  {
+    "no": "H-EB02/0005EN",
+    "name": "Rescue Dragon Leader, Immortal Spirit",
+    "fields": {
+      "Card No.": "H-EB02/0005EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Dragon",
+      "Size": "3",
+      "Power": "8000",
+      "Defense": "6000",
+      "Critical": "1",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\nWhen this card attacks and destroys your opponent's monster, draw a card.\r\n\n[Double Attack]"
+    },
+    "image": "H-EB02-0005EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Rescue_Dragon_Leader%2C_Immortal_Spirit",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0006EN",
+    "name": "Rescue Dragon, Forcearms",
+    "fields": {
+      "Card No.": "H-EB02/0006EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "3",
+      "Power": "8000",
+      "Defense": "7000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 3 gauge]\r\n\n[Act] Put a «Superhero» from your drop zone into this card's soul. You may only use this ability once per turn.\r\n\n[Double Attack] [Soulguard]"
+    },
+    "image": "H-EB02-0006EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Rescue_Dragon%2C_Forcearms",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0007EN",
+    "name": "Gaigrander 02",
+    "fields": {
+      "Card No.": "H-EB02/0007EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\nWhen this card enters the field, search your deck for up to one card with \"Gaigrander\" in its card name, put it into your hand, and shuffle your deck."
+    },
+    "image": "H-EB02-0007EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Gaigrander_02",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0008EN",
+    "name": "Fiery Inspector, Prominence Burst",
+    "fields": {
+      "Card No.": "H-EB02/0008EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "4000",
+      "Critical": "2",
+      "Ability/Effect": "When a «Superhero» «monster» on your field attacks and destroys your opponent's monster, for this turn, this card gets critical+1!! (This ability can activate multiple times!!)\r\n\n[Transform] [Pay 1 gauge]"
+    },
+    "image": "H-EB02-0008EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Fiery_Inspector%2C_Prominence_Burst",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0009EN",
+    "name": "Gaigrander 01",
+    "fields": {
+      "Card No.": "H-EB02/0009EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Power": "4000",
+      "Defense": "4000",
+      "Critical": "2",
+      "Ability/Effect": "[Act]  If you are Transform into this card, pay 2 gauge. If you do, search your deck for up to one card with \"Gaigrander\" in its card name, put it into your hand, and shuffle your deck.\r\n\n[Transform] [Pay 1 gauge & Return up to one card with \"Gaigrander\" in its card name you are Transform into back into your hand]"
+    },
+    "image": "H-EB02-0009EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Gaigrander_01",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0010EN",
+    "name": "Darkness Fist, Gwen",
+    "fields": {
+      "Card No.": "H-EB02/0010EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Darkness",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "If you have another «Darkhero» on your field, this card can attack your opponent even if there is a monster in your opponent's center.\r\nWhen this card deals damage to your opponent, return this card to your hand."
+    },
+    "image": "H-EB02-0010EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Darkness_Fist%2C_Gwen",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0011EN",
+    "name": "Evil Esthetics",
+    "fields": {
+      "Card No.": "H-EB02/0011EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Get",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 gauge & Pay 1 life]\r\n\nUse one of the following abilities.\r\n\n- Put up to two «Darkhero» monsters with the same size from your drop zone into your hand.\r\n\n- Put up to one «Darkhero» item from your drop zone into your hand."
+    },
+    "image": "Heb 02 0011.png",
+    "source": "https://buddyfight.fandom.com/wiki/Evil_Esthetics",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0012EN",
+    "name": "Sneak Judgement",
+    "fields": {
+      "Card No.": "H-EB02/0012EN",
+      "Card Type": "Item",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Weapon",
+      "Size": "-",
+      "Power": "4000",
+      "Defense": "-",
+      "Critical": "2",
+      "Ability/Effect": "[Equip Cost] [Pay 2 gauge]\r\n\nIf you have another «Darkhero» on your field, this card can attack your opponent even if there is a monster in his or her center.\r\n\nWhen a monster leaves your field during your attack phase, draw a card. This ability only activates once per turn."
+    },
+    "image": "H-EB02-0012EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Sneak_Judgement",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0013EN",
+    "name": "Combitrooper, Dziem",
+    "fields": {
+      "Card No.": "H-EB02/0013EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Quartet Five",
+      "Size": "3",
+      "Power": "9000",
+      "Defense": "7000",
+      "Critical": "3",
+      "Ability/Effect": "You cannot call this card.\r\n\nIf you would be dealt 4 or more damage by an attack, it is reduced to 3.\r\n\n[Act] You may discard a «Quartet Five» from your hand. If you do, destroy a size 2 or less monster on the field.\r\n\n[Penetrate] [Transform] [Pay 2 gauge & Return a «Quartet Five» that you are [Transform] into to your hand]"
+    },
+    "image": "H-EB02-0013EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Combitrooper%2C_Dziem",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0014EN",
+    "name": "Grand Calibur, Zeldline",
+    "fields": {
+      "Card No.": "H-EB02/0014EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "3",
+      "Power": "6000",
+      "Defense": "6000",
+      "Critical": "3",
+      "Ability/Effect": "[Ride] [Pay 2 gauge] (If you do, equip this card from your hand or monster space, and this card is treated as an item instead of a monster.)"
+    },
+    "image": "H-EB02-0014EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Grand_Calibur%2C_Zeldline",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0015EN",
+    "name": "Violet Valor, Lord Crow",
+    "fields": {
+      "Card No.": "H-EB02/0015EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "4000",
+      "Critical": "2",
+      "Ability/Effect": "When this card enters the field, put the top card of your deck into your gauge.\r\n\nAt the end of the battle of this card, if you have another «Darkhero» on your field, destroy this card."
+    },
+    "image": "Heb_02_015.jpeg",
+    "source": "https://buddyfight.fandom.com/wiki/Violet_Valor%2C_Lord_Crow",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0016EN",
+    "name": "Rescue Dragon, Dragschoebel",
+    "fields": {
+      "Card No.": "H-EB02/0016EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\nWhen this card enters the field, destroy a size 2 or less monster on your opponent's field. If you are Transform, then deal 1 damage to your opponent!"
+    },
+    "image": "H-EB02-0016EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Rescue_Dragon%2C_Dragschoebel",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0017EN",
+    "name": "Rescue Dragon, Transmission",
+    "fields": {
+      "Card No.": "H-EB02/0017EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Dragon",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\nWhen this card enters the field, you may pay 1 life. If you do, put up to one a card with \"Rescue Dragon\" in its card name from your drop zone into your hand."
+    },
+    "image": "H-EB02-0017.png",
+    "source": "https://buddyfight.fandom.com/wiki/Rescue_Dragon%2C_Transmission",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0018EN",
+    "name": "Rescue Dragon, Northern Bard",
+    "fields": {
+      "Card No.": "H-EB02/0018EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Dragon",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "This card cannot be called to the center.\r\n\nIf you have two or more monsters with \"Rescue Dragon\" in its card name on your field, all your monsters on the field get [Move]."
+    },
+    "image": "H-EB02-0018EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Rescue_Dragon%2C_Northern_Bard",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0019EN",
+    "name": "Rescue Dragon, Projet Gunner",
+    "fields": {
+      "Card No.": "H-EB02/0019EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Dragon",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Act] If you are Transform into a card, discard this card from your hand. If you do, put the top two cards of your deck into your gauge."
+    },
+    "image": "D-BT01A-EB02-0040EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Rescue_Dragon%2C_Projet_Gunner",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0020EN",
+    "name": "Cyber Police, Commander Gale",
+    "fields": {
+      "Card No.": "H-EB02/0020EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "All other «Superhero» on your field get power+1000!!\r\n\nWhen a «Superhero» on your field attacks and destroys your opponent's monster, put the top card of your deck into your gauge."
+    },
+    "image": "H-EB02-0020EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Cyber_Police%2C_Commander_Gale",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0021EN",
+    "name": "Grand RuLer, Silbarrier",
+    "fields": {
+      "Card No.": "H-EB02/0021EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\nWhen this card enters the field, if you are Transform into a card, draw a card."
+    },
+    "image": "PR-0165.png",
+    "source": "https://buddyfight.fandom.com/wiki/Grand_RuLer%2C_Silbarrier",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0022EN",
+    "name": "Bird Deity, Sabird",
+    "fields": {
+      "Card No.": "H-EB02/0022EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "0",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "[Act] Put this card from your hand or field into the soul of a card on your field you are Ride into.\r\n\n[Act] If you have 6 life or less, and this card is in the soul of a card you are Ride into, you may pay 1 gauge. If you do, for this turn, that card gets [Double Attack]."
+    },
+    "image": "H-EB02-0022EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Bird_Deity%2C_Sabird",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0023EN",
+    "name": "Combatant, Nebatt",
+    "fields": {
+      "Card No.": "H-EB02/0023EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Hundred Demons",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "\"Evil Forces Storming In!\" When a size 2 or greater «Darkhero» enters your field, if this card is in your drop zone, you may call this card on your field. \"Evil Forces Storming In!\" only activates once per turn."
+    },
+    "image": "H-EB02-0023EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Combatant%2C_Nebatt",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0024EN",
+    "name": "Momentary Flash",
+    "fields": {
+      "Card No.": "H-EB02/0024EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Destruction",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have 6 life or less, and you are Ride into a card.\r\n\n[Cast Cost] [Pay 1 gauge]\r\n\nDestroy a card on your opponent's field."
+    },
+    "image": "H-EB02-0024EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Momentary_Flash",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0025EN",
+    "name": "Body of Steel",
+    "fields": {
+      "Card No.": "H-EB02/0025EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Enhance",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] Choose a «Brave Machine» in battle, and for this battle, it gets defense+5000 and Counterattack."
+    },
+    "image": "D-BT04-0071.png",
+    "source": "https://buddyfight.fandom.com/wiki/Body_of_Steel",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0026EN",
+    "name": "Fighting For the Sake of Others",
+    "fields": {
+      "Card No.": "H-EB02/0026EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Draw",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have 5 life or less.\r\n\nDiscard your entire hand, then draw 3 cards! You may only cast \"Fighting For the Sake of Others\" once per turn. (You can cast this card even if you do not have any cards in hand!)"
+    },
+    "image": "H-EB02-0026EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Fighting_For_the_Sake_of_Others",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0027EN",
+    "name": "I'm Finished with You",
+    "fields": {
+      "Card No.": "H-EB02/0027EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Draw / Charge / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Destroy a «Darkhero» monster on your field!]\r\n\n[Counter] Put the top card of your deck into your gauge, and draw a card. You may only cast \"I'm Finished with You\" once per turn."
+    },
+    "image": "PR-0196EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/I'm_Finished_with_You",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0028EN",
+    "name": "First Darkhero Hideout",
+    "fields": {
+      "Card No.": "H-EB02/0028EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Draw",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\r\n\nWhen a «Darkhero» monster enters your field, draw a card. This ability only activates once per turn.\r\n\nYou may only [Set] one \"First Darkhero Hideout\" on your field."
+    },
+    "image": "H-EB02-0028EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/First_Darkhero_Hideout",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0029EN",
+    "name": "Super Headquarters, Brave Fort",
+    "fields": {
+      "Card No.": "H-EB02/0029EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Charge",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\r\n\nWhen your «Brave Machine» enters the field or Ride, put the top card of your deck into your gauge. This ability only activates once per turn.\r\n\nIf your life becomes 0, destroy a card on your field you are Ride. If you do, your life becomes 1, and destroy this card.\r\n\nYou may only [Set] one \"Super Headquarters, Brave Fort\" on your field."
+    },
+    "image": "H-EB02-0029EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Super_Headquarters%2C_Brave_Fort",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0030EN",
+    "name": "I've Come Back to Take You Down!",
+    "fields": {
+      "Card No.": "H-EB02/0030EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Get",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 gauge. If you are not Transform into a card, pay another 1 gauge.]\r\n\nChoose a «Superhero» monster from your drop zone and put it into your hand."
+    },
+    "image": "H-EB02-0030EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/I've_Come_Back_to_Take_You_Down!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0031EN",
+    "name": "But He is of the Lowest Rank",
+    "fields": {
+      "Card No.": "H-EB02/0031EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Get / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card when a size 1 or less «Darkhero» monster on your field is destroyed.\r\n\n[Counter] Search your deck for up to one «Darkhero» monster or item, put it into your hand, and shuffle your deck. You may only cast \"But He is of the Lowest Rank\" once per turn."
+    },
+    "image": "H-EB02-0031EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/But_He_is_of_the_Lowest_Rank",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0032EN",
+    "name": "Infinity Death Crest!",
+    "fields": {
+      "Card No.": "H-EB02/0032EN",
+      "Card Type": "Impact",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if your opponent has 4 life or less, you do not have monsters on your field, and you have a «Darkhero» item equipped.\r\n\n[Cast Cost] [Pay 2 gauge]\r\n\nDeal 4 damage to your opponent!! The damage dealt by this card cannot be reduced!"
+    },
+    "image": "H-EB02-0032EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Infinity_Death_Crest!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0033EN",
+    "name": "Brave Energy Full Drive!",
+    "fields": {
+      "Card No.": "H-EB02/0033EN",
+      "Card Type": "Impact",
+      "World": "Hero World",
+      "Attribute": "Fire Power",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you are Ride on a card and your opponent has 5 life or less.\r\n\n[Cast Cost] [Pay 2 gauge]\r\n\nDeal 2 damage to your opponent!! Then, deal damage to your opponent equal to number of cards in the soul of a card you are Ride on! The damage dealt by this card cannot be reduced!"
+    },
+    "image": "S-RC01-027EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Brave_Energy_Full_Drive!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0034EN",
+    "name": "Steel Beast Battle Robo, Gaidenor",
+    "fields": {
+      "Card No.": "H-EB02/0034EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "3",
+      "Power": "7000",
+      "Defense": "7000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge & Put two «Brave Machine» monsters from your field into this card's soul]\r\n\n[Double Attack] [Soulguard]"
+    },
+    "image": "H-EB02-0034EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Steel_Beast_Battle_Robo%2C_Gaidenor",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0035EN",
+    "name": "Corrupted One, Erational",
+    "fields": {
+      "Card No.": "H-EB02/0035EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Hundred Demons",
+      "Size": "2",
+      "Power": "10000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "At the end of the battle of this card, destroy this card."
+    },
+    "image": "H-EB02-0035EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Corrupted_One%2C_Erational",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0036EN",
+    "name": "Buster Bone Armor",
+    "fields": {
+      "Card No.": "H-EB02/0036EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Hundred Demons",
+      "Size": "2",
+      "Power": "8000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "When this card attacks, pay 1 gauge.\r\n[Penetrate] (If this card attacks and destroys your opponent's monster in the center, this card deals damage equal to its critical to your opponent.)"
+    },
+    "image": "Heb_02_036.jpeg",
+    "source": "https://buddyfight.fandom.com/wiki/Buster_Bone_Armor",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0037EN",
+    "name": "Gaigrander, \"Finish Form\"",
+    "fields": {
+      "Card No.": "H-EB02/0037EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "2000",
+      "Critical": "3",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\n[Counter][Act] \"Crimson Spin!\" During your attack phase, Transform into this card from your hand by paying the Transform cost. You may only use \"Crimson Spin!\" once per turn.\r\n\n[Penetrate] [Transform] [Pay 1 gauge & Return a card with \"Gaigrander\" in its card name you are Transform into back into your hand]"
+    },
+    "image": "H-EB02-0037EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Gaigrander%2C_%22Finish_Form%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0038EN",
+    "name": "Gaigrander, \"Analyze Form\"",
+    "fields": {
+      "Card No.": "H-EB02/0038EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "2",
+      "Power": "3000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\n[Counter][Act] During your opponent's attack phase, Transform into this card from your hand by paying the Transform cost.\r\n\n[Transform] [Pay 1 gauge & Return a card with \"Gaigrander\" in its card name you are Transform into back into your hand]"
+    },
+    "image": "H-EB02-0038EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Gaigrander%2C_%22Analyze_Form%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0039EN",
+    "name": "\"Sacrifice\", Iron Moon Slash",
+    "fields": {
+      "Card No.": "H-EB02/0039EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "1",
+      "Power": "6000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "[Act] You may discard a «Darkhero» from your hand. If you do, deal 1 damage to your opponent! You may only use this ability once per turn.\r\nAt the end of the battle of this card, destroy this card."
+    },
+    "image": "H-EB02-0039EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/%22Sacrifice%22%2C_Iron_Moon_Slash",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0040EN",
+    "name": "Cyber Police, Stealth Hunter",
+    "fields": {
+      "Card No.": "H-EB02/0040EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine",
+      "Size": "1",
+      "Power": "5000",
+      "Defense": "5000",
+      "Critical": "1",
+      "Ability/Effect": "-"
+    },
+    "image": "H-EB02-0040.png",
+    "source": "https://buddyfight.fandom.com/wiki/Cyber_Police%2C_Stealth_Hunter",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0041EN",
+    "name": "Radio Control Machine, Boldam Breaker",
+    "fields": {
+      "Card No.": "H-EB02/0041EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "1",
+      "Power": "5000",
+      "Defense": "3000",
+      "Critical": "1",
+      "Ability/Effect": "When this card attacks and destroys your opponent's monster, put the top card of your deck into your gauge."
+    },
+    "image": "H-EB02-0041.png",
+    "source": "https://buddyfight.fandom.com/wiki/Radio_Control_Machine%2C_Boldam_Breaker",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0042EN",
+    "name": "The Scar",
+    "fields": {
+      "Card No.": "H-EB02/0042EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "1",
+      "Power": "4000",
+      "Defense": "4000",
+      "Critical": "3",
+      "Ability/Effect": "At the end of the battle of this card, destroy this card."
+    },
+    "image": "Heb_02_0042.jpeg",
+    "source": "https://buddyfight.fandom.com/wiki/The_Scar",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0043EN",
+    "name": "Beast Deity, Tigerthrust",
+    "fields": {
+      "Card No.": "H-EB02/0043EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "1",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Act]  Put this card from your hand or field, into the soul of a card on your field you are Ride on.\r\n\nIf this card is in the soul of a card you are Ride on, that card gets [Penetrate]."
+    },
+    "image": "H-EB02-0043EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Beast_Deity%2C_Tigerthrust",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0044EN",
+    "name": "Cyber Police, Heroic Blader",
+    "fields": {
+      "Card No.": "H-EB02/0044EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Brave Machine",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "[Move] (At the beginning of each player's attack phase, if this card is on the field, you may move this card to an open monster area.)"
+    },
+    "image": "H-EB02-0044EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Cyber_Police%2C_Heroic_Blader",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0045EN",
+    "name": "Rescue Dragon, Erase Flare",
+    "fields": {
+      "Card No.": "H-EB02/0045EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Dragon",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "When a «Superhero» on your field attacks and destroys your opponent's monster, destroy a spell on your opponent's field."
+    },
+    "image": "H-EB02-0045.png",
+    "source": "https://buddyfight.fandom.com/wiki/Rescue_Dragon%2C_Erase_Flare",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0046EN",
+    "name": "Judgement, Hollow Strydarm",
+    "fields": {
+      "Card No.": "H-EB02/0046EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "When this card attacks and deals damage to your opponent, put a card from your opponent's gauge into his or her drop zone.\r\n\nAt the end of the battle of this card, destroy this card."
+    },
+    "image": "Heb_02_0046.jpeg",
+    "source": "https://buddyfight.fandom.com/wiki/Judgement%2C_Hollow_Strydarm",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0047EN",
+    "name": "Rescue Dragon, Doctor Aid",
+    "fields": {
+      "Card No.": "H-EB02/0047EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Dragon",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "3000",
+      "Critical": "1",
+      "Ability/Effect": "When a «Superhero» on your field attacks and destroys your opponent's monster, you gain 1 life! This ability only activates once per turn."
+    },
+    "image": "H-EB02-0047EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Rescue_Dragon%2C_Doctor_Aid",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0048EN",
+    "name": "Radio Control Machine, Makishi Rider",
+    "fields": {
+      "Card No.": "H-EB02/0048EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "1",
+      "Power": "1000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "-"
+    },
+    "image": "H-EB02-0048EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Radio_Control_Machine%2C_Makishi_Rider",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0049EN",
+    "name": "Thief Cat",
+    "fields": {
+      "Card No.": "H-EB02/0049EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Brave Machine",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "1000",
+      "Critical": "3",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\nAt the end of the battle of this card, put this card on the bottom of your deck."
+    },
+    "image": "H-EB02-0049EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Thief_Cat",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0050EN",
+    "name": "Rescue Dragon, Nightstalker",
+    "fields": {
+      "Card No.": "H-EB02/0050EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Dragon",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "-"
+    },
+    "image": "H-EB02-0050.png",
+    "source": "https://buddyfight.fandom.com/wiki/Rescue_Dragon%2C_Nightstalker",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0051EN",
+    "name": "Ocean Deity, Slashark",
+    "fields": {
+      "Card No.": "H-EB02/0051EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Brave Machine",
+      "Size": "0",
+      "Power": "1000",
+      "Defense": "3000",
+      "Critical": "1",
+      "Ability/Effect": "[Act] Put this card from your hand or field, into the soul of a card on your field you are Ride on.\r\n\nIf this card is in the soul of a card you are Ride on, that card gets power+1000 and defense+1000!"
+    },
+    "image": "H-EB02-0051EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Ocean_Deity%2C_Slashark",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0052EN",
+    "name": "Be Glad That You Can be of Use to Me",
+    "fields": {
+      "Card No.": "H-EB02/0052EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Destruction / Recovery",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 2 gauge & Put the top card of your deck into your drop zone]\r\n\nIf the card put into your drop zone is «Darkhero», destroy an item on your opponent's field, and you gain 2 life. If it is not a«Darkhero», return this card to your hand."
+    },
+    "image": "Heb_02_052.jpeg",
+    "source": "https://buddyfight.fandom.com/wiki/Be_Glad_That_You_Can_be_of_Use_to_Me",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0053EN",
+    "name": "I Have No Business with the Likes Of You!",
+    "fields": {
+      "Card No.": "H-EB02/0053EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Destruction",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card during the main phase on your opponent's turn.\r\n\n[Cast Cost] [Pay 4 gauge]\r\n\n[Counter] Destroy all monsters on the field!"
+    },
+    "image": "Heb_02_053.jpeg",
+    "source": "https://buddyfight.fandom.com/wiki/I_Have_No_Business_with_the_Likes_Of_You!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0054EN",
+    "name": "I Leave...the Rest to You",
+    "fields": {
+      "Card No.": "H-EB02/0054EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Destruction",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you are Ride on a card.\r\n\n[Cast Cost] [Pay 1 life & Put a card you are Ride on from your field into your drop zone]\r\n\n[Counter] Destroy a card on your opponent's field."
+    },
+    "image": "H-EB02-0054EN_%28Sample%29.png",
+    "source": "https://buddyfight.fandom.com/wiki/I_Leave...the_Rest_to_You",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0055EN",
+    "name": "It's Here, the NEW Suit!",
+    "fields": {
+      "Card No.": "H-EB02/0055EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Enhance",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] Choose a «Superhero» in battle and for this battle, give it power+2000, defense+2000. Then, if you are Transform into that card, for this battle, give it an additional power+4000 and defense+4000!"
+    },
+    "image": "D-CBT-0098.png",
+    "source": "https://buddyfight.fandom.com/wiki/It's_Here%2C_the_NEW_Suit!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0056EN",
+    "name": "Arduous Training",
+    "fields": {
+      "Card No.": "H-EB02/0056EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Enhance",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you are Transform into, or Ride on a card.\r\n\n[Cast Cost] [Pay 1 life]\r\n\nChoose an item on your field, and for this turn, give it power+5000, critical+1, and [Penetrate]!"
+    },
+    "image": "H-EB02-0056EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Arduous_Training",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0057EN",
+    "name": "Long-range Cannon",
+    "fields": {
+      "Card No.": "H-EB02/0057EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Enhance",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you are Ride into a card.\r\n\n[Cast Cost] [Pay 1 gauge]\r\n\nFor this turn, a card on your field you are Ride into can attack your opponent even if there is a monster in your opponent's center."
+    },
+    "image": "H-EB02-0057EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Long-range_Cannon",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0058EN",
+    "name": "I Won't Let that Happen!",
+    "fields": {
+      "Card No.": "H-EB02/0058EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Defense",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you are being attacked.\r\n\n[Counter] Move a «Superhero» monster on your field to the center, and change the target of the attack to that monster."
+    },
+    "image": "H-EB02-0058EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/I_Won't_Let_that_Happen!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0059EN",
+    "name": "For Such an Attack to...",
+    "fields": {
+      "Card No.": "H-EB02/0059EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Defense",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card when your opponent is attacking alone with a card with 4000 power or less.\r\n\n[Counter] Nullify the attack!!"
+    },
+    "image": "H-EB02-0059EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/For_Such_an_Attack_to...",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0060EN",
+    "name": "It Doesn't Work!!",
+    "fields": {
+      "Card No.": "H-EB02/0060EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Defense / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] The next time damage would be dealt to you this turn, it is reduced by 2."
+    },
+    "image": "H-EB02-0060EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/It_Doesn't_Work!!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0061EN",
+    "name": "Shadow Requiem",
+    "fields": {
+      "Card No.": "H-EB02/0061EN",
+      "Card Type": "Item",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Weapon",
+      "Size": "-",
+      "Power": "6000",
+      "Defense": "-",
+      "Critical": "3",
+      "Ability/Effect": "[Counter] The next time damage would be dealt to you this turn, it is reduced by 2."
+    },
+    "image": "H-EB02-0061EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Shadow_Requiem",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0062EN",
+    "name": "Superior Justice Driver!",
+    "fields": {
+      "Card No.": "H-EB02/0062EN",
+      "Card Type": "Impact",
+      "World": "Hero World",
+      "Attribute": "Superhero",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if two or more of your opponent's monsters were destroyed this turn.\r\n\n[Cast Cost] [Pay 2 gauge]\r\n\nDeal 3 damage to your opponent!!"
+    },
+    "image": "H-EB02-0062EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Superior_Justice_Driver!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0063EN",
+    "name": "Dead or Alive!",
+    "fields": {
+      "Card No.": "H-EB02/0063EN",
+      "Card Type": "Impact",
+      "World": "Hero World",
+      "Attribute": "Death",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have 3 life or less.\r\n\nPlay \"Rock-Paper-Scissors\" with your opponent. Deal 3 damage to the player who loses!! Then, you may pay 2 gauge. If you do, search your deck for up to one \"Dead or Alive!\", put it into your hand, and shuffle your deck."
+    },
+    "image": "H-EB02-0063EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Dead_or_Alive!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB02/0064EN",
+    "name": "Rescue Dragon, Justice Drum",
+    "fields": {
+      "Card No.": "H-EB02/0064EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Superhero / Dragon",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "{{Call Cost|Pay 1 gauge}}\nWhen this card attacks and destroys your opponent's monster, if you are {{Transform}} into a card, [Stand] this card."
+    },
+    "image": "H-EB02-0004EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Rescue_Dragon%2C_Justice_Drum",
+    "supplement": true
+  }
+]

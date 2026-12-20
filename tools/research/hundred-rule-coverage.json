@@ -1,0 +1,6760 @@
+{
+  "source": "https://en.fc-buddyfight.com/products/past-seasons/",
+  "releases": [
+    {
+      "code": "H-SD01",
+      "name": "Crimson Fist",
+      "group": 1725,
+      "alias": "H-TD01",
+      "count": 17,
+      "date": "2015-04-24",
+      "kind": "deck"
+    },
+    {
+      "code": "H-SD02",
+      "name": "Radiant Force",
+      "group": 1724,
+      "alias": "H-TD02",
+      "count": 17,
+      "date": "2015-04-24",
+      "kind": "deck"
+    },
+    {
+      "code": "H-BT01",
+      "name": "Neo Enforcer ver.E",
+      "group": 1723,
+      "count": 116,
+      "date": "2015-05-01"
+    },
+    {
+      "code": "H-EB01",
+      "name": "Miracle Impack!",
+      "group": 1722,
+      "count": 61,
+      "stars": 5,
+      "date": "2015-06-12"
+    },
+    {
+      "code": "H-TD01",
+      "name": "Dragonic Star",
+      "group": 1721,
+      "alias": "H-TD03",
+      "count": 18,
+      "date": "2015-07-10",
+      "kind": "deck"
+    },
+    {
+      "code": "H-TD02",
+      "name": "Malicious Demons",
+      "group": 1720,
+      "alias": "H-TD04",
+      "count": 17,
+      "date": "2015-07-10",
+      "kind": "deck"
+    },
+    {
+      "code": "H-BT02",
+      "name": "Galaxy Burst",
+      "group": 1719,
+      "count": 122,
+      "date": "2015-07-17"
+    },
+    {
+      "code": "H-EB02",
+      "name": "Shadow VS Hero",
+      "group": 1718,
+      "count": 64,
+      "stars": 5,
+      "date": "2015-08-14"
+    },
+    {
+      "code": "H-EB03",
+      "name": "Lord of Hundred Thunders",
+      "group": 1717,
+      "count": 61,
+      "stars": 5,
+      "date": "2015-09-25"
+    },
+    {
+      "code": "H-BT03",
+      "name": "Assault of the Omni Lords",
+      "group": 1716,
+      "count": 135,
+      "date": "2015-10-16"
+    },
+    {
+      "code": "H-EB04",
+      "name": "Buddy Allstars+",
+      "group": 1715,
+      "count": 103,
+      "stars": 5,
+      "date": "2015-12-18"
+    },
+    {
+      "code": "H-BT04",
+      "name": "Mikado Evolution",
+      "group": 1714,
+      "count": 122,
+      "date": "2016-01-22"
+    },
+    {
+      "code": "H-PP01",
+      "name": "Terror of the Inverse Omni Lords",
+      "group": 1727,
+      "count": 77,
+      "date": "2016-02-26"
+    }
+  ],
+  "cards": [
+    {
+      "id": "hsd010001",
+      "number": "H-SD01/0001EN",
+      "name": "First Crimson Chieftain, Greatest General",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010002",
+      "number": "H-SD01/0002EN",
+      "name": "Crimson Battler, Extreme Blow Dragon",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hsd010003",
+      "number": "H-SD01/0003EN",
+      "name": "Crimson Battler, Boosted Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010004",
+      "number": "H-SD01/0004EN",
+      "name": "Crimson Battler, Grand Kick Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010005",
+      "number": "H-SD01/0005EN",
+      "name": "Crimson Battler, Spin Nail Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010006",
+      "number": "H-SD01/0006EN",
+      "name": "Crimson Battler, Hammer Bowl Dragon",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hsd010007",
+      "number": "H-SD01/0007EN",
+      "name": "Crimson Battler, Starting Dragon",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hsd010008",
+      "number": "H-SD01/0008EN",
+      "name": "Crimson Battler, Maintenance Kid",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010009",
+      "number": "H-SD01/0009EN",
+      "name": "Dragonic Gate Breaker",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010010",
+      "number": "H-SD01/0010EN",
+      "name": "Dragonic Directive",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010011",
+      "number": "H-SD01/0011EN",
+      "name": "Primeval Dragon Shield",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010012",
+      "number": "H-SD01/0012EN",
+      "name": "Dragonic Aura",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010013",
+      "number": "H-SD01/0013EN",
+      "name": "Green Dragon Shield",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hsd010014",
+      "number": "H-SD01/0014EN",
+      "name": "Assail Sword, Dragoraptor",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010015",
+      "number": "H-SD01/0015EN",
+      "name": "Battle Spirit Fist, Dragosoul",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hsd010016",
+      "number": "H-SD01/0016EN",
+      "name": "Crimson Soul Grenade!!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd010017",
+      "number": "H-SD01/0017EN",
+      "name": "Dragon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hsd020001",
+      "number": "H-SD02/0001EN",
+      "name": "Adventure Continent, Gunvellz",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020002",
+      "number": "H-SD02/0002EN",
+      "name": "Rescue Dragon, Crossbuster",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hsd020003",
+      "number": "H-SD02/0003EN",
+      "name": "Eco-Ｈero, Solarpanelman",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020004",
+      "number": "H-SD02/0004EN",
+      "name": "Heavy Trooper, Iron Saver",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hsd020005",
+      "number": "H-SD02/0005EN",
+      "name": "Radio Controlled Machine, Maxstorm",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020006",
+      "number": "H-SD02/0006EN",
+      "name": "Stray Warrior, Vier",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020007",
+      "number": "H-SD02/0007EN",
+      "name": "Cyber Police, Hyper Rescue",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hsd020008",
+      "number": "H-SD02/0008EN",
+      "name": "Draw Away the Lackeys!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020009",
+      "number": "H-SD02/0009EN",
+      "name": "There, I See It!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020010",
+      "number": "H-SD02/0010EN",
+      "name": "Justice Will Prevail!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020011",
+      "number": "H-SD02/0011EN",
+      "name": "It's About Time I Got Serious!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020012",
+      "number": "H-SD02/0012EN",
+      "name": "I've Seen Through Your Moves!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020013",
+      "number": "H-SD02/0013EN",
+      "name": "Launch! Buddy Police",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020014",
+      "number": "H-SD02/0014EN",
+      "name": "I'm Still Alive!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020015",
+      "number": "H-SD02/0015EN",
+      "name": "Army Rifle, Line Thunder",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020016",
+      "number": "H-SD02/0016EN",
+      "name": "Equation of Victory, Winning Formula!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hsd020017",
+      "number": "H-SD02/0017EN",
+      "name": "Hero World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt010001",
+      "number": "H-BT01/0001EN",
+      "name": "Second Crimson Chieftain, Burning Fore",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010002",
+      "number": "H-BT01/0002EN",
+      "name": "Fifth Omni Dragon Lord, Tenbu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010003",
+      "number": "H-BT01/0003EN",
+      "name": "Ultimate Neo Dragon, Drum the Future",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010004",
+      "number": "H-BT01/0004EN",
+      "name": "Ethereal Overlord, Gang the King",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010005",
+      "number": "H-BT01/0005EN",
+      "name": "Twin-Headed Hellhound, Orthrus",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010006",
+      "number": "H-BT01/0006EN",
+      "name": "Rigel Orion",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010007",
+      "number": "H-BT01/0007EN",
+      "name": "Ultimate Card Burn",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010008",
+      "number": "H-BT01/0008EN",
+      "name": "Captain Answer",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt010009",
+      "number": "H-BT01/0009EN",
+      "name": "Dragon Knight, Calamity Jane",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010010",
+      "number": "H-BT01/0010EN",
+      "name": "Crimson Battler, Guns Knuckle Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010011",
+      "number": "H-BT01/0011EN",
+      "name": "Wicked Dragon Emperor, Billion Knuckle",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010012",
+      "number": "H-BT01/0012EN",
+      "name": "Ice Prison Emperor, Cocytus Greed",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010013",
+      "number": "H-BT01/0013EN",
+      "name": "Dekalfar Demon Swordsman, Heim",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010014",
+      "number": "H-BT01/0014EN",
+      "name": "Starfall Night",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010015",
+      "number": "H-BT01/0015EN",
+      "name": "Oswira Gard",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010016",
+      "number": "H-BT01/0016EN",
+      "name": "Infinite Robo, Mathematics",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010017",
+      "number": "H-BT01/0017EN",
+      "name": "Martian UFO, Takosuke",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010018",
+      "number": "H-BT01/0018EN",
+      "name": "Rescue Dragon Mach Braver",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010019",
+      "number": "H-BT01/0019EN",
+      "name": "Call, Super Machine!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010020",
+      "number": "H-BT01/0020EN",
+      "name": "Buddy Sword",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010021",
+      "number": "H-BT01/0021EN",
+      "name": "Crimson Battler, Drum Bunker Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010022",
+      "number": "H-BT01/0022EN",
+      "name": "Dragon Knight, Shohashou",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010023",
+      "number": "H-BT01/0023EN",
+      "name": "Dragodefense",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010024",
+      "number": "H-BT01/0024EN",
+      "name": "Crimson Fist, Dragobｌaze",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010025",
+      "number": "H-BT01/0025EN",
+      "name": "Gigantic Crusher!!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010026",
+      "number": "H-BT01/0026EN",
+      "name": "Fifth Omni Divine Arts, Howling Storm!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010027",
+      "number": "H-BT01/0027EN",
+      "name": "Bash Dragon Emperor, Champion Lord",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010028",
+      "number": "H-BT01/0028EN",
+      "name": "Demonic Fairy Dragon, Sorciere",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010029",
+      "number": "H-BT01/0029EN",
+      "name": "Dragon Kid, Ricky",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010030",
+      "number": "H-BT01/0030EN",
+      "name": "Maximum Manliness! Palm of the Fury Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010031",
+      "number": "H-BT01/0031EN",
+      "name": "Stellar Deity, Astraeus",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010032",
+      "number": "H-BT01/0032EN",
+      "name": "Dragon Extermination Knight, Siegfried",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010033",
+      "number": "H-BT01/0033EN",
+      "name": "Great Fate, Frozen Stars",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010034",
+      "number": "H-BT01/0034EN",
+      "name": "Buddy Police, Decker Drum",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010035",
+      "number": "H-BT01/0035EN",
+      "name": "Explosive Takedown, Rampage Sonic",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010036",
+      "number": "H-BT01/0036EN",
+      "name": "Cyber Police, Lightning Chaser",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010037",
+      "number": "H-BT01/0037EN",
+      "name": "Card Burn",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt010038",
+      "number": "H-BT01/0038EN",
+      "name": "Ninth Warrior, Nine",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010039",
+      "number": "H-BT01/0039EN",
+      "name": "Hyper Energy",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010040",
+      "number": "H-BT01/0040EN",
+      "name": "Impact! Double Sword Slasher!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010041",
+      "number": "H-BT01/0041EN",
+      "name": "Rampage Blaster!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010042",
+      "number": "H-BT01/0042EN",
+      "name": "Damage Control",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010043",
+      "number": "H-BT01/0043EN",
+      "name": "Wind Call Cavalry, Voltex Arms",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010044",
+      "number": "H-BT01/0044EN",
+      "name": "Machaela Sword Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010045",
+      "number": "H-BT01/0045EN",
+      "name": "Crimson Battler, Break Shoulder Dragon",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010046",
+      "number": "H-BT01/0046EN",
+      "name": "Dragon Knight, Bat Masterson",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010047",
+      "number": "H-BT01/0047EN",
+      "name": "Dragonic Air Raid",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010048",
+      "number": "H-BT01/0048EN",
+      "name": "Superior Buddy",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010049",
+      "number": "H-BT01/0049EN",
+      "name": "Rage Thirst Emperor, Grand Wilderness",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010050",
+      "number": "H-BT01/0050EN",
+      "name": "Burning Right Bruder",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010051",
+      "number": "H-BT01/0051EN",
+      "name": "Blizzard Left Bruder",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010052",
+      "number": "H-BT01/0052EN",
+      "name": "Soaring Dragon, Fair Skylines",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010053",
+      "number": "H-BT01/0053EN",
+      "name": "Dragon Arcadia",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010054",
+      "number": "H-BT01/0054EN",
+      "name": "Taurus Aldebaran",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010055",
+      "number": "H-BT01/0055EN",
+      "name": "Bronze Giant, Talos",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010056",
+      "number": "H-BT01/0056EN",
+      "name": "Moon Celestial, Selene",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010057",
+      "number": "H-BT01/0057EN",
+      "name": "Star Bow, Artemis Arrow",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010058",
+      "number": "H-BT01/0058EN",
+      "name": "Chosen Being",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010059",
+      "number": "H-BT01/0059EN",
+      "name": "Type-36 Armored Convoy, Raigo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010060",
+      "number": "H-BT01/0060EN",
+      "name": "Card Rhino",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010061",
+      "number": "H-BT01/0061EN",
+      "name": "Hero Hunter, Sieben",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010062",
+      "number": "H-BT01/0062EN",
+      "name": "Cyber Police, Assault Leader",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010063",
+      "number": "H-BT01/0063EN",
+      "name": "New Program! 3-Man Squad Quartet Five",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010064",
+      "number": "H-BT01/0064EN",
+      "name": "… Or So the Dream I had Went",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010065",
+      "number": "H-BT01/0065EN",
+      "name": "Why is there a banana peel here!?",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010066",
+      "number": "H-BT01/0066EN",
+      "name": "Hero Climax!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010067",
+      "number": "H-BT01/0067EN",
+      "name": "Battle Deity Robo, Genbu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010068",
+      "number": "H-BT01/0068EN",
+      "name": "Actor Knights the Star",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010069",
+      "number": "H-BT01/0069EN",
+      "name": "Battle Deity Support",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010070",
+      "number": "H-BT01/0070EN",
+      "name": "Disasquake Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010071",
+      "number": "H-BT01/0071EN",
+      "name": "Crimson Battler, Shield-Arm Dragon",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010072",
+      "number": "H-BT01/0072EN",
+      "name": "Crimson Battler, Bay Rush Drake",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010073",
+      "number": "H-BT01/0073EN",
+      "name": "Dragon Knight, Tadakatsu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010074",
+      "number": "H-BT01/0074EN",
+      "name": "Crimson Battler, Radical Leg Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010075",
+      "number": "H-BT01/0075EN",
+      "name": "Dragonic Survive",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010076",
+      "number": "H-BT01/0076EN",
+      "name": "Dragonic Repair Weapon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010077",
+      "number": "H-BT01/0077EN",
+      "name": "Dragonic Repair Shield",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010078",
+      "number": "H-BT01/0078EN",
+      "name": "Blazing Dragon Fist, Dragoburst",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010079",
+      "number": "H-BT01/0079EN",
+      "name": "Blade Dragon Emperor, Vorpal Spartar",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010080",
+      "number": "H-BT01/0080EN",
+      "name": "Island Dragon of the Origin, Little Land Mu",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010081",
+      "number": "H-BT01/0081EN",
+      "name": "Gathering of the Armed Dragons",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010082",
+      "number": "H-BT01/0082EN",
+      "name": "Dragon Prudent",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010083",
+      "number": "H-BT01/0083EN",
+      "name": "Sky Splitting Armor, Masurao",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010084",
+      "number": "H-BT01/0084EN",
+      "name": "Sirius Lailaps",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010085",
+      "number": "H-BT01/0085EN",
+      "name": "Capella Origar",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010086",
+      "number": "H-BT01/0086EN",
+      "name": "Procyon Melampus",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010087",
+      "number": "H-BT01/0087EN",
+      "name": "Sulizers Gard",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010088",
+      "number": "H-BT01/0088EN",
+      "name": "Mobile Berserker, Gomaguts",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010089",
+      "number": "H-BT01/0089EN",
+      "name": "Card Serpent",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010090",
+      "number": "H-BT01/0090EN",
+      "name": "First Warrior, Einder",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010091",
+      "number": "H-BT01/0091EN",
+      "name": "Second Warrior, Zweider",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010092",
+      "number": "H-BT01/0092EN",
+      "name": "Heavy Trooper, Metal Prisoner",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010093",
+      "number": "H-BT01/0093EN",
+      "name": "Third Warrior, Dreider",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010094",
+      "number": "H-BT01/0094EN",
+      "name": "Fire All Cannons!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010095",
+      "number": "H-BT01/0095EN",
+      "name": "Reckless Bravery……",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010096",
+      "number": "H-BT01/0096EN",
+      "name": "Actor Knights the Sun",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010097",
+      "number": "H-BT01/0097EN",
+      "name": "Actor Knights the Moon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010098",
+      "number": "H-BT01/0098EN",
+      "name": "Battle Deity Robo, Sky Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010099",
+      "number": "H-BT01/0099EN",
+      "name": "Battle Deity Robo, Nightmare",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010100",
+      "number": "H-BT01/0100EN",
+      "name": "Crimson Battler, Drum Bunker Dragon",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt010101",
+      "number": "H-BT01/0101EN",
+      "name": "Demonic Demise Dragon, Azi Dahaka",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt010102",
+      "number": "H-BT01/0102EN",
+      "name": "Twin Demon Dragon, Zahhak",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010103",
+      "number": "H-BT01/0103EN",
+      "name": "Dragon Throne",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010104",
+      "number": "H-BT01/0104EN",
+      "name": "Demonic Demise Sword, Aqulta Gwaneff",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010105",
+      "number": "H-BT01/0105EN",
+      "name": "Dragon Ein",
+      "status": "ready",
+      "basis": "flag permission"
+    },
+    {
+      "id": "hbt010106",
+      "number": "H-BT01/0106EN",
+      "name": "Super Armordragon, Vajra  Blaster Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010107",
+      "number": "H-BT01/0107EN",
+      "name": "Loki the Ehrgeiz",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010108",
+      "number": "H-BT01/0108EN",
+      "name": "Dragon Return System",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010109",
+      "number": "H-BT01/0109EN",
+      "name": "Dragonblade, Drumsword",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010110",
+      "number": "H-BT01/0110EN",
+      "name": "Fang Slade Drum",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010111",
+      "number": "H-BT01/0111EN",
+      "name": "Moon Wolf, Managarmr",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010112",
+      "number": "H-BT01/0112EN",
+      "name": "Frost Wall, Nevel Vans",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010113",
+      "number": "H-BT01/0113EN",
+      "name": "Red Dragon Shield",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010114",
+      "number": "H-BT01/0114EN",
+      "name": "Ice Emperor, Thrudgelmir",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt010115",
+      "number": "H-BT01/0115EN",
+      "name": "Secret Army of the Divine King, Vodan Shadow",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt010116",
+      "number": "H-BT01/0116EN",
+      "name": "Horn of Demise, Gjallarhorn",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb01soooo",
+      "number": "H-EB01/★☆☆☆☆EN",
+      "name": "Dragon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb01osooo",
+      "number": "H-EB01/☆★☆☆☆EN",
+      "name": "Danger World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb01oosoo",
+      "number": "H-EB01/☆☆★☆☆EN",
+      "name": "Magic World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb01oooso",
+      "number": "H-EB01/☆☆☆★☆EN",
+      "name": "Katana World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb01oooos",
+      "number": "H-EB01/☆☆☆☆★EN",
+      "name": "Dungeon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb010001",
+      "number": "H-EB01/0001EN",
+      "name": "Armorknight Archangel",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010002",
+      "number": "H-EB01/0002EN",
+      "name": "Blue Knight, Noboru",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010003",
+      "number": "H-EB01/0003EN",
+      "name": "Legendary Messiah, Tasuku",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010004",
+      "number": "H-EB01/0004EN",
+      "name": "Emergency Launch! Decker Drum",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010005",
+      "number": "H-EB01/0005EN",
+      "name": "Super Combidragon, Brainbaltes",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010006",
+      "number": "H-EB01/0006EN",
+      "name": "Armorknight Iblis",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010007",
+      "number": "H-EB01/0007EN",
+      "name": "Infinite Armament, Dangerous Cradle",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010008",
+      "number": "H-EB01/0008EN",
+      "name": "Death Master, Lelag Monarch",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010009",
+      "number": "H-EB01/0009EN",
+      "name": "Province Baron, Shido",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010010",
+      "number": "H-EB01/0010EN",
+      "name": "Mech Army Demon Lord, Agos Marh",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010011",
+      "number": "H-EB01/0011EN",
+      "name": "King's Wave, Caliburn Grief",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010012",
+      "number": "H-EB01/0012EN",
+      "name": "Red Warrior, Road Blader",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010013",
+      "number": "H-EB01/0013EN",
+      "name": "Dragon Secret Arts, Dragonic Resurrection",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010014",
+      "number": "H-EB01/0014EN",
+      "name": "Battle Aura Dragon, Extreme-Aura",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010015",
+      "number": "H-EB01/0015EN",
+      "name": "Battle Dragon Slaying Crush",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010016",
+      "number": "H-EB01/0016EN",
+      "name": "Unyielding Spirit",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010017",
+      "number": "H-EB01/0017EN",
+      "name": "Battle Dragon Bursting Charge!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010018",
+      "number": "H-EB01/0018EN",
+      "name": "Shredding Battle Wall",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010019",
+      "number": "H-EB01/0019EN",
+      "name": "Judge Asmodai's Super Impartial 3 Rounds, Rock! Paper! Scissors!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010020",
+      "number": "H-EB01/0020EN",
+      "name": "New-Era Great Spell, The Creation",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010021",
+      "number": "H-EB01/0021EN",
+      "name": "Ninja Arts, Art of Bursting Machine Gun",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010022",
+      "number": "H-EB01/0022EN",
+      "name": "Dragon's Life and Death, Future and Past!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010023",
+      "number": "H-EB01/0023EN",
+      "name": "Hades Dragon Chief, Red Arrogant",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010024",
+      "number": "H-EB01/0024EN",
+      "name": "Dragon Tooth Warrior",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010025",
+      "number": "H-EB01/0025EN",
+      "name": "Bronze Golem, Jaish",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb010026",
+      "number": "H-EB01/0026EN",
+      "name": "Hidden Crossbow",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010027",
+      "number": "H-EB01/0027EN",
+      "name": "Adventurer's Staff, Alcsbane",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010028",
+      "number": "H-EB01/0028EN",
+      "name": "Phoenix Radiation!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010029",
+      "number": "H-EB01/0029EN",
+      "name": "Asgard Saga",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010030",
+      "number": "H-EB01/0030EN",
+      "name": "Violence Familiar!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010031",
+      "number": "H-EB01/0031EN",
+      "name": "Unmovable Steel Mech, Ganzallar",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010032",
+      "number": "H-EB01/0032EN",
+      "name": "Prepped and OK to Launch!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010033",
+      "number": "H-EB01/0033EN",
+      "name": "Determination of the Fist Fighter, Grapple Soul",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010034",
+      "number": "H-EB01/0034EN",
+      "name": "Armorknight Centaur",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb010035",
+      "number": "H-EB01/0035EN",
+      "name": "Armorknight Salamander",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb010036",
+      "number": "H-EB01/0036EN",
+      "name": "Sibling Dragon, Foonbaltes",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb010037",
+      "number": "H-EB01/0037EN",
+      "name": "Armorknight Ogre \"A\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010038",
+      "number": "H-EB01/0038EN",
+      "name": "Armorknight Jetfighter",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010039",
+      "number": "H-EB01/0039EN",
+      "name": "Sibling Dragon, Kibaltes",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010040",
+      "number": "H-EB01/0040EN",
+      "name": "Infinite Demon Slay Slash",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010041",
+      "number": "H-EB01/0041EN",
+      "name": "Training of Skill and Life",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010042",
+      "number": "H-EB01/0042EN",
+      "name": "Spear of Will, Agito",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb010043",
+      "number": "H-EB01/0043EN",
+      "name": "Demon Arms Door, ArMoreD Gate!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010044",
+      "number": "H-EB01/0044EN",
+      "name": "Demon Way, Ukishizumi Ikusabune",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010045",
+      "number": "H-EB01/0045EN",
+      "name": "Charge of Virtuous Blood!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010046",
+      "number": "H-EB01/0046EN",
+      "name": "Diamond Golem, Fluud",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010047",
+      "number": "H-EB01/0047EN",
+      "name": "Steel Golem, Futoff",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010048",
+      "number": "H-EB01/0048EN",
+      "name": "Trouble Ghost, Shuffler X",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb010049",
+      "number": "H-EB01/0049EN",
+      "name": "Iron Golem, Nasr",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb010050",
+      "number": "H-EB01/0050EN",
+      "name": "Swordsman of the East, Zanya",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010051",
+      "number": "H-EB01/0051EN",
+      "name": "Apprentice Ninja, Akatsuki",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010052",
+      "number": "H-EB01/0052EN",
+      "name": "Entangle Roper",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010053",
+      "number": "H-EB01/0053EN",
+      "name": "Quiescence of Cassiade",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010054",
+      "number": "H-EB01/0054EN",
+      "name": "Mission Card \"THE Teamwork\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010055",
+      "number": "H-EB01/0055EN",
+      "name": "Fortune Select!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010056",
+      "number": "H-EB01/0056EN",
+      "name": "Dark Interment, Over the Grudge",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010057",
+      "number": "H-EB01/0057EN",
+      "name": "White Valor, Lord Takuto",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010058",
+      "number": "H-EB01/0058EN",
+      "name": "That is an Afterimage",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010059",
+      "number": "H-EB01/0059EN",
+      "name": "Rock Splitter Sword, Gaia Crush!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010060",
+      "number": "H-EB01/0060EN",
+      "name": "Emergency Trans!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb010061",
+      "number": "H-EB01/0061EN",
+      "name": "Emergency Launch! Decker Drum",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "htd010001",
+      "number": "H-TD01/0001EN",
+      "name": "Cosmo Strada, Galaxias",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010002",
+      "number": "H-TD01/0002EN",
+      "name": "Demonblaze, Maxwell",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010003",
+      "number": "H-TD01/0003EN",
+      "name": "Stardust, Globule",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "htd010004",
+      "number": "H-TD01/0004EN",
+      "name": "Rainbow Vision, Shadowscare",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "htd010005",
+      "number": "H-TD01/0005EN",
+      "name": "Child Star, Astrojet",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "htd010006",
+      "number": "H-TD01/0006EN",
+      "name": "Dragonarms, Cavalier",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010007",
+      "number": "H-TD01/0007EN",
+      "name": "Dragonarms, Vogel",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010008",
+      "number": "H-TD01/0008EN",
+      "name": "The Crater, Basin",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "htd010009",
+      "number": "H-TD01/0009EN",
+      "name": "Dragonarms, Divisigator",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010010",
+      "number": "H-TD01/0010EN",
+      "name": "Star Blast",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010011",
+      "number": "H-TD01/0011EN",
+      "name": "Planet Memory",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010012",
+      "number": "H-TD01/0012EN",
+      "name": "Speculight Ring",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010013",
+      "number": "H-TD01/0013EN",
+      "name": "Shining Rain",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010014",
+      "number": "H-TD01/0014EN",
+      "name": "Proto Barrier",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010015",
+      "number": "H-TD01/0015EN",
+      "name": "Star Saber, Reflection",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010016",
+      "number": "H-TD01/0016EN",
+      "name": "Photon Saber, Meteor",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "htd010017",
+      "number": "H-TD01/0017EN",
+      "name": "Photon Edge Universe!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd010018",
+      "number": "H-TD01/0018EN",
+      "name": "Star Dragon World",
+      "status": "ready",
+      "basis": "flag permission"
+    },
+    {
+      "id": "htd020001",
+      "number": "H-TD02/0001EN",
+      "name": "Hundred Demons General, Gokumengaiou",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020002",
+      "number": "H-TD02/0002EN",
+      "name": "Dark Dragon, Demochill",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "htd020003",
+      "number": "H-TD02/0003EN",
+      "name": "Evil Dragon, Gataraoroch",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020004",
+      "number": "H-TD02/0004EN",
+      "name": "Poisonous Water Dragon, Zazamera",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020005",
+      "number": "H-TD02/0005EN",
+      "name": "Thunder Summoner, Reiki",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020006",
+      "number": "H-TD02/0006EN",
+      "name": "Corpse Spirit, Draogul",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "htd020007",
+      "number": "H-TD02/0007EN",
+      "name": "Living Mad Gazer",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "htd020008",
+      "number": "H-TD02/0008EN",
+      "name": "Ogre Size Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020009",
+      "number": "H-TD02/0009EN",
+      "name": "Hundred Demons Sorcery, Tennomimakari",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020010",
+      "number": "H-TD02/0010EN",
+      "name": "Hundred Demons Sorcery, Ryubokushihai",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020011",
+      "number": "H-TD02/0011EN",
+      "name": "Hundred Demons' Tome of Judgement",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020012",
+      "number": "H-TD02/0012EN",
+      "name": "Starved Yamigedo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020013",
+      "number": "H-TD02/0013EN",
+      "name": "Hundred Demons Sorcery, Yamitagae",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020014",
+      "number": "H-TD02/0014EN",
+      "name": "Hungry Claw, Raiga",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020015",
+      "number": "H-TD02/0015EN",
+      "name": "Fiendish Blade, Urahonekui",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020016",
+      "number": "H-TD02/0016EN",
+      "name": "\"Beast Mode\", Hungry Claw War!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "htd020017",
+      "number": "H-TD02/0017EN",
+      "name": "Parade of Hundred Demons",
+      "status": "ready",
+      "basis": "flag permission"
+    },
+    {
+      "id": "hbt020001",
+      "number": "H-BT02/0001EN",
+      "name": "Armordeity, Dynamis",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020002",
+      "number": "H-BT02/0002EN",
+      "name": "First Omni Beast Lord, Ziun",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020003",
+      "number": "H-BT02/0003EN",
+      "name": "Nanomachine Ninja, Byakuya",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020004",
+      "number": "H-BT02/0004EN",
+      "name": "Fairy King, Oberon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020005",
+      "number": "H-BT02/0005EN",
+      "name": "Seventh Omni Earth Lord, Count Dawn",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020006",
+      "number": "H-BT02/0006EN",
+      "name": "Cosmic Storm, Greisen ZK",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020007",
+      "number": "H-BT02/0007EN",
+      "name": "Sixth Omni Storm Lord, Variable Cord",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020008",
+      "number": "H-BT02/0008EN",
+      "name": "Star Guardian, Jackknife",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020009",
+      "number": "H-BT02/0009EN",
+      "name": "Jackknife, \"Anzestor\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020010",
+      "number": "H-BT02/0010EN",
+      "name": "Ghoul Deity, Gojinmaru",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020011",
+      "number": "H-BT02/0011EN",
+      "name": "Yumi Ninja, Suiha",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020012",
+      "number": "H-BT02/0012EN",
+      "name": "Lightning Speed, Tsukiusagi",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020013",
+      "number": "H-BT02/0013EN",
+      "name": "Water Slash Sword, Murasame",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020014",
+      "number": "H-BT02/0014EN",
+      "name": "Deity of Sun and Death, Bloody King",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020015",
+      "number": "H-BT02/0015EN",
+      "name": "Odd Bird, Harpy",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020016",
+      "number": "H-BT02/0016EN",
+      "name": "Divine Spear, Gugnir",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020017",
+      "number": "H-BT02/0017EN",
+      "name": "Dragonic Armored Ship, Marshal Fortress",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020018",
+      "number": "H-BT02/0018EN",
+      "name": "Dragonarms Factory",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020019",
+      "number": "H-BT02/0019EN",
+      "name": "Sudden Wormhole",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020020",
+      "number": "H-BT02/0020EN",
+      "name": "Thunder Claw, Narukami",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020021",
+      "number": "H-BT02/0021EN",
+      "name": "Drum Bunker Dragon, \"Spinning Lance\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020022",
+      "number": "H-BT02/0022EN",
+      "name": "Fatal Arms Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020023",
+      "number": "H-BT02/0023EN",
+      "name": "Crimson Battler, Double Katar Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020024",
+      "number": "H-BT02/0024EN",
+      "name": "Crimson Battler, Power Stamp Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020025",
+      "number": "H-BT02/0025EN",
+      "name": "Dragon Knight, Lincoln",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020026",
+      "number": "H-BT02/0026EN",
+      "name": "Trap Master Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020027",
+      "number": "H-BT02/0027EN",
+      "name": "Dragon Knight, Cromwell",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020028",
+      "number": "H-BT02/0028EN",
+      "name": "Dragon Knight, Lenus",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020029",
+      "number": "H-BT02/0029EN",
+      "name": "Thunder Knights, Silverchain Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020030",
+      "number": "H-BT02/0030EN",
+      "name": "4000 Festival!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020031",
+      "number": "H-BT02/0031EN",
+      "name": "Ring of Crimson",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020032",
+      "number": "H-BT02/0032EN",
+      "name": "Demonic Descend Ninja, Zeon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020033",
+      "number": "H-BT02/0033EN",
+      "name": "Kalavinka, Uguisukomachi",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020034",
+      "number": "H-BT02/0034EN",
+      "name": "Hidden Sword Ninja, Sekitetsu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020035",
+      "number": "H-BT02/0035EN",
+      "name": "Demonic Way of Hundred Demons, Akishoki",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020036",
+      "number": "H-BT02/0036EN",
+      "name": "Odd Ritual, Skull Festival",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020037",
+      "number": "H-BT02/0037EN",
+      "name": "Absolute Sword, Azure Cascade Formation",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020038",
+      "number": "H-BT02/0038EN",
+      "name": "Wolfman, Gutz",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020039",
+      "number": "H-BT02/0039EN",
+      "name": "Valkyrie, Brilliant Brynhildr",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020040",
+      "number": "H-BT02/0040EN",
+      "name": "Purplish Green Dragon, Peluda",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020041",
+      "number": "H-BT02/0041EN",
+      "name": "Cait Sith in Boots",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020042",
+      "number": "H-BT02/0042EN",
+      "name": "Vert Deus, Matrix",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020043",
+      "number": "H-BT02/0043EN",
+      "name": "Dragonarms, Elgar Cannon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020044",
+      "number": "H-BT02/0044EN",
+      "name": "Barracal Barret",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020045",
+      "number": "H-BT02/0045EN",
+      "name": "Earth Barrier",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020046",
+      "number": "H-BT02/0046EN",
+      "name": "Radiant Punisher!!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020047",
+      "number": "H-BT02/0047EN",
+      "name": "Battle Deity Robo, GIZAI Emperor",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020048",
+      "number": "H-BT02/0048EN",
+      "name": "Cut Whip Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020049",
+      "number": "H-BT02/0049EN",
+      "name": "Thunder Knights, Spike Shoulder Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020050",
+      "number": "H-BT02/0050EN",
+      "name": "Thunder Knights, Slide Wing Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020051",
+      "number": "H-BT02/0051EN",
+      "name": "Fist of the Red Battler",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020052",
+      "number": "H-BT02/0052EN",
+      "name": "Dragonic Loop",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020053",
+      "number": "H-BT02/0053EN",
+      "name": "Thunderclap, Goraiko",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020054",
+      "number": "H-BT02/0054EN",
+      "name": "Outlander, Bokunryu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020055",
+      "number": "H-BT02/0055EN",
+      "name": "One-Eyed Ninja, Refu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020056",
+      "number": "H-BT02/0056EN",
+      "name": "Demon Kid, Hiunmaru",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020057",
+      "number": "H-BT02/0057EN",
+      "name": "Rampage, Chizomegumo",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt020058",
+      "number": "H-BT02/0058EN",
+      "name": "Sword Skill, Sen no Sen",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020059",
+      "number": "H-BT02/0059EN",
+      "name": "Reinforced Formation of Hundred Demons",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020060",
+      "number": "H-BT02/0060EN",
+      "name": "Ninja Arts, Mat Flipping Technique",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020061",
+      "number": "H-BT02/0061EN",
+      "name": "Demon Way, Oborogenbu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020062",
+      "number": "H-BT02/0062EN",
+      "name": "Dashing in the Moonlight, Red Cap",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020063",
+      "number": "H-BT02/0063EN",
+      "name": "Fairy Knight, Daoine Shee",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020064",
+      "number": "H-BT02/0064EN",
+      "name": "Loyal Unicorn",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020065",
+      "number": "H-BT02/0065EN",
+      "name": "Night Witch, Clear",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020066",
+      "number": "H-BT02/0066EN",
+      "name": "Death Summoning Tears of the Banshee",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020067",
+      "number": "H-BT02/0067EN",
+      "name": "Book of Illusions, Mabinogion",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020068",
+      "number": "H-BT02/0068EN",
+      "name": "Annoying Ways of the Troll",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020069",
+      "number": "H-BT02/0069EN",
+      "name": "The Godjenesis!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020070",
+      "number": "H-BT02/0070EN",
+      "name": "Photon Crown, Geocorona",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020071",
+      "number": "H-BT02/0071EN",
+      "name": "Brun Deus, Akision",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020072",
+      "number": "H-BT02/0072EN",
+      "name": "Dragonarms, Artiliger",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020073",
+      "number": "H-BT02/0073EN",
+      "name": "Star Saber, Asteroid",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020074",
+      "number": "H-BT02/0074EN",
+      "name": "Photon Saber, Filament",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020075",
+      "number": "H-BT02/0075EN",
+      "name": "Battle Deity Robo, Azul Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020076",
+      "number": "H-BT02/0076EN",
+      "name": "Battle Deity Robo, Search Whale",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020077",
+      "number": "H-BT02/0077EN",
+      "name": "Operation Restraint",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020078",
+      "number": "H-BT02/0078EN",
+      "name": "Thunder Knights, Sword Bunker Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020079",
+      "number": "H-BT02/0079EN",
+      "name": "Kris Knife Dragon",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt020080",
+      "number": "H-BT02/0080EN",
+      "name": "Crimson Battler, Burn Guts Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020081",
+      "number": "H-BT02/0081EN",
+      "name": "Systemic Dagger, \"Black Edge\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020082",
+      "number": "H-BT02/0082EN",
+      "name": "Dragon Knight, Ranmaru",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt020083",
+      "number": "H-BT02/0083EN",
+      "name": "Dragonic Teamwork",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020084",
+      "number": "H-BT02/0084EN",
+      "name": "Martial Bones Fist, Dragosquare",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020085",
+      "number": "H-BT02/0085EN",
+      "name": "Almighty, Dokakusai",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020086",
+      "number": "H-BT02/0086EN",
+      "name": "Japanese Blade Ninja, Hachimonji",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt020087",
+      "number": "H-BT02/0087EN",
+      "name": "Composed, Kageitachi",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020088",
+      "number": "H-BT02/0088EN",
+      "name": "Ceremony of Exorcism",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020089",
+      "number": "H-BT02/0089EN",
+      "name": "Demon Way, Fool's Festival",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020090",
+      "number": "H-BT02/0090EN",
+      "name": "Elite Sword, Dojigiri",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020091",
+      "number": "H-BT02/0091EN",
+      "name": "White Dragon, Gwiber",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020092",
+      "number": "H-BT02/0092EN",
+      "name": "Carved Stallion of Dreams, Dalahast",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020093",
+      "number": "H-BT02/0093EN",
+      "name": "Red Dragon, Welsh",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020094",
+      "number": "H-BT02/0094EN",
+      "name": "Demonic Beast of Gem, Vouivre",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020095",
+      "number": "H-BT02/0095EN",
+      "name": "Great Spell, Weiterstadt",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020096",
+      "number": "H-BT02/0096EN",
+      "name": "Algis Gard",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020097",
+      "number": "H-BT02/0097EN",
+      "name": "Giant Star, Leitning",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020098",
+      "number": "H-BT02/0098EN",
+      "name": "Mother Space, Oortcloud",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt020099",
+      "number": "H-BT02/0099EN",
+      "name": "Azul, Tesslamagna",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020100",
+      "number": "H-BT02/0100EN",
+      "name": "Shooting Star, Balmeteor",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020101",
+      "number": "H-BT02/0101EN",
+      "name": "Star Cruiser, Orbital",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt020102",
+      "number": "H-BT02/0102EN",
+      "name": "Dragonarms, Winchisker",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020103",
+      "number": "H-BT02/0103EN",
+      "name": "Battle Deity Robo, Spear Kart",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt020104",
+      "number": "H-BT02/0104EN",
+      "name": "Battle Deity Robo, Missile Dog",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020105",
+      "number": "H-BT02/0105EN",
+      "name": "End of War",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020106",
+      "number": "H-BT02/0106EN",
+      "name": "Fall Back",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020107",
+      "number": "H-BT02/0107EN",
+      "name": "Disturb",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020108",
+      "number": "H-BT02/0108EN",
+      "name": "Star Guardian, Jackknife",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt020109",
+      "number": "H-BT02/0109EN",
+      "name": "Great Fiend, Yamigedo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020110",
+      "number": "H-BT02/0110EN",
+      "name": "Great Fiend, Yamigedo",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt020111",
+      "number": "H-BT02/0111EN",
+      "name": "Soaring Flame, Lindwurm",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020112",
+      "number": "H-BT02/0112EN",
+      "name": "Reinforced Formation of Hundred Demons",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt020113",
+      "number": "H-BT02/0113EN",
+      "name": "Thunder Claw, Narukami",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt020114",
+      "number": "H-BT02/0114EN",
+      "name": "Parade of Hundred Demons",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt020115",
+      "number": "H-BT02/0115EN",
+      "name": "Crimson Battler, Rock Bunker Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020116",
+      "number": "H-BT02/0116EN",
+      "name": "Crimson Battler, Heavy-impact Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020117",
+      "number": "H-BT02/0117EN",
+      "name": "Dragonic Assault",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020118",
+      "number": "H-BT02/0118EN",
+      "name": "Tempest Sword, Makiarashi",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020119",
+      "number": "H-BT02/0119EN",
+      "name": "Fire Stone Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020120",
+      "number": "H-BT02/0120EN",
+      "name": "Buddy Buddy BAAAAAN!!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020121",
+      "number": "H-BT02/0121EN",
+      "name": "Flame Giant, Surtr",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt020122",
+      "number": "H-BT02/0122EN",
+      "name": "Evil Dragon, Nidhogg",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb02soooo",
+      "number": "H-EB02/★☆☆☆☆EN",
+      "name": "Magic World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb02osooo",
+      "number": "H-EB02/☆★☆☆☆EN",
+      "name": "Ancient World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb02oosoo",
+      "number": "H-EB02/☆☆★☆☆EN",
+      "name": "Hero World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb02oooso",
+      "number": "H-EB02/☆☆☆★☆EN",
+      "name": "Hero World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb02oooos",
+      "number": "H-EB02/☆☆☆☆★EN",
+      "name": "Star Dragon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb020001",
+      "number": "H-EB02/0001EN",
+      "name": "Great Sword Deity, Kaizerion",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020002",
+      "number": "H-EB02/0002EN",
+      "name": "Captain Answer Final Mode",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020003",
+      "number": "H-EB02/0003EN",
+      "name": "Shadow Hero, Schwarz",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020004",
+      "number": "H-EB02/0004EN",
+      "name": "Rescue Dragon, Justice Drum",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020005",
+      "number": "H-EB02/0005EN",
+      "name": "Rescue Dragon Leader, Immortal Spirit",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020006",
+      "number": "H-EB02/0006EN",
+      "name": "Rescue Dragon, Forcearms",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020007",
+      "number": "H-EB02/0007EN",
+      "name": "Gaigrander 02",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020008",
+      "number": "H-EB02/0008EN",
+      "name": "Fiery Inspector, Prominence Burst",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020009",
+      "number": "H-EB02/0009EN",
+      "name": "Gaigrander 01",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020010",
+      "number": "H-EB02/0010EN",
+      "name": "Darkness Fist, Gwen",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020011",
+      "number": "H-EB02/0011EN",
+      "name": "Evil Esthetics",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020012",
+      "number": "H-EB02/0012EN",
+      "name": "Sneak Judgement",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020013",
+      "number": "H-EB02/0013EN",
+      "name": "Combitrooper, Dziem",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020014",
+      "number": "H-EB02/0014EN",
+      "name": "Grand Calibur, Zeldline",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020015",
+      "number": "H-EB02/0015EN",
+      "name": "Violet Valor, Lord Crow",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020016",
+      "number": "H-EB02/0016EN",
+      "name": "Rescue Dragon, Dragschoebel",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020017",
+      "number": "H-EB02/0017EN",
+      "name": "Rescue Dragon, Transmission",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020018",
+      "number": "H-EB02/0018EN",
+      "name": "Rescue Dragon, Northern Bard",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020019",
+      "number": "H-EB02/0019EN",
+      "name": "Rescue Dragon, Projet Gunner",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020020",
+      "number": "H-EB02/0020EN",
+      "name": "Cyber Police, Commander Gale",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020021",
+      "number": "H-EB02/0021EN",
+      "name": "Grand RuLer, Silbarrier",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020022",
+      "number": "H-EB02/0022EN",
+      "name": "Bird Deity, Sabird",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020023",
+      "number": "H-EB02/0023EN",
+      "name": "Combatant, Nebatt",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020024",
+      "number": "H-EB02/0024EN",
+      "name": "Momentary Flash",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020025",
+      "number": "H-EB02/0025EN",
+      "name": "Body of Steel",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020026",
+      "number": "H-EB02/0026EN",
+      "name": "Fighting For the Sake of Others",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020027",
+      "number": "H-EB02/0027EN",
+      "name": "I'm Finished with You",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020028",
+      "number": "H-EB02/0028EN",
+      "name": "First Darkhero Hideout",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020029",
+      "number": "H-EB02/0029EN",
+      "name": "Super Headquarters, Brave Fort",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020030",
+      "number": "H-EB02/0030EN",
+      "name": "I've Come Back to Take You Down!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020031",
+      "number": "H-EB02/0031EN",
+      "name": "But He is of the Lowest Rank",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020032",
+      "number": "H-EB02/0032EN",
+      "name": "Infinity Death Crest!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020033",
+      "number": "H-EB02/0033EN",
+      "name": "Brave Energy Full Drive!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020034",
+      "number": "H-EB02/0034EN",
+      "name": "Steel Beast Battle Robo, Gaidenor",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020035",
+      "number": "H-EB02/0035EN",
+      "name": "Corrupted One, Erational",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020036",
+      "number": "H-EB02/0036EN",
+      "name": "Buster Bone Armor",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020037",
+      "number": "H-EB02/0037EN",
+      "name": "Gaigrander, \"Finish Form\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020038",
+      "number": "H-EB02/0038EN",
+      "name": "Gaigrander, \"Analyze Form\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020039",
+      "number": "H-EB02/0039EN",
+      "name": "\"Sacrifice\", Iron Moon Slash",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020040",
+      "number": "H-EB02/0040EN",
+      "name": "Cyber Police, Stealth Hunter",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb020041",
+      "number": "H-EB02/0041EN",
+      "name": "Radio Control Machine, Boldam Breaker",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020042",
+      "number": "H-EB02/0042EN",
+      "name": "The Scar",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020043",
+      "number": "H-EB02/0043EN",
+      "name": "Beast Deity, Tigerthrust",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020044",
+      "number": "H-EB02/0044EN",
+      "name": "Cyber Police, Heroic Blader",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020045",
+      "number": "H-EB02/0045EN",
+      "name": "Rescue Dragon, Erase Flare",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020046",
+      "number": "H-EB02/0046EN",
+      "name": "Judgement, Hollow Strydarm",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020047",
+      "number": "H-EB02/0047EN",
+      "name": "Rescue Dragon, Doctor Aid",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020048",
+      "number": "H-EB02/0048EN",
+      "name": "Radio Control Machine, Makishi Rider",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb020049",
+      "number": "H-EB02/0049EN",
+      "name": "Thief Cat",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020050",
+      "number": "H-EB02/0050EN",
+      "name": "Rescue Dragon, Nightstalker",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb020051",
+      "number": "H-EB02/0051EN",
+      "name": "Ocean Deity, Slashark",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020052",
+      "number": "H-EB02/0052EN",
+      "name": "Be Glad That You Can be of Use to Me",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020053",
+      "number": "H-EB02/0053EN",
+      "name": "I Have No Business with the Likes Of You!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020054",
+      "number": "H-EB02/0054EN",
+      "name": "I Leave...the Rest to You",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020055",
+      "number": "H-EB02/0055EN",
+      "name": "It's Here, the NEW Suit!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020056",
+      "number": "H-EB02/0056EN",
+      "name": "Arduous Training",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020057",
+      "number": "H-EB02/0057EN",
+      "name": "Long-range Cannon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020058",
+      "number": "H-EB02/0058EN",
+      "name": "I Won't Let that Happen!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020059",
+      "number": "H-EB02/0059EN",
+      "name": "For Such an Attack to...",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020060",
+      "number": "H-EB02/0060EN",
+      "name": "It Doesn't Work!!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020061",
+      "number": "H-EB02/0061EN",
+      "name": "Shadow Requiem",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020062",
+      "number": "H-EB02/0062EN",
+      "name": "Superior Justice Driver!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020063",
+      "number": "H-EB02/0063EN",
+      "name": "Dead or Alive!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb020064",
+      "number": "H-EB02/0064EN",
+      "name": "Rescue Dragon, Justice Drum",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb03soooo",
+      "number": "H-EB03/★☆☆☆☆EN",
+      "name": "Katana World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb03osooo",
+      "number": "H-EB03/☆★☆☆☆EN",
+      "name": "Dungeon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb03oosoo",
+      "number": "H-EB03/☆☆★☆☆EN",
+      "name": "Legend World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb03oooso",
+      "number": "H-EB03/☆☆☆★☆EN",
+      "name": "Darkness Dragon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb03oooos",
+      "number": "H-EB03/☆☆☆☆★EN",
+      "name": "Darkness Dragon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb030001",
+      "number": "H-EB03/0001EN",
+      "name": "Hundred Demons General, Iyonorasetsuryu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030002",
+      "number": "H-EB03/0002EN",
+      "name": "Hundred Demons General, Gishingyuki",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030003",
+      "number": "H-EB03/0003EN",
+      "name": "Hundred Demons General, Braiden",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030004",
+      "number": "H-EB03/0004EN",
+      "name": "Resurrected Evil Deity, Yamigedo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030005",
+      "number": "H-EB03/0005EN",
+      "name": "Gedo Shield",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030006",
+      "number": "H-EB03/0006EN",
+      "name": "Armorknight Tiger \"A\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030007",
+      "number": "H-EB03/0007EN",
+      "name": "User of Darkness, Dunstan",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030008",
+      "number": "H-EB03/0008EN",
+      "name": "Poison Dragon Emperor, Misty Envy",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030009",
+      "number": "H-EB03/0009EN",
+      "name": "Caster of Forbidden Techniques, Velgaren",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030010",
+      "number": "H-EB03/0010EN",
+      "name": "Gate of Darkness Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030011",
+      "number": "H-EB03/0011EN",
+      "name": "Stranger Dilemma",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030012",
+      "number": "H-EB03/0012EN",
+      "name": "There are no Places for You to Run!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030013",
+      "number": "H-EB03/0013EN",
+      "name": "Nightmare Scream Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030014",
+      "number": "H-EB03/0014EN",
+      "name": "Armorknight Serpent",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030015",
+      "number": "H-EB03/0015EN",
+      "name": "Hundred Demons Destructive Power Raiga",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030016",
+      "number": "H-EB03/0016EN",
+      "name": "Hundred Demons Spear, Onikuzushi",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030017",
+      "number": "H-EB03/0017EN",
+      "name": "King of General Knowledge, Furcas",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030018",
+      "number": "H-EB03/0018EN",
+      "name": "Giant Fiend Sword, Kuromuramasa",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030019",
+      "number": "H-EB03/0019EN",
+      "name": "Phantom Dragon Emperor, Lucus Vision",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030020",
+      "number": "H-EB03/0020EN",
+      "name": "Call Dragon Migidos",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030021",
+      "number": "H-EB03/0021EN",
+      "name": "Hundred Demons Sorcery, Rineryusho",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030022",
+      "number": "H-EB03/0022EN",
+      "name": "Iron Cyclops",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030023",
+      "number": "H-EB03/0023EN",
+      "name": "Battle Hyena, Dolz",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030024",
+      "number": "H-EB03/0024EN",
+      "name": "Proto Golem, Jariim",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030025",
+      "number": "H-EB03/0025EN",
+      "name": "Hundred Demons Mission Card, \"Aim for the Link!\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030026",
+      "number": "H-EB03/0026EN",
+      "name": "Demonic Beast, Afanc",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb030027",
+      "number": "H-EB03/0027EN",
+      "name": "Scorn of Gremlin",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030028",
+      "number": "H-EB03/0028EN",
+      "name": "Black Dragon, Befreien",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030029",
+      "number": "H-EB03/0029EN",
+      "name": "Great Leader, Anson",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030030",
+      "number": "H-EB03/0030EN",
+      "name": "Ruler of Terror",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030031",
+      "number": "H-EB03/0031EN",
+      "name": "Guillotine Axe Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030032",
+      "number": "H-EB03/0032EN",
+      "name": "Hundred Demons Formation, Thunder Mine Stance",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030033",
+      "number": "H-EB03/0033EN",
+      "name": "Gate of Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030034",
+      "number": "H-EB03/0034EN",
+      "name": "Crush Execute Dragon, Zarrtelganger",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb030035",
+      "number": "H-EB03/0035EN",
+      "name": "Armorknight Naga",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030036",
+      "number": "H-EB03/0036EN",
+      "name": "Rock Dragon, Galagoron",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030037",
+      "number": "H-EB03/0037EN",
+      "name": "Mysterious Decarabia",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030038",
+      "number": "H-EB03/0038EN",
+      "name": "Hundred Demons Sorcery, Do or Die",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030039",
+      "number": "H-EB03/0039EN",
+      "name": "Hundred Demons Sorcery, No-Brainer",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030040",
+      "number": "H-EB03/0040EN",
+      "name": "Hundred Demons Sorcery, Mad Dancing",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030041",
+      "number": "H-EB03/0041EN",
+      "name": "Wolf Masked Ninja, Benizumi",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030042",
+      "number": "H-EB03/0042EN",
+      "name": "Scorpion Armor, Kenrosai",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030043",
+      "number": "H-EB03/0043EN",
+      "name": "Hundred Demons Sorcery, Yamimonoimi",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030044",
+      "number": "H-EB03/0044EN",
+      "name": "Hundred Demons Sorcery, Hyakaryouran",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030045",
+      "number": "H-EB03/0045EN",
+      "name": "Red Dragon, Igneel",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030046",
+      "number": "H-EB03/0046EN",
+      "name": "Hundred Demons Sorcery, Ryuzenshakuma",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030047",
+      "number": "H-EB03/0047EN",
+      "name": "Hundred Demons Sorcery, Banryufuto",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030048",
+      "number": "H-EB03/0048EN",
+      "name": "Evil Dryad",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030049",
+      "number": "H-EB03/0049EN",
+      "name": "Evil Deity Altar",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030050",
+      "number": "H-EB03/0050EN",
+      "name": "Hundred Demons Assault, Hundred Legion!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030051",
+      "number": "H-EB03/0051EN",
+      "name": "World Snake, Jormungandr",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030052",
+      "number": "H-EB03/0052EN",
+      "name": "Destruction Demon, Razer Back",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030053",
+      "number": "H-EB03/0053EN",
+      "name": "Water Spirit, Rusalka",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030054",
+      "number": "H-EB03/0054EN",
+      "name": "Hundred Demons Sorcery, Nemesis Thunder",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030055",
+      "number": "H-EB03/0055EN",
+      "name": "Great Demonic Sword, Klarente",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030056",
+      "number": "H-EB03/0056EN",
+      "name": "One Winged Hate Dragon, Left Slasher",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030057",
+      "number": "H-EB03/0057EN",
+      "name": "Hundred Demons Sorcery, Death Sacrifice",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030058",
+      "number": "H-EB03/0058EN",
+      "name": "Hundred Demons Sorcery, Dark Target",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030059",
+      "number": "H-EB03/0059EN",
+      "name": "Steel Fist, Blacknuckle",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030060",
+      "number": "H-EB03/0060EN",
+      "name": "You've Finally Done it!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb030061",
+      "number": "H-EB03/0061EN",
+      "name": "Resurrected Evil Deity, Yamigedo",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt030001",
+      "number": "H-BT03/0001EN",
+      "name": "Fifth Omni Cavalry Dragon, Magical Blade Mizaru",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030002",
+      "number": "H-BT03/0002EN",
+      "name": "Dragon Knight, Pisaro",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030003",
+      "number": "H-BT03/0003EN",
+      "name": "Second Omni Demon Lord, Asmodai",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030004",
+      "number": "H-BT03/0004EN",
+      "name": "Witch of Illusions, Luvia the Mirage",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030005",
+      "number": "H-BT03/0005EN",
+      "name": "Eliminator, Glasya Labolas",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030006",
+      "number": "H-BT03/0006EN",
+      "name": "Fourth Omni Fire Lord, Burn Nova",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030007",
+      "number": "H-BT03/0007EN",
+      "name": "Third Omni Water Lord, Miserea",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030008",
+      "number": "H-BT03/0008EN",
+      "name": "Baptism Knight, Kamil",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030009",
+      "number": "H-BT03/0009EN",
+      "name": "Fifth Omni Cavalry Dragon, Fire Sword Doble",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030010",
+      "number": "H-BT03/0010EN",
+      "name": "Double Squeek Hammer Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030011",
+      "number": "H-BT03/0011EN",
+      "name": "Fifth Omni Dragon Fist, Ablaze",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030012",
+      "number": "H-BT03/0012EN",
+      "name": "Fallen Demon Lord, Rucifiel",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030013",
+      "number": "H-BT03/0013EN",
+      "name": "Follower, Gaap",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030014",
+      "number": "H-BT03/0014EN",
+      "name": "DJ of Graveyard, Bune",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030015",
+      "number": "H-BT03/0015EN",
+      "name": "Never Say Never",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030016",
+      "number": "H-BT03/0016EN",
+      "name": "Armorider Dragon Emperor, Suvarious",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030017",
+      "number": "H-BT03/0017EN",
+      "name": "Boundless Dragon Emperor, Merabacshin",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030018",
+      "number": "H-BT03/0018EN",
+      "name": "Underling of the Fire Lord, Ricky",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030019",
+      "number": "H-BT03/0019EN",
+      "name": "Flash Lance, Blitz Tiger",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030020",
+      "number": "H-BT03/0020EN",
+      "name": "Unorthodox Arts, Shoraiabare Kandachi!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030021",
+      "number": "H-BT03/0021EN",
+      "name": "Dragon Lightning Emperor, Ivan",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030022",
+      "number": "H-BT03/0022EN",
+      "name": "Fifth Omni Cavalry Dragon, Ice Lance Merak",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030023",
+      "number": "H-BT03/0023EN",
+      "name": "Thunder Knights, Hardy Knife Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030024",
+      "number": "H-BT03/0024EN",
+      "name": "Dragonic Grimoire, Backwater Inscription",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030025",
+      "number": "H-BT03/0025EN",
+      "name": "Fifth Omni Oath, Dragoundertake",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030026",
+      "number": "H-BT03/0026EN",
+      "name": "Dragon Lord Initiation, Giga Howling Crusher!!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030027",
+      "number": "H-BT03/0027EN",
+      "name": "Dragowizard, Gorgas",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030028",
+      "number": "H-BT03/0028EN",
+      "name": "Battlewizard, The Ace",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030029",
+      "number": "H-BT03/0029EN",
+      "name": "Great Spell, Auld Lang Syne",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030030",
+      "number": "H-BT03/0030EN",
+      "name": "Mind of Hardcore",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030031",
+      "number": "H-BT03/0031EN",
+      "name": "Gunrod Symphonion",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030032",
+      "number": "H-BT03/0032EN",
+      "name": "Gatling Hardcore!!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030033",
+      "number": "H-BT03/0033EN",
+      "name": "Honor Emperor Dragon, Magic Gun Riki",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030034",
+      "number": "H-BT03/0034EN",
+      "name": "Rainbow Dragon, Arc-en-ciel",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030035",
+      "number": "H-BT03/0035EN",
+      "name": "Wicked Dragon of Fabrication, Demonica",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030036",
+      "number": "H-BT03/0036EN",
+      "name": "Wrath Trigger",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030037",
+      "number": "H-BT03/0037EN",
+      "name": "A Dragon Against Thousands",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030038",
+      "number": "H-BT03/0038EN",
+      "name": "Sturdy Dragon Strike",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030039",
+      "number": "H-BT03/0039EN",
+      "name": "Demon Knight of Destruction, Fold Break",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030040",
+      "number": "H-BT03/0040EN",
+      "name": "Dragon Guardian of the Sanctuary, Lumiere",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030041",
+      "number": "H-BT03/0041EN",
+      "name": "Purge Knight, Vlad Dracula",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030042",
+      "number": "H-BT03/0042EN",
+      "name": "Revolution Knight, Rebellious",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030043",
+      "number": "H-BT03/0043EN",
+      "name": "Knight of Glory, El Quixote",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030044",
+      "number": "H-BT03/0044EN",
+      "name": "Aide of the Water Lord, Stein Blade Joker",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030045",
+      "number": "H-BT03/0045EN",
+      "name": "Savage Lance, Eisen Tiger",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030046",
+      "number": "H-BT03/0046EN",
+      "name": "Full Strash Formation",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030047",
+      "number": "H-BT03/0047EN",
+      "name": "Darkness Final Mission Card \"World End\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030048",
+      "number": "H-BT03/0048EN",
+      "name": "Fifth Omni Armored Dragon, Soul Returner Seikirei",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030049",
+      "number": "H-BT03/0049EN",
+      "name": "Fifth Omni Armored Dragon, Steel Ball Rindo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030050",
+      "number": "H-BT03/0050EN",
+      "name": "Fly Trap Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030051",
+      "number": "H-BT03/0051EN",
+      "name": "Thunder Knights, Double Flail Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030052",
+      "number": "H-BT03/0052EN",
+      "name": "Fifth Omni Cavalry Dragon, Wind Bow Meglax",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030053",
+      "number": "H-BT03/0053EN",
+      "name": "Dragon Bind Attack",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030054",
+      "number": "H-BT03/0054EN",
+      "name": "Lord's Dragon Shield",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030055",
+      "number": "H-BT03/0055EN",
+      "name": "Dragon Land",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030056",
+      "number": "H-BT03/0056EN",
+      "name": "Dragon Lord Sword, Dragoemperor",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030057",
+      "number": "H-BT03/0057EN",
+      "name": "Great Commander, Dvorak",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030058",
+      "number": "H-BT03/0058EN",
+      "name": "Battle Wizard, The Straight",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030059",
+      "number": "H-BT03/0059EN",
+      "name": "Trio!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030060",
+      "number": "H-BT03/0060EN",
+      "name": "That's How I Roll",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030061",
+      "number": "H-BT03/0061EN",
+      "name": "Happy Camper",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030062",
+      "number": "H-BT03/0062EN",
+      "name": "Ring Dragon Emperor, Rust Igliha",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030063",
+      "number": "H-BT03/0063EN",
+      "name": "Guardian Dragon Emperor, Amuray",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030064",
+      "number": "H-BT03/0064EN",
+      "name": "Blowout Emperor, Las Volganon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030065",
+      "number": "H-BT03/0065EN",
+      "name": "Amber Dragon, Kantal",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030066",
+      "number": "H-BT03/0066EN",
+      "name": "Makings of a Great Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030067",
+      "number": "H-BT03/0067EN",
+      "name": "Manliness Spirit Shield",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030068",
+      "number": "H-BT03/0068EN",
+      "name": "Unwielding Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030069",
+      "number": "H-BT03/0069EN",
+      "name": "Scatter Armor, Enma",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030070",
+      "number": "H-BT03/0070EN",
+      "name": "Dragon Demon Lord, Arkdra",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030071",
+      "number": "H-BT03/0071EN",
+      "name": "Demon Lord, Joker Grunwald",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030072",
+      "number": "H-BT03/0072EN",
+      "name": "Apprentice Knight, Ruu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030073",
+      "number": "H-BT03/0073EN",
+      "name": "Basilisk Slime",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030074",
+      "number": "H-BT03/0074EN",
+      "name": "Twin Tail Incubus",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030075",
+      "number": "H-BT03/0075EN",
+      "name": "Mission Card \"Earn Experience Points!\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030076",
+      "number": "H-BT03/0076EN",
+      "name": "Great Battle Deity Robo, KISIN Rakshasa",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030077",
+      "number": "H-BT03/0077EN",
+      "name": "Barbed Wire",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030078",
+      "number": "H-BT03/0078EN",
+      "name": "Buzzsaw Roar Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030079",
+      "number": "H-BT03/0079EN",
+      "name": "Fifth Omni Armored Dragon, Giant Battle Axe Dokuju",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030080",
+      "number": "H-BT03/0080EN",
+      "name": "Crimson Battler, The Blacksmith",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030081",
+      "number": "H-BT03/0081EN",
+      "name": "Crimson Battler, Sesters Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030082",
+      "number": "H-BT03/0082EN",
+      "name": "Fifth Omni Armored Dragon, Smuggler Torame",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030083",
+      "number": "H-BT03/0083EN",
+      "name": "Fifth Omni Armored Dragon, Disintegrate Arale",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030084",
+      "number": "H-BT03/0084EN",
+      "name": "Dragon Knight, Galileo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030085",
+      "number": "H-BT03/0085EN",
+      "name": "Fifth Omni Cavalry Dragon, Sand Staff Arkaid",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030086",
+      "number": "H-BT03/0086EN",
+      "name": "Dragon Knight, Enrique",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030087",
+      "number": "H-BT03/0087EN",
+      "name": "Dragon Guard",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030088",
+      "number": "H-BT03/0088EN",
+      "name": "Dragosolid",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030089",
+      "number": "H-BT03/0089EN",
+      "name": "Dragon Change",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030090",
+      "number": "H-BT03/0090EN",
+      "name": "Dragopride, Fifth Omni Dignity",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030091",
+      "number": "H-BT03/0091EN",
+      "name": "Secret Treasure of Dragons, Dragopotion",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030092",
+      "number": "H-BT03/0092EN",
+      "name": "Dragon Knight Formation",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030093",
+      "number": "H-BT03/0093EN",
+      "name": "Extreme Dragon Sword, Dragobraver",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030094",
+      "number": "H-BT03/0094EN",
+      "name": "Blue Flame Master, Zustein",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030095",
+      "number": "H-BT03/0095EN",
+      "name": "Mediator, Botis",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030096",
+      "number": "H-BT03/0096EN",
+      "name": "Magic Realm Bouncer, Andless",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030097",
+      "number": "H-BT03/0097EN",
+      "name": "Magic Realm Fantasista, Selle",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt030098",
+      "number": "H-BT03/0098EN",
+      "name": "Hundred Demons Sorcery, Go Away!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030099",
+      "number": "H-BT03/0099EN",
+      "name": "It's All Cool!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030100",
+      "number": "H-BT03/0100EN",
+      "name": "Hundred Demons Sorcery, Pathetic",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030101",
+      "number": "H-BT03/0101EN",
+      "name": "Vehement Dragon Emperor, Super Shine",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030102",
+      "number": "H-BT03/0102EN",
+      "name": "Shimmer Energy Dragon, Aurora",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030103",
+      "number": "H-BT03/0103EN",
+      "name": "Green Dragon, Belmoss",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030104",
+      "number": "H-BT03/0104EN",
+      "name": "Ash Dragon, Defores",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030105",
+      "number": "H-BT03/0105EN",
+      "name": "Bronze Dragon, Daygala",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030106",
+      "number": "H-BT03/0106EN",
+      "name": "Dragon Kid, Lesser",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030107",
+      "number": "H-BT03/0107EN",
+      "name": "Dragon Kid, Ruse",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030108",
+      "number": "H-BT03/0108EN",
+      "name": "Disaster and Bliss Comes with Dragons",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030109",
+      "number": "H-BT03/0109EN",
+      "name": "Surging Dragon Waves",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030110",
+      "number": "H-BT03/0110EN",
+      "name": "No Matter Where, Dragon Rules Supreme",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030111",
+      "number": "H-BT03/0111EN",
+      "name": "Ringlet, Loop of Fire",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030112",
+      "number": "H-BT03/0112EN",
+      "name": "Explosive Happiness, Endless Magnum!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030113",
+      "number": "H-BT03/0113EN",
+      "name": "Archdemon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030114",
+      "number": "H-BT03/0114EN",
+      "name": "Dragon Wing Knight, Dragon Gard",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030115",
+      "number": "H-BT03/0115EN",
+      "name": "Purgatory Block",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030116",
+      "number": "H-BT03/0116EN",
+      "name": "Wandering Knight, Roy",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt030117",
+      "number": "H-BT03/0117EN",
+      "name": "Demonic Eye General, Rhodes Dylan",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt030118",
+      "number": "H-BT03/0118EN",
+      "name": "Thunder Emperor, Zein Blestand",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030119",
+      "number": "H-BT03/0119EN",
+      "name": "Hundred Demons Sorcery, Evil Pulse",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030120",
+      "number": "H-BT03/0120EN",
+      "name": "Command of the Water Lord",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030121",
+      "number": "H-BT03/0121EN",
+      "name": "Battle Deity Robo, Mass Soldier",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030122",
+      "number": "H-BT03/0122EN",
+      "name": "Buddy Remodel",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030123",
+      "number": "H-BT03/0123EN",
+      "name": "Fifth Omni Dragon Lord, Drum",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030124",
+      "number": "H-BT03/0124EN",
+      "name": "Fifth Omni Dragon Lord, Drum",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt030125",
+      "number": "H-BT03/0125EN",
+      "name": "Fifth Omni Dragon Lord, Drum",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt030126",
+      "number": "H-BT03/0126EN",
+      "name": "Fifth Omni Armored Dragon, Leaping Zakuro",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030127",
+      "number": "H-BT03/0127EN",
+      "name": "Lord's Dragon Shield",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt030128",
+      "number": "H-BT03/0128EN",
+      "name": "Dragon Lord Initiation, Giga Howling Crusher!!",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt030129",
+      "number": "H-BT03/0129EN",
+      "name": "Dragon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt030130",
+      "number": "H-BT03/0130EN",
+      "name": "Crimson Battler, Catapult Knuckle",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030131",
+      "number": "H-BT03/0131EN",
+      "name": "Blue Dragon Shield",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt030132",
+      "number": "H-BT03/0132EN",
+      "name": "Descend Dragon Emperor, Everrock",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030133",
+      "number": "H-BT03/0133EN",
+      "name": "Brawling Dragons",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030134",
+      "number": "H-BT03/0134EN",
+      "name": "Magic Realm Seaman, Forneus",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt030135",
+      "number": "H-BT03/0135EN",
+      "name": "Revolution Dragon, Evolution",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb04soooo",
+      "number": "H-EB04/★☆☆☆☆EN",
+      "name": "Dragon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb04osooo",
+      "number": "H-EB04/☆★☆☆☆EN",
+      "name": "Dungeon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb04oosoo",
+      "number": "H-EB04/☆☆★☆☆EN",
+      "name": "Darkness Dragon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb04oooso",
+      "number": "H-EB04/☆☆☆★☆EN",
+      "name": "Star Dragon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb04oooos",
+      "number": "H-EB04/☆☆☆☆★EN",
+      "name": "Dragon Ein",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb040001",
+      "number": "H-EB04/0001EN",
+      "name": "Jackknife, \"Drum Bunker\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040002",
+      "number": "H-EB04/0002EN",
+      "name": "Art of Body Duplication! Asmodai",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040003",
+      "number": "H-EB04/0003EN",
+      "name": "Magical Beast Tamer, Kazane",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040004",
+      "number": "H-EB04/0004EN",
+      "name": "Star Guardian, Jackknife \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040005",
+      "number": "H-EB04/0005EN",
+      "name": "Drum Bunker Dragon \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040006",
+      "number": "H-EB04/0006EN",
+      "name": "Fifth Omni Dragon Lord, Tenbu \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040007",
+      "number": "H-EB04/0007EN",
+      "name": "Nanomachine Ninja, Tsukikage \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040008",
+      "number": "H-EB04/0008EN",
+      "name": "Count Dawn of the Distant Days",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040009",
+      "number": "H-EB04/0009EN",
+      "name": "Emissary of Ruin, Megiddo Death Tallica",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040010",
+      "number": "H-EB04/0010EN",
+      "name": "Purgatory Knights Leader, Demios Sword \"Inferno\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040011",
+      "number": "H-EB04/0011EN",
+      "name": "Schwarz \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040012",
+      "number": "H-EB04/0012EN",
+      "name": "Hasted Evolution, Yamigedo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040013",
+      "number": "H-EB04/0013EN",
+      "name": "Sorrowful Face Dragon Knight, El Quixote",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040014",
+      "number": "H-EB04/0014EN",
+      "name": "Origin Fighting Dragon, Demongodol",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040015",
+      "number": "H-EB04/0015EN",
+      "name": "Armorknight Cerberus \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040016",
+      "number": "H-EB04/0016EN",
+      "name": "Burst Deity Calling Ritual",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040017",
+      "number": "H-EB04/0017EN",
+      "name": "Ideal Girl, Mary Sue",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040018",
+      "number": "H-EB04/0018EN",
+      "name": "Nothing to It!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040019",
+      "number": "H-EB04/0019EN",
+      "name": "Nanomachine Ninja, Byakuya \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040020",
+      "number": "H-EB04/0020EN",
+      "name": "Boy Transformation, Yamigitsune",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040021",
+      "number": "H-EB04/0021EN",
+      "name": "Demon Way, Arakuyou",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040022",
+      "number": "H-EB04/0022EN",
+      "name": "Duel Sieger \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040023",
+      "number": "H-EB04/0023EN",
+      "name": "Gang the King \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040024",
+      "number": "H-EB04/0024EN",
+      "name": "Dragon Baby, Ricky",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040025",
+      "number": "H-EB04/0025EN",
+      "name": "Bladewing Phoenix \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040026",
+      "number": "H-EB04/0026EN",
+      "name": "Heat Blade, Joker",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040027",
+      "number": "H-EB04/0027EN",
+      "name": "Secret Arts of the Water Lord",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040028",
+      "number": "H-EB04/0028EN",
+      "name": "Great Wind Fairy, Sylph",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040029",
+      "number": "H-EB04/0029EN",
+      "name": "Deathgaze Dragon \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040030",
+      "number": "H-EB04/0030EN",
+      "name": "Decker Drum \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040031",
+      "number": "H-EB04/0031EN",
+      "name": "Respective Battles",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040032",
+      "number": "H-EB04/0032EN",
+      "name": "Star Jack Boost",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040033",
+      "number": "H-EB04/0033EN",
+      "name": "Speed of Light, Tri Elements",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040034",
+      "number": "H-EB04/0034EN",
+      "name": "Shrine of the Corrupted Fuchigami",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040035",
+      "number": "H-EB04/0035EN",
+      "name": "Crimson Battler, Halberd Gauntlet",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040036",
+      "number": "H-EB04/0036EN",
+      "name": "Dragonic Endure",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040037",
+      "number": "H-EB04/0037EN",
+      "name": "Divine Crash",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040038",
+      "number": "H-EB04/0038EN",
+      "name": "Hades Axe, Demon Wind Slash",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040039",
+      "number": "H-EB04/0039EN",
+      "name": "Qinus Axia \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040040",
+      "number": "H-EB04/0040EN",
+      "name": "Make Some Noise!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040041",
+      "number": "H-EB04/0041EN",
+      "name": "One More Set!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040042",
+      "number": "H-EB04/0042EN",
+      "name": "Hidden Secret Sword, \"Cloud Billow\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040043",
+      "number": "H-EB04/0043EN",
+      "name": "Secret Sword, Starlight",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040044",
+      "number": "H-EB04/0044EN",
+      "name": "Loyal Dragons and Courage",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040045",
+      "number": "H-EB04/0045EN",
+      "name": "Result of Dragonwork",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040046",
+      "number": "H-EB04/0046EN",
+      "name": "Champion of Arena, Rouga",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040047",
+      "number": "H-EB04/0047EN",
+      "name": "A Handful of Rewards",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040048",
+      "number": "H-EB04/0048EN",
+      "name": "Colossal Deity of Phantom Star, Astraeus",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040049",
+      "number": "H-EB04/0049EN",
+      "name": "Shield of Knowledge, Tetra Vibrion",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040050",
+      "number": "H-EB04/0050EN",
+      "name": "Final Battle Ground, Vigrior",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040051",
+      "number": "H-EB04/0051EN",
+      "name": "Death Ruler, Gallows \"SD\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040052",
+      "number": "H-EB04/0052EN",
+      "name": "Shield of Knowledge, Tetra Vibrion",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb040053",
+      "number": "H-EB04/0053EN",
+      "name": "Death Hiding",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040054",
+      "number": "H-EB04/0054EN",
+      "name": "Nameless Assassin",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040055",
+      "number": "H-EB04/0055EN",
+      "name": "Man Who Answers for Justice!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040056",
+      "number": "H-EB04/0056EN",
+      "name": "Stop Right There!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040057",
+      "number": "H-EB04/0057EN",
+      "name": "All Deus, Sfellmion",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040058",
+      "number": "H-EB04/0058EN",
+      "name": "Dragonarms, Nanobreak",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040059",
+      "number": "H-EB04/0059EN",
+      "name": "Arms Reboot",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040060",
+      "number": "H-EB04/0060EN",
+      "name": "Hundred Demons Sorcery, Raijogeki",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040061",
+      "number": "H-EB04/0061EN",
+      "name": "Jackknife, \"Drum Bunker\"",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb040062",
+      "number": "H-EB04/0062EN",
+      "name": "Fifth Omni Cavalry Dragon, Light Rim Alliot",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040063",
+      "number": "H-EB04/0063EN",
+      "name": "Commandant of Enma Alliance, Burn Nova",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040064",
+      "number": "H-EB04/0064EN",
+      "name": "Jackknife, \"Superior Plasma\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040065",
+      "number": "H-EB04/0065EN",
+      "name": "Fifth Omni Armored Dragon, Furious Iron Kongo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040066",
+      "number": "H-EB04/0066EN",
+      "name": "Fifth Omni Dragon Lord, Crimson Drum",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040067",
+      "number": "H-EB04/0067EN",
+      "name": "An Encounter with a Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040068",
+      "number": "H-EB04/0068EN",
+      "name": "Divine Dragon Creation",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb040069",
+      "number": "H-EB04/0069EN",
+      "name": "Dragonarms, Radiant Alma",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040070",
+      "number": "H-EB04/0070EN",
+      "name": "Cosmo Saber, Gold Ritter",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040071",
+      "number": "H-EB04/0071EN",
+      "name": "Fifth Omni Armored Dragon, Mountain Crush Gon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040072",
+      "number": "H-EB04/0072EN",
+      "name": "Fifth Omni Divine Arts, Giga Howling Phantom!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040073",
+      "number": "H-EB04/0073EN",
+      "name": "Enma Alliance, Regenthorn",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040074",
+      "number": "H-EB04/0074EN",
+      "name": "Charging Head-first Ricky",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040075",
+      "number": "H-EB04/0075EN",
+      "name": "Dragon Emperor Legend",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "heb040076",
+      "number": "H-EB04/0076EN",
+      "name": "Disposition of the Chief",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040077",
+      "number": "H-EB04/0077EN",
+      "name": "Our Friendship Will Never Perish!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040078",
+      "number": "H-EB04/0078EN",
+      "name": "Dragonarms, Garbel Anchor",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040079",
+      "number": "H-EB04/0079EN",
+      "name": "Fifth Omni Armored Dragon, Thousand Tachis Yoko",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040080",
+      "number": "H-EB04/0080EN",
+      "name": "Fifth Omni Armored Dragon, Thunder Blade Kokuyo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040081",
+      "number": "H-EB04/0081EN",
+      "name": "Fifth Omni Armored Dragon, Holy Scripture Hisui",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040082",
+      "number": "H-EB04/0082EN",
+      "name": "Dragodesperate",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040083",
+      "number": "H-EB04/0083EN",
+      "name": "Dragorevival",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040084",
+      "number": "H-EB04/0084EN",
+      "name": "Fifth Omni Dragon Fist, Roaring Fire",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040085",
+      "number": "H-EB04/0085EN",
+      "name": "Hungry Wolf Dragon Emperor, Edgeknuckle",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040086",
+      "number": "H-EB04/0086EN",
+      "name": "Enma Alliance, Jetcowl",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040087",
+      "number": "H-EB04/0087EN",
+      "name": "Enma Alliance, Onizorihead",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040088",
+      "number": "H-EB04/0088EN",
+      "name": "Enma Alliance, Kilmince",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040089",
+      "number": "H-EB04/0089EN",
+      "name": "Enma Alliance, Cutbilly",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040090",
+      "number": "H-EB04/0090EN",
+      "name": "Dragon Kid, Giry",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb040091",
+      "number": "H-EB04/0091EN",
+      "name": "Surges and Dragons of Life",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040092",
+      "number": "H-EB04/0092EN",
+      "name": "Radiate Burst, Gamma Radius",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040093",
+      "number": "H-EB04/0093EN",
+      "name": "Fix Star, Athtress",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040094",
+      "number": "H-EB04/0094EN",
+      "name": "Clustar, Magma Ocean",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040095",
+      "number": "H-EB04/0095EN",
+      "name": "Dragonarms, Charger",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040096",
+      "number": "H-EB04/0096EN",
+      "name": "Dustring, Mini Spiral",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040097",
+      "number": "H-EB04/0097EN",
+      "name": "Brown Dwarf, Crewgar",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "heb040098",
+      "number": "H-EB04/0098EN",
+      "name": "Dragonarms, Edge Shooter",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040099",
+      "number": "H-EB04/0099EN",
+      "name": "Space Building, Bulge",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040100",
+      "number": "H-EB04/0100EN",
+      "name": "Space Elevator",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040101",
+      "number": "H-EB04/0101EN",
+      "name": "Terraforming",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040102",
+      "number": "H-EB04/0102EN",
+      "name": "Star Hand, Arms Controller",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "heb040103",
+      "number": "H-EB04/0103EN",
+      "name": "The Radiant Guardians!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040001",
+      "number": "H-BT04/0001EN",
+      "name": "Fifth Omni Super Dragon Lord, Kaizer Drum",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040002",
+      "number": "H-BT04/0002EN",
+      "name": "Dragon Knight, Faust",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040003",
+      "number": "H-BT04/0003EN",
+      "name": "Eighth Omni Deity Lord, Grangadez",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040004",
+      "number": "H-BT04/0004EN",
+      "name": "Armorknight Demon \"A\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040005",
+      "number": "H-BT04/0005EN",
+      "name": "Messenger of Despair, Metameria",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040006",
+      "number": "H-BT04/0006EN",
+      "name": "First Knight of the Apocalypse, Gratos",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040007",
+      "number": "H-BT04/0007EN",
+      "name": "The Genesic, Omega Big Bang",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040008",
+      "number": "H-BT04/0008EN",
+      "name": "Specter of Darkness Wasteland, O-Yamigedo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040009",
+      "number": "H-BT04/0009EN",
+      "name": "Fifth Omni Armored Dragon, Sound Speed Sen",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040010",
+      "number": "H-BT04/0010EN",
+      "name": "Chieftain Fist, Dragogeneral",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040011",
+      "number": "H-BT04/0011EN",
+      "name": "Armorknight Lion Drake",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040012",
+      "number": "H-BT04/0012EN",
+      "name": "Armorknight Asura",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040013",
+      "number": "H-BT04/0013EN",
+      "name": "Demon Slay Come Forth",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040014",
+      "number": "H-BT04/0014EN",
+      "name": "Jinxed Landfill, Curse Count",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040015",
+      "number": "H-BT04/0015EN",
+      "name": "Hundred Demons Sorcery, Soul Drain",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040016",
+      "number": "H-BT04/0016EN",
+      "name": "Apocalypse Death Shield",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040017",
+      "number": "H-BT04/0017EN",
+      "name": "Blood-drain Sword, Bloody Fate",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040018",
+      "number": "H-BT04/0018EN",
+      "name": "Fourth Dimension, Mobius",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040019",
+      "number": "H-BT04/0019EN",
+      "name": "V Gradation, Quantum Ruler",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040020",
+      "number": "H-BT04/0020EN",
+      "name": "Radiant Saber, Providence",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040021",
+      "number": "H-BT04/0021EN",
+      "name": "Fifth Omni Armored Dragon, Dark Arms Suu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040022",
+      "number": "H-BT04/0022EN",
+      "name": "Fifth Omni Armored Dragon, Toxin Tenki",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040023",
+      "number": "H-BT04/0023EN",
+      "name": "Dragon Knight, Martell",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040024",
+      "number": "H-BT04/0024EN",
+      "name": "Dragowisdom, Knowledge of the Fifth Omni",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040025",
+      "number": "H-BT04/0025EN",
+      "name": "Thunder Break Stance",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040026",
+      "number": "H-BT04/0026EN",
+      "name": "Dragon Lance, Stronghorn",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040027",
+      "number": "H-BT04/0027EN",
+      "name": "Armorknight Dragon, \"Earthshaker\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040028",
+      "number": "H-BT04/0028EN",
+      "name": "Armorknight Noise Bat",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040029",
+      "number": "H-BT04/0029EN",
+      "name": "Armorknight Little Drake",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040030",
+      "number": "H-BT04/0030EN",
+      "name": "Ritual of Deity Lord Descend",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040031",
+      "number": "H-BT04/0031EN",
+      "name": "Dangerous REIZI",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040032",
+      "number": "H-BT04/0032EN",
+      "name": "Supreme Ji, Asura Demon Slay",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040033",
+      "number": "H-BT04/0033EN",
+      "name": "True Ultimate Battle Skill, GIGA Demon Slay",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040034",
+      "number": "H-BT04/0034EN",
+      "name": "Final Gate Guider, Giudecca",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040035",
+      "number": "H-BT04/0035EN",
+      "name": "Death Ruler, Blixt",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040036",
+      "number": "H-BT04/0036EN",
+      "name": "Gate Guider, Gallows \"Gestus\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040037",
+      "number": "H-BT04/0037EN",
+      "name": "Inferno Shield",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040038",
+      "number": "H-BT04/0038EN",
+      "name": "DEATH Wave Rod, Sterben",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040039",
+      "number": "H-BT04/0039EN",
+      "name": "Hell Gate Walter!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040040",
+      "number": "H-BT04/0040EN",
+      "name": "Biggest Dragonarms, Sonic Blast",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040041",
+      "number": "H-BT04/0041EN",
+      "name": "Dragonarms, Transportal",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040042",
+      "number": "H-BT04/0042EN",
+      "name": "Sphere Cemetery, Star Remnant",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040043",
+      "number": "H-BT04/0043EN",
+      "name": "Fate Information",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040044",
+      "number": "H-BT04/0044EN",
+      "name": "Antimatter Cloud",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040045",
+      "number": "H-BT04/0045EN",
+      "name": "Cosmo Saber, Eternal Anthem",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040046",
+      "number": "H-BT04/0046EN",
+      "name": "Radiant Stream!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040047",
+      "number": "H-BT04/0047EN",
+      "name": "Battle Deity Robo City, Void Fort Mumyo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040048",
+      "number": "H-BT04/0048EN",
+      "name": "Heavy Canon Cavalry Dragon, Big Guns",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040049",
+      "number": "H-BT04/0049EN",
+      "name": "Crimson Battler, Spike Nail Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040050",
+      "number": "H-BT04/0050EN",
+      "name": "Bloody Chainsaw Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040051",
+      "number": "H-BT04/0051EN",
+      "name": "Dragonic Climax",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040052",
+      "number": "H-BT04/0052EN",
+      "name": "Fifth Omni Great Dragon Shield",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040053",
+      "number": "H-BT04/0053EN",
+      "name": "Fifth Omni Dragon Sword, Emperor Fang",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040054",
+      "number": "H-BT04/0054EN",
+      "name": "Dragon World Alliance",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040055",
+      "number": "H-BT04/0055EN",
+      "name": "Reverberation Dragon, Gin Gon Gan",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040056",
+      "number": "H-BT04/0056EN",
+      "name": "Strong-armed Dragon, Iron Caesar",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040057",
+      "number": "H-BT04/0057EN",
+      "name": "Armorknight Battleborg",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040058",
+      "number": "H-BT04/0058EN",
+      "name": "Raging Chained Strikes",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040059",
+      "number": "H-BT04/0059EN",
+      "name": "Super Strength Replenishment",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040060",
+      "number": "H-BT04/0060EN",
+      "name": "Demon Slay Circle",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040061",
+      "number": "H-BT04/0061EN",
+      "name": "Hundred Demons Spear, Aratogame",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040062",
+      "number": "H-BT04/0062EN",
+      "name": "Death Ruler, Vroukalakas",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040063",
+      "number": "H-BT04/0063EN",
+      "name": "Third Knight of the Apocalypse, Aberrucia",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040064",
+      "number": "H-BT04/0064EN",
+      "name": "Second Knight of the Apocalypse, Voremos",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040065",
+      "number": "H-BT04/0065EN",
+      "name": "Fourth Knight of the Apocalypse, Thanatos",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040066",
+      "number": "H-BT04/0066EN",
+      "name": "Apparition Demon Knight, Lasty",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040067",
+      "number": "H-BT04/0067EN",
+      "name": "Great River of Hades, Archelon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040068",
+      "number": "H-BT04/0068EN",
+      "name": "Gap of Blood, Phantom Dust",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040069",
+      "number": "H-BT04/0069EN",
+      "name": "Jupiter Two, Eumercular",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040070",
+      "number": "H-BT04/0070EN",
+      "name": "Ultra Violet, Black Specter",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040071",
+      "number": "H-BT04/0071EN",
+      "name": "Jupiter One, Iorctos",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040072",
+      "number": "H-BT04/0072EN",
+      "name": "Swingby Smash",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040073",
+      "number": "H-BT04/0073EN",
+      "name": "Cosmic Evolution",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040074",
+      "number": "H-BT04/0074EN",
+      "name": "Mars Barrier",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040075",
+      "number": "H-BT04/0075EN",
+      "name": "Cosmo Saber, Luna Zeele",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040076",
+      "number": "H-BT04/0076EN",
+      "name": "Battle Deity Robo, Gaolion",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040077",
+      "number": "H-BT04/0077EN",
+      "name": "Operation Hound",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040078",
+      "number": "H-BT04/0078EN",
+      "name": "Sword Cemetery Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040079",
+      "number": "H-BT04/0079EN",
+      "name": "Dragon Knight, Pedro",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040080",
+      "number": "H-BT04/0080EN",
+      "name": "Fifth Omni Cavalry Dragon, Explosive Hammer Fuad",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040081",
+      "number": "H-BT04/0081EN",
+      "name": "Crimson Battler Cheering Squad, Good Luck",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040082",
+      "number": "H-BT04/0082EN",
+      "name": "Dragonic Fierce-fight",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040083",
+      "number": "H-BT04/0083EN",
+      "name": "Dragon Chase",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040084",
+      "number": "H-BT04/0084EN",
+      "name": "Dragonic Maneuver",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040085",
+      "number": "H-BT04/0085EN",
+      "name": "Carapace Dragon, Algalos",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040086",
+      "number": "H-BT04/0086EN",
+      "name": "Armorknight Fairy",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040087",
+      "number": "H-BT04/0087EN",
+      "name": "Clash Deity Dragon, Gaelcorga Ark",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040088",
+      "number": "H-BT04/0088EN",
+      "name": "Violent Dragon, Geolga",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040089",
+      "number": "H-BT04/0089EN",
+      "name": "Hundred Demons Sorcery, Manbutsu Bakusai",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040090",
+      "number": "H-BT04/0090EN",
+      "name": "Return to Hades",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040091",
+      "number": "H-BT04/0091EN",
+      "name": "Death Ruler, Eclipse",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040092",
+      "number": "H-BT04/0092EN",
+      "name": "Gate Guider, Limbo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040093",
+      "number": "H-BT04/0093EN",
+      "name": "Gate Guider, Andino",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040094",
+      "number": "H-BT04/0094EN",
+      "name": "Gate Guider, De Lomeer",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040095",
+      "number": "H-BT04/0095EN",
+      "name": "Black Dragon G",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040096",
+      "number": "H-BT04/0096EN",
+      "name": "Gate Guider, Gainare",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040097",
+      "number": "H-BT04/0097EN",
+      "name": "Hundred Demons Sorcery, Bad Trap",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040098",
+      "number": "H-BT04/0098EN",
+      "name": "Dark Fog",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040099",
+      "number": "H-BT04/0099EN",
+      "name": "Execute Sword, Tragedy",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040100",
+      "number": "H-BT04/0100EN",
+      "name": "Dragonarms, Reconnaissance",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040101",
+      "number": "H-BT04/0101EN",
+      "name": "Dynamic Star, Meteor Fallen",
+      "status": "ready",
+      "basis": "printed keywords and cost"
+    },
+    {
+      "id": "hbt040102",
+      "number": "H-BT04/0102EN",
+      "name": "Energy of Universe",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040103",
+      "number": "H-BT04/0103EN",
+      "name": "Soularms",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040104",
+      "number": "H-BT04/0104EN",
+      "name": "Cosmo Base, \"G Attractor\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040105",
+      "number": "H-BT04/0105EN",
+      "name": "Battle Deity Robo, Stone General",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040106",
+      "number": "H-BT04/0106EN",
+      "name": "Emergency Evade",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040107",
+      "number": "H-BT04/0107EN",
+      "name": "Battle Deity Robo Rifle, Varian",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040108",
+      "number": "H-BT04/0108EN",
+      "name": "Fifth Omni Super Dragon Lord, Kaizer Drum",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt040109",
+      "number": "H-BT04/0109EN",
+      "name": "Radiant Guardian, Jackknife \"Aster\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040110",
+      "number": "H-BT04/0110EN",
+      "name": "Radiant Guardian, Jackknife \"Aster\"",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt040111",
+      "number": "H-BT04/0111EN",
+      "name": "V Gradation, Quantum Ruler",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt040112",
+      "number": "H-BT04/0112EN",
+      "name": "Dragonarms, Radiant Scudo",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040113",
+      "number": "H-BT04/0113EN",
+      "name": "Radiant Saber, Providence",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt040114",
+      "number": "H-BT04/0114EN",
+      "name": "Star Dragon World",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hbt040115",
+      "number": "H-BT04/0115EN",
+      "name": "Drink on the Soul, Empower from the Blood",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040116",
+      "number": "H-BT04/0116EN",
+      "name": "Red Shift, Spectrums",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040117",
+      "number": "H-BT04/0117EN",
+      "name": "Undying Skull, Sol Darion",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040118",
+      "number": "H-BT04/0118EN",
+      "name": "Line Legion, Safer Tear",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040119",
+      "number": "H-BT04/0119EN",
+      "name": "Purgatory Knights, Chain Sword Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040120",
+      "number": "H-BT04/0120EN",
+      "name": "Purgatory Knights, Viking Axe Dragon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040121",
+      "number": "H-BT04/0121EN",
+      "name": "Enshrouding All in Darkness, Gafner",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hbt040122",
+      "number": "H-BT04/0122EN",
+      "name": "Core Recycle",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010001",
+      "number": "H-PP01/0001EN",
+      "name": "INV First Omni Beast Lord, Kage Ziun",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010002",
+      "number": "H-PP01/0002EN",
+      "name": "INV Second Omni Demon Lord, Death Asmodai",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010003",
+      "number": "H-PP01/0003EN",
+      "name": "INV Third Omni Water Lord, Dark Miserea",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010004",
+      "number": "H-PP01/0004EN",
+      "name": "INV Fourth Omni Fire Lord, Venom Nova",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010005",
+      "number": "H-PP01/0005EN",
+      "name": "INV Fifth Omni Dragon Lord, Crazed Tenbu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010006",
+      "number": "H-PP01/0006EN",
+      "name": "INV Sixth Omni Storm Lord, Catastrophe Cord",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010007",
+      "number": "H-PP01/0007EN",
+      "name": "INV Seventh Omni Earth Lord, Twilight Count",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010008",
+      "number": "H-PP01/0008EN",
+      "name": "INV Eighth Omni Deity Lord, Devilgadez",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010009",
+      "number": "H-PP01/0009EN",
+      "name": "Ninth Omni Brave Lord, Mukuro",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010010",
+      "number": "H-PP01/0010EN",
+      "name": "Kazuchika Okada!!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010011",
+      "number": "H-PP01/0011EN",
+      "name": "Armorknight Black Drake \"A\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010012",
+      "number": "H-PP01/0012EN",
+      "name": "Boy Transformation! Asmodai",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010013",
+      "number": "H-PP01/0013EN",
+      "name": "Crystal Dragon, Adamanquartz",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010014",
+      "number": "H-PP01/0014EN",
+      "name": "Marchioness, Elizabeth",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010015",
+      "number": "H-PP01/0015EN",
+      "name": "Void Omni Wicked Lord, Negulbalz",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010016",
+      "number": "H-PP01/0016EN",
+      "name": "Death Trap",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010017",
+      "number": "H-PP01/0017EN",
+      "name": "Captain Answer, \"Overlord\"",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010018",
+      "number": "H-PP01/0018EN",
+      "name": "Great Dragonarms, the Main Force",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010019",
+      "number": "H-PP01/0019EN",
+      "name": "Fifth Omni Armored Dragon, Flame Summoner Rando",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010020",
+      "number": "H-PP01/0020EN",
+      "name": "Dragoguts!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010021",
+      "number": "H-PP01/0021EN",
+      "name": "Mythical Dragon, Perger",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010022",
+      "number": "H-PP01/0022EN",
+      "name": "Eighth Omni Duel Dragon, Speardos",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010023",
+      "number": "H-PP01/0023EN",
+      "name": "Amassed Spinning Aura",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010024",
+      "number": "H-PP01/0024EN",
+      "name": "BAR King Solomon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010025",
+      "number": "H-PP01/0025EN",
+      "name": "Fire Ploy Ninja, Toranosuke",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010026",
+      "number": "H-PP01/0026EN",
+      "name": "Demon Way, Jugonrensa",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010027",
+      "number": "H-PP01/0027EN",
+      "name": "Dragon Kid, Zack",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010028",
+      "number": "H-PP01/0028EN",
+      "name": "Trap Room",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010029",
+      "number": "H-PP01/0029EN",
+      "name": "Flying Duchmon",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010030",
+      "number": "H-PP01/0030EN",
+      "name": "Deity of Buddyfight Realm (Self-Proclaimed), Goddo★Funayama",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010031",
+      "number": "H-PP01/0031EN",
+      "name": "Gemini Castor & Pollux",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010032",
+      "number": "H-PP01/0032EN",
+      "name": "Nausciss Gard",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010033",
+      "number": "H-PP01/0033EN",
+      "name": "Servant of the Wicked Lord, Nightmare",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010034",
+      "number": "H-PP01/0034EN",
+      "name": "Gate Guider, Stiju",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010035",
+      "number": "H-PP01/0035EN",
+      "name": "Blue Valor, Lord Lancer",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010036",
+      "number": "H-PP01/0036EN",
+      "name": "Shadow Hero, Weiss",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010037",
+      "number": "H-PP01/0037EN",
+      "name": "Hold Star, Envelope",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010038",
+      "number": "H-PP01/0038EN",
+      "name": "Cosmo Saber, Dark Matter",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010039",
+      "number": "H-PP01/0039EN",
+      "name": "Dragon Knight, Nataku",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010040",
+      "number": "H-PP01/0040EN",
+      "name": "Knight Assault",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010041",
+      "number": "H-PP01/0041EN",
+      "name": "Armorknight Evil Eye",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010042",
+      "number": "H-PP01/0042EN",
+      "name": "Bound Ruler Fist",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010043",
+      "number": "H-PP01/0043EN",
+      "name": "Eighth Omni Spear, Stormthrust",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010044",
+      "number": "H-PP01/0044EN",
+      "name": "Demon Dealer, Haagenti",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010045",
+      "number": "H-PP01/0045EN",
+      "name": "On Fleek!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010046",
+      "number": "H-PP01/0046EN",
+      "name": "Great Spell, Demon’s Concert",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010047",
+      "number": "H-PP01/0047EN",
+      "name": "Elusive Phantom, Kirimogura",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010048",
+      "number": "H-PP01/0048EN",
+      "name": "Song Heart Ninja, Kogetsu",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010049",
+      "number": "H-PP01/0049EN",
+      "name": "First Omni Beast Messenger, Goishi Goma",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010050",
+      "number": "H-PP01/0050EN",
+      "name": "Water Ploy, Kyokusuinoen",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010051",
+      "number": "H-PP01/0051EN",
+      "name": "Ninja Blade, Chirizakura",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010052",
+      "number": "H-PP01/0052EN",
+      "name": "Death Reanimated, Dragon Reborn",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010053",
+      "number": "H-PP01/0053EN",
+      "name": "Enduring Hardships and Dragons",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010054",
+      "number": "H-PP01/0054EN",
+      "name": "Poison Flame Armor, Mushibami",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010055",
+      "number": "H-PP01/0055EN",
+      "name": "Shadow Break Knight, Leonid",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010056",
+      "number": "H-PP01/0056EN",
+      "name": "Blessing of Nereus",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010057",
+      "number": "H-PP01/0057EN",
+      "name": "Enemin Gold α",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010058",
+      "number": "H-PP01/0058EN",
+      "name": "A Fleeting Dream",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010059",
+      "number": "H-PP01/0059EN",
+      "name": "Magic Sword, Azoth",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010060",
+      "number": "H-PP01/0060EN",
+      "name": "Deadly Boost",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010061",
+      "number": "H-PP01/0061EN",
+      "name": "Ability Shift",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010062",
+      "number": "H-PP01/0062EN",
+      "name": "Rampage Express, Gundiesel",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010063",
+      "number": "H-PP01/0063EN",
+      "name": "Noble of Darkness, Killnight",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010064",
+      "number": "H-PP01/0064EN",
+      "name": "It's About Time I Got Serious!",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hpp010065",
+      "number": "H-PP01/0065EN",
+      "name": "I Won't Die From Just That!",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010066",
+      "number": "H-PP01/0066EN",
+      "name": "I've Seen Through Your Moves!",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hpp010067",
+      "number": "H-PP01/0067EN",
+      "name": "Spectrum Body",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010068",
+      "number": "H-PP01/0068EN",
+      "name": "Automatic Save",
+      "status": "ready",
+      "basis": "explicit rules"
+    },
+    {
+      "id": "hpp010069",
+      "number": "H-PP01/0069EN",
+      "name": "INV First Omni Beast Lord, Kage Ziun",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hpp010070",
+      "number": "H-PP01/0070EN",
+      "name": "INV Second Omni Demon Lord, Death Asmodai",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hpp010071",
+      "number": "H-PP01/0071EN",
+      "name": "INV Third Omni Water Lord, Dark Miserea",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hpp010072",
+      "number": "H-PP01/0072EN",
+      "name": "INV Fourth Omni Fire Lord, Venom Nova",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hpp010073",
+      "number": "H-PP01/0073EN",
+      "name": "INV Fifth Omni Dragon Lord, Crazed Tenbu",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hpp010074",
+      "number": "H-PP01/0074EN",
+      "name": "INV Sixth Omni Storm Lord, Catastrophe Cord",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hpp010075",
+      "number": "H-PP01/0075EN",
+      "name": "INV Seventh Omni Earth Lord, Twilight Count",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hpp010076",
+      "number": "H-PP01/0076EN",
+      "name": "INV Eighth Omni Deity Lord, Devilgadez",
+      "status": "ready",
+      "basis": "same-name reprint"
+    },
+    {
+      "id": "hpp010077",
+      "number": "H-PP01/0077EN",
+      "name": "Ninth Omni Brave Lord, Mukuro",
+      "status": "ready",
+      "basis": "same-name reprint"
+    }
+  ]
+}

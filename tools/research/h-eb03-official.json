@@ -1,0 +1,1165 @@
+[
+  {
+    "no": "H-EB03/★☆☆☆☆EN",
+    "name": "Katana World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Katana World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Katana World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/113832_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/113832/future-card-buddyfight-lord-of-hundred-thunders-katana-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/☆★☆☆☆EN",
+    "name": "Dungeon World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Dungeon World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Dungeon World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/113833_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/113833/future-card-buddyfight-lord-of-hundred-thunders-dungeon-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/☆☆★☆☆EN",
+    "name": "Legend World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Legend World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Legend World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/113834_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/113834/future-card-buddyfight-lord-of-hundred-thunders-legend-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/☆☆☆★☆EN",
+    "name": "Darkness Dragon World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Darkness Dragon World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Darkness Dragon World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/113835_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/113835/future-card-buddyfight-lord-of-hundred-thunders-darkness-dragon-world",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/☆☆☆☆★EN",
+    "name": "Darkness Dragon World",
+    "fields": {
+      "Card Type": "Flag",
+      "World": "Darkness Dragon World",
+      "Attribute": "-",
+      "Ability/Effect": "You may use <Darkness Dragon World> and <Generic> cards."
+    },
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/113836_200w.jpg",
+    "source": "https://www.tcgplayer.com/product/113836/future-card-buddyfight-lord-of-hundred-thunders-darkness-dragon-world-secret",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0001EN",
+    "name": "Hundred Demons General, Iyonorasetsuryu",
+    "fields": {
+      "Card No.": "H-EB03/0001EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Hundred Demons",
+      "Size": "3",
+      "Power": "7000",
+      "Defense": "7000",
+      "Critical": "1",
+      "Ability/Effect": "If there are a total of ten or more cards with «Armordragon» or «Hundred Demons» in your drop zone, nullify the Lifelink of this card.\r\n\n[Counter][Act] During your turn, put a «Armordragon» or «Hundred Demons» from your field into your drop zone. If you do, [Stand] this card. You may only use this ability once per turn.\r\n\n[Triple Attack] [Lifelink 3]"
+    },
+    "image": "H-EB03-0001EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_General%2C_Iyonorasetsuryu",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0002EN",
+    "name": "Hundred Demons General, Gishingyuki",
+    "fields": {
+      "Card No.": "H-EB03/0002EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Skull Warrior / Hundred Demons",
+      "Size": "3",
+      "Power": "10000",
+      "Defense": "5000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\n[Act] If this card is in your drop zone, pay 1 life and put a «Skull Warrior» or «Hundred Demons» from your field into your drop zone. If you do, call this card from your drop zone by paying its [Call Cost].\r\n\n[Double Attack]"
+    },
+    "image": "H-EB03-0002EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_General%2C_Gishingyuki",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0003EN",
+    "name": "Hundred Demons General, Braiden",
+    "fields": {
+      "Card No.": "H-EB03/0003EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Hundred Demons",
+      "Size": "3",
+      "Power": "8000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n[Counter] [Act] \"I have come!\" During your turn, you may put a \"Darkhero\" or \"Hundred Demons\" from your field into your drop zone. If you do, call this card from your hand by paying its [Call Cost]. You may only use \"I have come!\" once per turn.\r\n\nAt the end of the battle of this card, return this card to your hand."
+    },
+    "image": "H-EB03-0003EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_General%2C_Braiden",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0004EN",
+    "name": "Resurrected Evil Deity, Yamigedo",
+    "fields": {
+      "Card No.": "H-EB03/0004EN",
+      "Card Type": "Monster",
+      "World": "-",
+      "Attribute": "Hundred Demons",
+      "Size": "3",
+      "Power": "8000",
+      "Defense": "5000",
+      "Critical": "3",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge & Put one or more «Hundred Demons» monsters from your field into this card's soul]\r\n\n[Act] You may put a «Hundred Demons» from your hand into this card's soul. You may only use this ability once per turn.\r\n\nThis card gets all \"Thunder Mine\" of cards in its soul.\r\n\n[Soulguard]"
+    },
+    "image": "H-EB03-0004EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Resurrected_Evil_Deity%2C_Yamigedo",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0005EN",
+    "name": "Gedo Shield",
+    "fields": {
+      "Card No.": "H-EB03/0005EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Defense / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card during an attack on your opponent's turn and if there are two or more «Hundred Demons» on your field.\r\n\n[Cast Cost] [Pay 1 gauge]\r\n\n[Counter] Nullify the attack and deal 1 damage to your opponent. This card cannot be nullified!"
+    },
+    "image": "X-SS01-0054-RRR.png",
+    "source": "https://buddyfight.fandom.com/wiki/Gedo_Shield",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0006EN",
+    "name": "Armorknight Tiger \"A\"",
+    "fields": {
+      "Card No.": "H-EB03/0006EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight / Hundred Demons",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "[Act] If you have 5 life or less, you may put this card from your field into the soul of your «Weapon».\r\n\n[Act] Put this card from the soul of your «Weapon» into your drop zone. If you do, for this turn, a «Weapon» on your field gets [Double Attack]."
+    },
+    "image": "H-EB03-0006EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Armorknight_Tiger_%22A%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0007EN",
+    "name": "User of Darkness, Dunstan",
+    "fields": {
+      "Card No.": "H-EB03/0007EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "Wizard / Hundred Demons",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\nWhen this card enters the field, search your deck for up to one «Hundred Demons» spell with Set, put it into your hand, and shuffle your deck."
+    },
+    "image": "H-EB03-0007EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/User_of_Darkness%2C_Dunstan",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0008EN",
+    "name": "Poison Dragon Emperor, Misty Envy",
+    "fields": {
+      "Card No.": "H-EB03/0008EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Hundred Demons",
+      "Size": "0",
+      "Power": "1000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\n\"Noxious Fog\" When your opponent is dealt damage by the effect of your card, draw a card!! \"Noxious Fog\" only activates once per turn."
+    },
+    "image": "H-EB03-0008EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Poison_Dragon_Emperor%2C_Misty_Envy",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0009EN",
+    "name": "Caster of Forbidden Techniques, Velgaren",
+    "fields": {
+      "Card No.": "H-EB03/0009EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Knight / Deep / Hundred Demons",
+      "Size": "0",
+      "Power": "1000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "[Act] Pay 2 life. If you do, call a size 3 monster from your hand without paying its [Call Cost]. This ability may only be used once per turn."
+    },
+    "image": "H-EB03-0009EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Caster_of_Forbidden_Techniques%2C_Velgaren",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0010EN",
+    "name": "Gate of Darkness Dragon",
+    "fields": {
+      "Card No.": "H-EB03/0010EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Summon / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\r\n\nAt the start of your opponent's main phase, you may pay 1 gauge. If you do, call up to two size 1 or less monsters from your drop zone to your left or right by paying its [Call Cost]. You may only use this ability once per turn.\r\n\nWhen this card from your field is put to your drop zone, deal 1 damage to your opponent!\r\n\nYou may only [Set] one \"Gate of Darkness Dragon\" on your field."
+    },
+    "image": "H-EB03-0010EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Gate_of_Darkness_Dragon",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0011EN",
+    "name": "Stranger Dilemma",
+    "fields": {
+      "Card No.": "H-EB03/0011EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Hundred Demons",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "\"Thunder Mine\" When your opponent casts a spell, deal 1 damage to your opponent!. This ability only activates once per turn."
+    },
+    "image": "H-EB03-0011EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Stranger_Dilemma",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0012EN",
+    "name": "There are no Places for You to Run!",
+    "fields": {
+      "Card No.": "H-EB03/0012EN",
+      "Card Type": "Impact",
+      "World": "Hero World",
+      "Attribute": "Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 2 gauge & Put two cards from your drop zone into this card's soul]\r\n\n[Set] (This card remains on the field.)\r\n\nThis card gets all \"Thunder Mine\" of cards in its soul.\r\n\n You may only [Set] one \"There are no Places for You to Run!\" on your field."
+    },
+    "image": "H-EB03-0012EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/There_are_no_Places_for_You_to_Run!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0013EN",
+    "name": "Nightmare Scream Dragon",
+    "fields": {
+      "Card No.": "H-EB03/0013EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Black Dragon / Hundred Demons",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "6000",
+      "Critical": "1",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge & Put up to two size 2 or less «Hundred Demons» from your drop zone into this card's soul] \r\n\nThis card gets all \"Thunder Mine\" of cards in its soul."
+    },
+    "image": "H-EB03-0013EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Nightmare_Scream_Dragon",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0014EN",
+    "name": "Armorknight Serpent",
+    "fields": {
+      "Card No.": "H-EB03/0014EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight / Hundred Demons",
+      "Size": "3",
+      "Power": "8000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Put a monster from your field into your drop zone & Pay 2 gauge]\r\n\n\"Thunder Mine\" When a monster enters your opponent's field, deal 1 damage to your opponent!. This ability only activates once per turn.\r\n\n[Double Attack]"
+    },
+    "image": "H-EB03-0014EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Armorknight_Serpent",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0015EN",
+    "name": "Hundred Demons Destructive Power Raiga",
+    "fields": {
+      "Card No.": "H-EB03/0015EN",
+      "Card Type": "Spell",
+      "World": "Danger World",
+      "Attribute": "Recovery / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You can only cast this card if there is a «Hundred Demons» on your field.\r\n\n[Counter] Destroy a monster on your field. If you do, you gain 3 life!!"
+    },
+    "image": "H-EB03-0015EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Destructive_Power_Raiga",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0016EN",
+    "name": "Hundred Demons Spear, Onikuzushi",
+    "fields": {
+      "Card No.": "H-EB03/0016EN",
+      "Card Type": "Item",
+      "World": "Danger World",
+      "Attribute": "Battle Aura / Weapon / Hundred Demons",
+      "Size": "-",
+      "Power": "5000",
+      "Defense": "-",
+      "Critical": "2",
+      "Ability/Effect": "You cannot attack the left or right with this card.\r\n\nWhen this card attacks and destroys your opponent's monster, or deals damage to your opponent, put the top card of your deck into your gauge."
+    },
+    "image": "H-EB03-0016EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Spear%2C_Onikuzushi",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0017EN",
+    "name": "King of General Knowledge, Furcas",
+    "fields": {
+      "Card No.": "H-EB03/0017EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars / Hundred Demons",
+      "Size": "1",
+      "Power": "4000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge & Put a size 2 or less «Hundred Demons» from your drop zone into this card's soul]\r\n\nThis card gets all \"Thunder Mine\" of cards in its soul.\r\n\n[Soulguard]"
+    },
+    "image": "H-EB03-0017EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/King_of_General_Knowledge%2C_Furcas",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0018EN",
+    "name": "Giant Fiend Sword, Kuromuramasa",
+    "fields": {
+      "Card No.": "H-EB03/0018EN",
+      "Card Type": "Item",
+      "World": "Katana World",
+      "Attribute": "Japanese Blade / Weapon / Hundred Demons",
+      "Size": "-",
+      "Power": "6000",
+      "Defense": "-",
+      "Critical": "4",
+      "Ability/Effect": "[Equip Cost] [Pay 1 gauge]\r\n\nWhen this card attacks, you take 1 damage."
+    },
+    "image": "H-EB03-0018EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Giant_Fiend_Sword%2C_Kuromuramasa",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0019EN",
+    "name": "Phantom Dragon Emperor, Lucus Vision",
+    "fields": {
+      "Card No.": "H-EB03/0019EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Dragon Lord / Hundred Demons",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "4000",
+      "Critical": "2",
+      "Ability/Effect": "[Counter][Act] If you have a size 3 monster on your field, discard this card from hand and pay 1 gauge. If you do, put a size 3 monster from your drop zone to your hand.\r\n\n[Lifelink 1]"
+    },
+    "image": "H-EB03-0019EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Phantom_Dragon_Emperor%2C_Lucus_Vision",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0020EN",
+    "name": "Call Dragon Migidos",
+    "fields": {
+      "Card No.": "H-EB03/0020EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon / Hundred Demons",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "This card cannot be called to the center.\r\n\n\"Thunder Mine\" When a card is put into your opponent's gauge, deal 1 damage to your opponent. This ability only activates once per turn.\r\n\nWhen your opponent is dealt damage by the effect of \"Thunder Mine\", put this card into your drop zone."
+    },
+    "image": "H-EB03-0020EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Call_Dragon_Migidos",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0021EN",
+    "name": "Hundred Demons Sorcery, Rineryusho",
+    "fields": {
+      "Card No.": "H-EB03/0021EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon / Charge / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] Destroy a monster on your field, and put the top card of your deck into your gauge. You may only cast \"Hundred Demons Sorcery, Rineryusho\" once per turn."
+    },
+    "image": "H-EB03-0021EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Rineryusho",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0022EN",
+    "name": "Iron Cyclops",
+    "fields": {
+      "Card No.": "H-EB03/0022EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Hundred Demons",
+      "Size": "3",
+      "Power": "11000",
+      "Defense": "7000",
+      "Critical": "4",
+      "Ability/Effect": "[Call Cost] [Pay 3 gauge]\r\n\n[Double Attack] [Lifelink 4]"
+    },
+    "image": "H-EB03-0022EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Iron_Cyclops",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0023EN",
+    "name": "Battle Hyena, Dolz",
+    "fields": {
+      "Card No.": "H-EB03/0023EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Adventurer / Hundred Demons",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "You may only call this card if you have a «Dungeon Enemy» or «Hundred Demons» monster on your field.\r\n\nWhen your opponent is dealt damage by the effect of your card, put this card from your field into your drop zone. If you do, put the top card of your deck into your gauge, and draw a card."
+    },
+    "image": "H-EB03-0023EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Battle_Hyena%2C_Dolz",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0024EN",
+    "name": "Proto Golem, Jariim",
+    "fields": {
+      "Card No.": "H-EB03/0024EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Construct / Hundred Demons",
+      "Size": "0",
+      "Power": "1000",
+      "Defense": "3000",
+      "Critical": "1",
+      "Ability/Effect": "You may only call this card if you have a «Dungeon Enemy» or «Hundred Demons» monster on your field.\r\n\nWhen your opponent is dealt damage by the effect of your card, put the top two cards of your deck into your gauge. This ability only activates once per turn."
+    },
+    "image": "H-EB03-0024EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Proto_Golem%2C_Jariim",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0025EN",
+    "name": "Hundred Demons Mission Card, \"Aim for the Link!\"",
+    "fields": {
+      "Card No.": "H-EB03/0025EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Destruction / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\r\n\nWhen you cast a spell, put the top card of your deck face down into this card's soul.\r\n\nWhen there are three or more cards in this card's soul, put this card into your drop zone. If you do, destroy a card on your opponent's field\r\n\nYou may only [Set] one \"Hundred Demons Mission Card, \"Aim for the Link!\"\" on your field."
+    },
+    "image": "H-EB03-0025EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Mission_Card%2C_%22Aim_for_the_Link!%22",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0026EN",
+    "name": "Demonic Beast, Afanc",
+    "fields": {
+      "Card No.": "H-EB03/0026EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal / Hundred Demons",
+      "Size": "1",
+      "Power": "1000",
+      "Defense": "1000",
+      "Critical": "3",
+      "Ability/Effect": "-"
+    },
+    "image": "H-EB03-0026EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Demonic_Beast%2C_Afanc",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0027EN",
+    "name": "Scorn of Gremlin",
+    "fields": {
+      "Card No.": "H-EB03/0027EN",
+      "Card Type": "Spell",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal / Defense / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card during an attack on your opponent's turn.\r\n\n[Counter] Nullify the attack if it is not a link attack."
+    },
+    "image": "H-EB03-0027EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Scorn_of_Gremlin",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0028EN",
+    "name": "Black Dragon, Befreien",
+    "fields": {
+      "Card No.": "H-EB03/0028EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon / Destruction / Hundred Demons",
+      "Size": "1",
+      "Power": "1000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "When this card attacks your opponent's monster, destroy one of those monsters."
+    },
+    "image": "H-EB03-0028EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Black_Dragon%2C_Befreien",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0029EN",
+    "name": "Great Leader, Anson",
+    "fields": {
+      "Card No.": "H-EB03/0029EN",
+      "Card Type": "Monster",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Hundred Demons",
+      "Size": "3",
+      "Power": "9000",
+      "Defense": "7000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge]\r\n\nWhen this card enters the field, you may call up to one size 2 or less «Darkhero» or «Hundred Demons» from your drop zone by paying its [Call Cost]. That card becomes a size 0 monster as long as \"Great Leader, Anson\" is on the field."
+    },
+    "image": "X-BT02A-SS01-0018EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Great_Leader%2C_Anson",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0030EN",
+    "name": "Ruler of Terror",
+    "fields": {
+      "Card No.": "H-EB03/0030EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\r\n\nYou cannot put cards into this card's soul other than by this card's ability.\r\n\nWhen your card destroys your opponent's monster, put the top card of your deck into this card's soul.\r\n\nWhen the total number of monsters with «Darkhero» or «Hundred Demons» in this card's soul becomes five or more, you win the game."
+    },
+    "image": "H-EB03-0030EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Ruler_of_Terror",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0031EN",
+    "name": "Guillotine Axe Dragon",
+    "fields": {
+      "Card No.": "H-EB03/0031EN",
+      "Card Type": "Monster",
+      "World": "Dragon World",
+      "Attribute": "Armordragon / Green Dragon / Hundred Demons",
+      "Size": "1",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "\"Thunder Mine\" When a monster with \"Dragon\" in its attribute enters your opponent's field, or if your opponent casts a spell with \"Dragon\" in its attribute, deal 1 damage to your opponent! This ability only activates once per turn."
+    },
+    "image": "H-EB03-0031EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Guillotine_Axe_Dragon",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0032EN",
+    "name": "Hundred Demons Formation, Thunder Mine Stance",
+    "fields": {
+      "Card No.": "H-EB03/0032EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Summon / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\r\n\n[Counter][Act] During the main phase of your opponent's turn, call a size 2 or less monster with \n\"Thunder Mine\" from your drop zone by paying its [Call Cost]. You may only use this ability once per turn.\r\n\nYou may only [Set] one \"Hundred Demons Formation, Thunder Mine Stance\" on your field."
+    },
+    "image": "H-EB03-0032EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Formation%2C_Thunder_Mine_Stance",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0033EN",
+    "name": "Gate of Dragon",
+    "fields": {
+      "Card No.": "H-EB03/0033EN",
+      "Card Type": "Spell",
+      "World": "Dragon World",
+      "Attribute": "Magic Power / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 1 gauge]\r\n\n[Set] (This card remains on the field.)\r\n\nYou and your opponent cannot call size 1 or less monsters from the drop zone.\r\n\nWhen this card is put from your field to your drop zone, put the top two cards of your deck into your gauge."
+    },
+    "image": "H-EB03-0033EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Gate_of_Dragon",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0034EN",
+    "name": "Crush Execute Dragon, Zarrtelganger",
+    "fields": {
+      "Card No.": "H-EB03/0034EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Hundred Demons",
+      "Size": "1",
+      "Power": "7000",
+      "Defense": "4000",
+      "Critical": "1",
+      "Ability/Effect": "."
+    },
+    "image": "H-EB03-0034EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Crush_Execute_Dragon%2C_Zarrtelganger",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0035EN",
+    "name": "Armorknight Naga",
+    "fields": {
+      "Card No.": "H-EB03/0035EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Armorknight / Hundred Demons",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "[Counter][Act] During your opponent's turn, if there is an item on your opponent's field, you may pay 1 gauge. If you do, call this card from your hand, choose an item on your opponent's field and until the end of your next turn, that item gets power-3000, defense-3000 and critical-2."
+    },
+    "image": "H-EB03-0035EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Armorknight_Naga",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0036EN",
+    "name": "Rock Dragon, Galagoron",
+    "fields": {
+      "Card No.": "H-EB03/0036EN",
+      "Card Type": "Monster",
+      "World": "Danger World",
+      "Attribute": "Duel Dragon / Hundred Demons",
+      "Size": "0",
+      "Power": "2000",
+      "Defense": "2000",
+      "Critical": "1",
+      "Ability/Effect": "When your opponent is dealt damage by the effect of \"Thunder Mine\", you may pay 1 gauge. If you do, destroy an item or spell on your opponents field."
+    },
+    "image": "H-EB03-0036EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Rock_Dragon%2C_Galagoron",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0037EN",
+    "name": "Mysterious Decarabia",
+    "fields": {
+      "Card No.": "H-EB03/0037EN",
+      "Card Type": "Monster",
+      "World": "Magic World",
+      "Attribute": "72 Pillars / Hundred Demons",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "When this card enters the field, play \"Rock-Paper-Scissors\" with your opponent. The fighter who wins destroys a card on the field.\r\n\nBy paying 2 gauge, you may replay \"Rock-Paper-Scissors\" once! (You can replay even if you lose!)"
+    },
+    "image": "H-EB03-0037EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Mysterious_Decarabia",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0038EN",
+    "name": "Hundred Demons Sorcery, Do or Die",
+    "fields": {
+      "Card No.": "H-EB03/0038EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Destruction / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card when a monster on your field is destroyed, and if there is a «Wizard» or «Hundred Demons» on your field.\r\n\n[Counter] Destroy a size 2 or less monster on your opponent's field."
+    },
+    "image": "H-EB03-0038EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Do_or_Die",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0039EN",
+    "name": "Hundred Demons Sorcery, No-Brainer",
+    "fields": {
+      "Card No.": "H-EB03/0039EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Destruction / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Choose a monster on your field. During this turn, when that monster attacks your opponent's monster, put a card from the attacked monster's soul into the drop zone, then destroy one of the attacked monsters."
+    },
+    "image": "H-EB03-0039EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_No-Brainer",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0040EN",
+    "name": "Hundred Demons Sorcery, Mad Dancing",
+    "fields": {
+      "Card No.": "H-EB03/0040EN",
+      "Card Type": "Spell",
+      "World": "Magic World",
+      "Attribute": "Move (Attribute){{!}}Move / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\r\n\nAll monsters on your field get [Move]."
+    },
+    "image": "H-EB03-0040EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Mad_Dancing",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0041EN",
+    "name": "Wolf Masked Ninja, Benizumi",
+    "fields": {
+      "Card No.": "H-EB03/0041EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Ninja / Hundred Demons",
+      "Size": "2",
+      "Power": "5000",
+      "Defense": "1000",
+      "Critical": "2",
+      "Ability/Effect": "[Penetrate] (If this card attacks and destroys your opponent's monster in the center, this card deals damage equal to its critical to your opponent.)"
+    },
+    "image": "H-EB03-0041EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Wolf_Masked_Ninja%2C_Benizumi",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0042EN",
+    "name": "Scorpion Armor, Kenrosai",
+    "fields": {
+      "Card No.": "H-EB03/0042EN",
+      "Card Type": "Monster",
+      "World": "Katana World",
+      "Attribute": "Skull Warrior / Hundred Demons",
+      "Size": "2",
+      "Power": "2000",
+      "Defense": "6000",
+      "Critical": "2",
+      "Ability/Effect": "When this card attacks and deals damage to your opponent, your opponent's item cannot [Stand] during his or her next start phase."
+    },
+    "image": "H-EB03-0042EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Scorpion_Armor%2C_Kenrosai",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0043EN",
+    "name": "Hundred Demons Sorcery, Yamimonoimi",
+    "fields": {
+      "Card No.": "H-EB03/0043EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Hundred Demons / Demon Way",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you are being attacked.\r\n\n[Counter] Move a «Hundred Demons» monster on your field to the center, and change the target of the attack to that monster."
+    },
+    "image": "H-EB03-0043EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Yamimonoimi",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0044EN",
+    "name": "Hundred Demons Sorcery, Hyakaryouran",
+    "fields": {
+      "Card No.": "H-EB03/0044EN",
+      "Card Type": "Spell",
+      "World": "Katana World",
+      "Attribute": "Demon Way / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card during an attack on your opponent's turn.\r\n\n[Counter] Put the top card of your deck into your drop zone. If that card is a monster, nullify the attack and you gain 2 life."
+    },
+    "image": "H-EB03-0044EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Hyakaryouran",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0045EN",
+    "name": "Red Dragon, Igneel",
+    "fields": {
+      "Card No.": "H-EB03/0045EN",
+      "Card Type": "Monster",
+      "World": "Ancient World",
+      "Attribute": "Wild Dragon / Hundred Demons",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "\"Flame Breath\" When this card enters the field, deal 1 damage to your opponent!! \"Flame Breath\" only activates once per turn."
+    },
+    "image": "H-EB03-0045EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Red_Dragon%2C_Igneel",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0046EN",
+    "name": "Hundred Demons Sorcery, Ryuzenshakuma",
+    "fields": {
+      "Card No.": "H-EB03/0046EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Enhance / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Counter] Choose a «Wild Dragon» or «Hundred Demons» monster in battle, and for this battle, give it power+3000, defense+3000 and Counterattack If this card is still on the field after an attack, choose a monster that attacked with defense less than or equal to this monster's power, and destroy it.!"
+    },
+    "image": "H-EB03-0046EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Ryuzenshakuma",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0047EN",
+    "name": "Hundred Demons Sorcery, Banryufuto",
+    "fields": {
+      "Card No.": "H-EB03/0047EN",
+      "Card Type": "Spell",
+      "World": "Ancient World",
+      "Attribute": "Dragon / Enhance / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Set] (This card remains on the field.)\r\n\nAll monsters in the left and right on your field get power +1000 and defense +1000.\r\n\nWhen this card is put from your field into the drop zone, search your deck for up to one size 0 monster and put it into to your hand and shuffle your deck afterwards."
+    },
+    "image": "HEB030047.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Banryufuto",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0048EN",
+    "name": "Evil Dryad",
+    "fields": {
+      "Card No.": "H-EB03/0048EN",
+      "Card Type": "Monster",
+      "World": "Dungeon World",
+      "Attribute": "Dungeon Enemy / Hundred Demons",
+      "Size": "0",
+      "Power": "3000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "\"Thunder Mine\" When a size 2 monster enters your opponent's field, deal 1 damage to your opponent!. This ability only activates once per turn."
+    },
+    "image": "H-EB03-0048EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Evil_Dryad",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0049EN",
+    "name": "Evil Deity Altar",
+    "fields": {
+      "Card No.": "H-EB03/0049EN",
+      "Card Type": "Spell",
+      "World": "Dungeon World",
+      "Attribute": "Demon Lord / Summon / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Put the top three cards of your deck into this card's soul]\r\n\n[Set] (This card remains on the field.)\r\n\nWhen a monster on your field is destroyed, put a card from this card's soul into your drop zone.\r\n\nWhen the number of cards in this card's soul becomes 0, put this card into your drop zone, and you may call a size 3 «Demon Lord» or «Hundred Demons» from your drop zone to your center by paying its [Call Cost]."
+    },
+    "image": "H-EB03-0049EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Evil_Deity_Altar",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0050EN",
+    "name": "Hundred Demons Assault, Hundred Legion!",
+    "fields": {
+      "Card No.": "H-EB03/0050EN",
+      "Card Type": "Impact",
+      "World": "Dungeon World",
+      "Attribute": "Destruction / Dungeon Enemy / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card if you have 2 or more monsters with «Dungeon Enemy» or «Hundred Demons» on your field.\r\n\n[Cast Cost] [Pay 2 gauge]\r\n\nChoose and use one of the following two.\r\n\n- Destroy all size 2 or less monsters on your opponents field and deal 2 damage to your opponent!\r\n\n- Destroy all spells on the field and deal 2 damage to your opponent!!"
+    },
+    "image": "H-EB03-0050EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Assault%2C_Hundred_Legion!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0051EN",
+    "name": "World Snake, Jormungandr",
+    "fields": {
+      "Card No.": "H-EB03/0051EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Asgard / Hundred Demons",
+      "Size": "3",
+      "Power": "11000",
+      "Defense": "11000",
+      "Critical": "4",
+      "Ability/Effect": "[Call Cost] [Discard 2 cards from your hand]"
+    },
+    "image": "H-EB03-0051EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/World_Snake%2C_Jormungandr",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0052EN",
+    "name": "Destruction Demon, Razer Back",
+    "fields": {
+      "Card No.": "H-EB03/0052EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal / Hundred Demons",
+      "Size": "2",
+      "Power": "6000",
+      "Defense": "3000",
+      "Critical": "2",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge & Put this card on top of a «Wydar Sarkal» or «Hundred Demons» monster on your field] Counterattack If this card is still on the field after an attack, choose a monster that attacked with defense less than or equal to this monster's power, and destroy it.\r\n\n[Soulguard] [Penetrate]"
+    },
+    "image": "H-EB03-0052EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Destruction_Demon%2C_Razer_Back",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0053EN",
+    "name": "Water Spirit, Rusalka",
+    "fields": {
+      "Card No.": "H-EB03/0053EN",
+      "Card Type": "Monster",
+      "World": "Legend World",
+      "Attribute": "Wydar Sarkal / Hundred Demons",
+      "Size": "1",
+      "Power": "3000",
+      "Defense": "2000",
+      "Critical": "2",
+      "Ability/Effect": "All monsters on your opponent's field cannot Move, or return to hand."
+    },
+    "image": "H-EB03-0053EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Water_Spirit%2C_Rusalka",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0054EN",
+    "name": "Hundred Demons Sorcery, Nemesis Thunder",
+    "fields": {
+      "Card No.": "H-EB03/0054EN",
+      "Card Type": "Spell",
+      "World": "Legend World",
+      "Attribute": "Olympus / Fire Power / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Pay 2 gauge]\r\n\n[Counter] Destroy an item on the field."
+    },
+    "image": "H-EB03-0054EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Nemesis_Thunder",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0055EN",
+    "name": "Great Demonic Sword, Klarente",
+    "fields": {
+      "Card No.": "H-EB03/0055EN",
+      "Card Type": "Item",
+      "World": "Legend World",
+      "Attribute": "Hero / Weapon / Hundred Demons",
+      "Size": "-",
+      "Power": "5000",
+      "Defense": "-",
+      "Critical": "2",
+      "Ability/Effect": "[Equip Cost] [Pay 1 gauge]\r\n\nWhen this card attacks and deals damage to your opponent, if there are a total of four or more different cards with «Hero» or «Hundred Demons» in your drop zone, destroy an item on your opponents field.\r\n\n[Equipment Change]"
+    },
+    "image": "H-EB03-0055EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Great_Demonic_Sword%2C_Klarente",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0056EN",
+    "name": "One Winged Hate Dragon, Left Slasher",
+    "fields": {
+      "Card No.": "H-EB03/0056EN",
+      "Card Type": "Monster",
+      "World": "Darkness Dragon World",
+      "Attribute": "Black Dragon / Hundred Demons",
+      "Size": "1",
+      "Power": "5000",
+      "Defense": "1000",
+      "Critical": "1",
+      "Ability/Effect": "[Call Cost] [Pay 1 gauge]\r\n\n\"Spectral Strike\" When an attack by this card destroys your opponent's monster, deal 1 damage to your opponent.\r\n\n\"Thunder Mine\" When a monster enters your opponent's left, deal 1 damage to your opponent!. This ability only activates once per turn."
+    },
+    "image": "H-EB03-0056EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/One_Winged_Hate_Dragon%2C_Left_Slasher",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0057EN",
+    "name": "Hundred Demons Sorcery, Death Sacrifice",
+    "fields": {
+      "Card No.": "H-EB03/0057EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Draw / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "[Cast Cost] [Destroy as many monster on your field as you like] \r\n\nDraw cards equal to the number of monsters destroyed. You may only cast Hundred Demons Sorcery, Death Sacrifice once per turn."
+    },
+    "image": "S-BT05-0046EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Death_Sacrifice",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0058EN",
+    "name": "Hundred Demons Sorcery, Dark Target",
+    "fields": {
+      "Card No.": "H-EB03/0058EN",
+      "Card Type": "Spell",
+      "World": "Darkness Dragon World",
+      "Attribute": "Draw / Recovery / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "Choose a monster on your opponents field. If that card is destroyed this turn, draw 1 card and gain 1 life!"
+    },
+    "image": "HEB030058.png",
+    "source": "https://buddyfight.fandom.com/wiki/Hundred_Demons_Sorcery%2C_Dark_Target",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0059EN",
+    "name": "Steel Fist, Blacknuckle",
+    "fields": {
+      "Card No.": "H-EB03/0059EN",
+      "Card Type": "Item",
+      "World": "Darkness Dragon World",
+      "Attribute": "Weapon / Hundred Demons",
+      "Size": "-",
+      "Power": "3000",
+      "Defense": "-",
+      "Critical": "3",
+      "Ability/Effect": "{{Equip Cost|Pay 1 gauge & Pay 1 life}}\nWhen this card deals damage to your opponent, put the top card of your deck into your gauge.\n{{Counter}} {{Act}} You may pay 1 gauge. If you do, for this turn, this card gets power+2000!"
+    },
+    "image": "H-EB03-0059EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/Steel_Fist%2C_Blacknuckle",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0060EN",
+    "name": "You've Finally Done it!",
+    "fields": {
+      "Card No.": "H-EB03/0060EN",
+      "Card Type": "Spell",
+      "World": "Hero World",
+      "Attribute": "Darkhero / Fire Power / Hundred Demons",
+      "Size": "-",
+      "Power": "-",
+      "Defense": "-",
+      "Critical": "-",
+      "Ability/Effect": "You may only cast this card when you take damage from an opponent's card.\r\n\n[Counter] Draw a card, then if you have a «Darkhero» or «Hundred Demons» monster on your field, deal 1 damage to your opponent!!"
+    },
+    "image": "H-EB03-0060EN.png",
+    "source": "https://buddyfight.fandom.com/wiki/You've_Finally_Done_it!",
+    "supplement": true
+  },
+  {
+    "no": "H-EB03/0061EN",
+    "name": "Resurrected Evil Deity, Yamigedo",
+    "fields": {
+      "Card No.": "H-EB03/0061EN",
+      "Card Type": "Monster",
+      "World": "-",
+      "Attribute": "Hundred Demons",
+      "Size": "3",
+      "Power": "8000",
+      "Defense": "5000",
+      "Critical": "3",
+      "Ability/Effect": "[Call Cost] [Pay 2 gauge & Put one or more «Hundred Demons» monsters from your field into this card's soul]\r\n\n[Act] You may put a «Hundred Demons» from your hand into this card's soul. You may only use this ability once per turn.\r\n\nThis card gets all \"Thunder Mine\" of cards in its soul.\r\n\n[Soulguard]"
+    },
+    "image": "H-EB03-0004EN (Sample).png",
+    "source": "https://buddyfight.fandom.com/wiki/Resurrected_Evil_Deity%2C_Yamigedo",
+    "supplement": true
+  }
+]

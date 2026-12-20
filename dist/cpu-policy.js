@@ -47,7 +47,7 @@ function settle(g,owner){
   const a=g.pending;
   if(a.type==='attack')g.resolveAttack();
   else if(a.type==='soulguard')g.soulguard(true);
-  else if(a.type==='size'){const p=g.p(a.owner),choices=p.field.map((c,slot)=>({c,slot})).filter(x=>x.c&&x.slot!==a.last).sort((x,y)=>cardValue(g,x.c,a.owner,x.slot)-cardValue(g,y.c,a.owner,y.slot));if(!choices.length)break;g.dropExcess(choices[0].slot);}
+  else if(a.type==='size'){const p=g.p(a.owner),choices=p.field.map((c,slot)=>({c,slot})).filter(x=>x.c&&x.slot!==a.last&&!a.lasts?.includes(x.c.uid)).sort((x,y)=>cardValue(g,x.c,a.owner,x.slot)-cardValue(g,y.c,a.owner,y.slot));if(!choices.length)break;g.dropExcess(choices[0].slot);}
   else if(a.type==='choice'){const option=orderedOptions(g,a,a.owner,1)[0];if(!option)break;g.choose(option.key);}
   else if(a.type==='move')g.choose('skip');
   else g.decline();
@@ -61,7 +61,7 @@ function plan(g,owner=1){
  if(a){
   if(a.type==='choice')for(const o of orderedOptions(g,a,owner,10))add('choose',[o.key],'Resolve the effect');
   else if(a.type==='move'){add('choose',['skip'],'Keep position');for(const o of a.options||[])if(o.key!=='skip')add('choose',[o.key],'Reposition');}
-  else if(a.type==='size'){p.field.forEach((c,slot)=>{if(c&&slot!==a.last)add('dropExcess',[slot],'Keep the strongest field');});}
+  else if(a.type==='size'){p.field.forEach((c,slot)=>{if(c&&slot!==a.last&&!a.lasts?.includes(c.uid))add('dropExcess',[slot],'Keep the strongest field');});}
   else if(a.type==='soulguard'){add('soulguard',[true],'Protect the monster');add('soulguard',[false],'Preserve souls for another use');}
   else add(a.type==='attack'?'resolveAttack':'decline',[],'Save resources');
  }else if(g.phase==='charge'){
