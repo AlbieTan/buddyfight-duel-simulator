@@ -4,6 +4,10 @@ An unofficial Future Card Buddyfight browser simulator with computer duels, invi
 
 **[Play online](https://buddyfight-duel-simulator.vercel.app/)**
 
+[![Buddyfight gameplay showing the mirrored playmat, player hand and CPU opponent](https://github.com/user-attachments/assets/94ac7f9a-1b1a-4352-8c3d-202396fceb39)](https://buddyfight-duel-simulator.vercel.app/)
+
+*Gameplay preview from a local duel against the computer.*
+
 ## Why I built this
 
 Buddyfight was part of my childhood, and I wanted to revisit it by building something I could actually play. This started as a fun side project in my free time and grew into a browser-based simulator with CPU opponents, custom decks and online multiplayer.
