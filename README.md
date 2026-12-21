@@ -1,8 +1,20 @@
-# RandomGames-BuddyfightDuel
+# Buddyfight Duel Simulator
 
 An unofficial Future Card Buddyfight browser simulator with computer duels, invite-only multiplayer, a deck builder, and cards from the original season and Buddyfight Hundred.
 
 **[Play online](https://buddyfight-duel-simulator.vercel.app/)**
+
+## Why I built this
+
+Buddyfight was part of my childhood, and I wanted to revisit it by building something I could actually play. This started as a fun side project in my free time and grew into a browser-based simulator with CPU opponents, custom decks and online multiplayer.
+
+## My contribution
+
+This is my personal project, which I developed with AI assistance across the gameplay rules, interface, deck builder and multiplayer system. I decided what to build, tested how the game played and iterated on features and bugs as the project grew.
+
+## Ongoing development
+
+I'm continuing to expand this project in my free time. Next, I want to add more cards, improve the gameplay and polish the overall experience. I'm also exploring whether integrating a game engine could make the visuals, animations and interactions more engaging. That is a possible future direction, rather than part of the current implementation.
 
 ## What you can do
 
@@ -49,8 +61,8 @@ The server validates moves and deck recipes, owns the match state and sends each
 Use a current Node.js LTS release and npm.
 
 ```sh
-git clone https://github.com/AlbieTan/RandomGames-BuddyfightDuel.git
-cd RandomGames-BuddyfightDuel
+git clone https://github.com/AlbieTan/buddyfight-duel-simulator.git
+cd buddyfight-duel-simulator
 npm ci
 npm start
 ```
