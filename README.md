@@ -16,6 +16,18 @@ Buddyfight was part of my childhood, and I wanted to revisit it by building some
 
 This is my personal project, which I developed with AI assistance across the gameplay rules, interface, deck builder and multiplayer system. I decided what to build, tested how the game played and iterated on features and bugs as the project grew.
 
+## Product decisions and learnings
+
+**Making it easy to start.** CPU opponents and ready-made trial decks let players try a duel without finding an opponent or building a deck first. Custom decks and invite-only multiplayer offer more ways to play.
+
+**Making implicit steps explicit.** In a physical match, players manage phase changes, ability activation and opportunities to respond together. An online game needs those steps defined explicitly. I had to consider not just what a card does, but when it can be used, what follows and how the interface explains each choice. Reproducing the rules and making play feel natural are different challenges.
+
+**Handling interruptions.** Offline saves and multiplayer rejoining help players return after leaving or refreshing, rather than assuming every duel will be uninterrupted.
+
+**Balancing coverage with reliability.** More cards introduce more combinations of effects and timing rules to check. I’m expanding coverage alongside regression tests and documentation of supported mechanics and remaining limitations.
+
+**Verifying AI-assisted work.** Code that runs can still resolve a card interaction incorrectly. I check specific gameplay scenarios and use regression tests to help distinguish implementation errors from unclear rules or interface behaviour.
+
 ## Ongoing development
 
 I'm continuing to expand this project in my free time. Next, I want to add more cards, improve the gameplay and polish the overall experience. I'm also exploring whether integrating a game engine could make the visuals, animations and interactions more engaging. That is a possible future direction, rather than part of the current implementation.
