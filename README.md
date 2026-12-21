@@ -20,13 +20,13 @@ This is my personal project, which I developed with AI assistance across the gam
 
 **Making it easy to start.** CPU opponents and ready-made trial decks let players try a duel without finding an opponent or building a deck first. Custom decks and invite-only multiplayer offer more ways to play.
 
-**Translating my understanding of the rules into an online flow.** Building the simulator made me realise how many steps I took for granted when playing the physical game. Working from my understanding of Buddyfight, I had to turn phase changes, ability timing and opportunities to respond into explicit game logic and interface choices. It pushed me to revisit familiar interactions and work through what should happen next, rather than assuming the flow was obvious. This is an ongoing learning process as I expand and refine the simulator.
-
 **Handling interruptions.** Offline saves and multiplayer rejoining help players return after leaving or refreshing, rather than assuming every duel will be uninterrupted.
 
 **Balancing coverage with reliability.** More cards introduce more combinations of effects and timing rules to check. I’m expanding coverage alongside regression tests and documentation of supported mechanics and remaining limitations.
 
 **Verifying AI-assisted work.** Code that runs can still resolve a card interaction incorrectly. I check specific gameplay scenarios and use regression tests to help distinguish implementation errors from unclear rules or interface behaviour.
+
+**Translating my understanding of the rules into an online flow.** Building the simulator made me realise how many steps I took for granted when playing the physical game. Working from my understanding of Buddyfight, I had to turn phase changes, ability timing and opportunities to respond into explicit game logic and interface choices. It pushed me to revisit familiar interactions and work through what should happen next, rather than assuming the flow was obvious. This is an ongoing learning process as I expand and refine the simulator.
 
 ## Ongoing development
 
