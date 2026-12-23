@@ -17,7 +17,7 @@ All thirteen English Hundred retail releases are imported: H-SD01–02, H-TD01�
 - Damage, destruction, draw, entry, return, discard and phase triggers use the shared serialized automatic-ability queue. Effect targets retain physical card identities across Counters and save/restore.
 - Perfect Pack effects include the INV Omni Lords, BAR King Solomon’s hidden hand selection, Castor’s hand-only entry trigger, soul attachments, Deadly Boost’s delayed gauge loss and independent Whassup choices.
 
-The existing seven trial presets remain available. All four Hundred retail starter recipes are verified in [hundred-retail-recipes.json](tools/research/hundred-retail-recipes.json), with fifty draw cards, a separate flag and a chosen buddy. Hundred cards can be added to saved custom decks for CPU or multiplayer play.
+The seven original trial presets and four Hundred starter presets are selectable for CPU and multiplayer matches, and can be copied in the deck builder. All four Hundred retail starter recipes are verified in [hundred-retail-recipes.json](tools/research/hundred-retail-recipes.json), with fifty draw cards, a separate flag and a chosen buddy. Hundred cards can also be added to saved custom decks for CPU or multiplayer play.
 
 ## Testing
 

@@ -19,9 +19,11 @@ const C={
  sword:{name:'Dragonblade, Dragofearless',type:'Item',cost:0,power:3000,critical:2,text:'Equip without a cost. Your item can attack only while your center is empty.',page:'Dragonblade,_Dragofearless'},
  impact:{name:'Gargantua Punisher!!',type:'Impact',cost:4,text:'Final phase only. Opponent at 4 life or less; both centers empty. Pay 4 gauge; deal 4 damage. Cannot be nullified or reduced.',page:'Gargantua_Punisher!!'}
 };
-const {cards:trialCards,decks:DECKS}=typeof module!=='undefined'?require('./trial-data.js'):root.BuddyTrials;
+const {cards:trialCards,decks:trialDecks}=typeof module!=='undefined'?require('./trial-data.js'):root.BuddyTrials;
 const bt01=typeof module!=='undefined'?require('./bt01-data.js'):root.BuddyBT01;
 const season=typeof module!=='undefined'?require('./season-data.js'):root.BuddySeason;
+const hundredDecks=typeof module!=='undefined'?require('./hundred-decks.js'):root.BuddyHundredDecks;
+const DECKS={...trialDecks,...hundredDecks};
 Object.assign(C,trialCards,bt01.cards,season.cards);
 const makeDeck=(kind)=>{if(DECKS[kind])return DECKS[kind].recipe.flatMap(r=>Array(r.count).fill(r.id));const ids=['drum','jamadhar','extreme','rapier','dagger','bronze','green','blue','charge','heal','grimoire','sword','impact'];return ids.flatMap(id=>Array(id==='heal'?2:4).fill(kind==='jack'?(id==='drum'?'jack':id==='extreme'?'storm':id):id));};
 Object.entries(C).forEach(([id,c])=>{c.id=id;c.source??=wiki+c.page;c.image??='assets/'+id+'.png';});

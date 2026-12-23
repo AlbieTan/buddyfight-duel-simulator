@@ -37,7 +37,7 @@ I'm continuing to expand this project in my free time. Next, I want to add more 
 ## What you can do
 
 - Duel against the computer or invite a friend to a private room.
-- Choose any of the seven original trial decks, or build and save your own decks.
+- Choose from seven original trial decks and four Hundred starters, or build and save your own decks.
 - Search the card catalogue by name, effect, world, type and release; inspect original card scans without interrupting play.
 - Play on mirrored Buddyfight mats with contextual actions, Counter responses and automatic-ability choices.
 - Learn through the first-time player guide, resume an offline duel, and review local match results and history.
@@ -53,7 +53,7 @@ I'm continuing to expand this project in my free time. Next, I want to add more 
 
 All 950 imported Hundred printings are enabled in the deck builder. Supported mechanics include Crossnize, Thunder Mine, Transform/Ride, Omni Lords, special flags, dual weapons, Set Impacts and life-zero replacements. Same-name reprints share their copy limit; parallel foil finishes do not create additional gameplay identities.
 
-The seven original trial decks are built-in presets. Hundred cards are available for custom decks, and the four Hundred retail starter recipes are recorded in the research files. Promotional releases and Triple D are outside the current collection.
+The seven original trial decks and four Hundred starters are built-in presets: Crimson Fist, Radiant Force, Dragonic Star and Malicious Demons. Choose them for either side of a computer match, in multiplayer rooms, or as a starting point in the deck builder. Verified retail quantities are recorded in the research files. Promotional releases and Triple D are outside the current collection.
 
 See [original-season releases](RELEASES.md), [Hundred coverage](HUNDRED.md) and [effect coverage and timing boundaries](EFFECT-COVERAGE.md) for details. This is an automated fan simulator with tested interactions, not a complete tournament adjudicator.
 
