@@ -1,0 +1,7 @@
+{
+  "method": "Lanczos enlargement; UnsharpMask radius 1.0, percent 85, threshold 3; WebP quality 95",
+  "cards": 1858,
+  "uniqueImages": 1793,
+  "skipped": [],
+  "outputBytes": 241234534
+}

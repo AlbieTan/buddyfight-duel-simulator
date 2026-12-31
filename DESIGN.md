@@ -57,6 +57,8 @@ Original card scans and the supplied Buddyfight logo carry the game's character.
 
 The authoritative theme is dist/brand.css, loaded after style.css, playmat.css, and arena.css. The older sheets provide structure and responsive geometry; the brand sheet owns the current palette and control treatment.
 
+The active game uses the original browser presentation. `dist/polish.css` adds restrained target/focus cues, readable stat labels and consistent spacing. Three.js and Unreal are parked under `experiments/` and do not load or build with the playable website.
+
 **Key Characteristics:**
 
 - White surfaces and black text.
