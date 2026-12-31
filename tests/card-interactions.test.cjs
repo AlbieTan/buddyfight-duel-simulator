@@ -22,6 +22,14 @@ test('field preview uses live battle stats and weapons have no defensive box',()
  assert.match(h.run('fieldStatPreview(game.p(0).field[0],0,0)'),/12,000/);
  h.run('game.active=1');assert.match(h.run('fieldStatPreview(game.p(0).field[0],0,0)'),/9,000/);
  assert.equal(h.run("fieldStatPreview({id:'sword'},0,3)"),'');
+ assert.doesNotMatch(h.run('cardStatBadges(C.sword)'),/Defense/);
+});
+test('the battlefield Decks control opens its viewer while preserving the duel',()=>{
+ const h=controller();h.run('legacyStart(0);render()');
+ assert.match(h.el('#app').innerHTML,/<button data-action="deck-view" data-owner="0">Decks<\/button>/);
+ const before=h.run('JSON.stringify(game)');
+ h.listeners.click({target:{closest:selector=>selector==='[data-action]'?{dataset:{action:'deck-view',owner:'0'}}:null}});
+ assert.equal(h.el('#dialog').open,true);assert.equal(h.run('JSON.stringify(game)'),before);
 });
 test('Escape cancels targeting without changing the game or spending resources',()=>{
  const h=controller();h.run('legacyStart(0);selected=game.p(0).hand[0].uid;placing=true;chosen=[0];');

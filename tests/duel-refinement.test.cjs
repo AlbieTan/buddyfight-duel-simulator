@@ -19,6 +19,6 @@ test('multi-target declarations mark all three monsters and clear after the batt
 });
 test('legal reactions have inspectable thumbnails and repeated phase keys are suppressed',()=>{
  const h=controller();h.run("legacyStart(0);game.p(0).hand=[{id:'green',uid:10001}];game.p(0).gauge=[];game.pending={type:'attack',owner:0,actor:1,defender:0,slots:[0],target:'fighter',power:5000,critical:2,counterUsed:false};");
- assert.match(h.run('trialResponse()'),/Your response/);assert.match(h.run('trialResponse()'),/response-card-thumb/);
+ assert.match(h.run('trialResponse()'),/Incoming attack/);assert.match(h.run('trialResponse()'),/response-card-thumb/);
  let prevented=false;h.listeners.keydown({key:'Enter',repeat:true,target:{closest:selector=>selector==='[data-action="next"]'?{}:null},preventDefault(){prevented=true;}});assert.ok(prevented);
 });

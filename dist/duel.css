@@ -1,57 +1,137 @@
-/* Full-screen table with a raised hand. The mat's Buddyfight zone geometry is unchanged. */
-.duel-lobby{width:100%;margin-inline:auto}.trial-lobby .matchup-stage{margin-inline:auto}.trial-lobby{justify-content:center}.trial-lobby .lobby-heading,.trial-lobby .lobby-actions,.trial-lobby .lobby-footer{width:100%}
-body.in-duel{overflow:hidden}.in-duel #app,.in-duel .game-layout.simulator-layout{height:100dvh;width:100%;margin:0;padding:0}.in-duel .topbar{position:absolute;inset:12px auto auto 14px;z-index:9;width:96px;height:auto;padding:0;border:0;background:none;display:block}.in-duel .topbar .edition,.in-duel .topbar nav{display:none}.in-duel .official-brand,.in-duel .official-brand img{width:96px;height:56px;object-fit:contain}.in-duel .simulator-layout .arena{height:100dvh;min-height:0;display:block;position:relative;overflow:hidden;background:#f3f3f3}
-.in-duel .battle-stage{position:absolute;inset:0 0 56px;min-height:0;height:auto;background:#f3f3f3;overflow:visible}.in-duel .battle-stage:before{display:none}.in-duel .battle-stage .mat{inset:18px 180px 178px 118px;gap:8px}.in-duel .battle-stage .field{flex:1;min-height:0}.in-duel .table-seam{height:1px;background:#aaa}.in-duel .table-seam span{background:#f3f3f3;font-size:10px;padding-inline:12px}.in-duel .zone-name{font-size:clamp(19px,2vw,30px)}.in-duel .zone-kind{font-size:11px}.in-duel .field .zone .field-card{height:92%;margin-bottom:8px;max-width:96%;filter:none;box-shadow:0 4px 8px #0002}.in-duel .field .zone.rested .field-card{height:68%}.in-duel .field .zone .zone-label{font-size:11px;bottom:-4px;padding:3px}.in-duel .flag-card{height:96%}.in-duel .buddy-zone img{height:96%}.in-duel .field .pile-back,.in-duel .field .gauge-back{background-size:contain}.in-duel .field .gauge-cards{inset:28px 4px 24px}
-.in-duel .phase-display{left:14px;top:104px;width:88px;max-width:88px}.in-duel .phase-display p{font-size:10px;line-height:1.3;margin-bottom:15px}.in-duel .phase-display p b{display:block;font-size:29px;line-height:1.1;margin:3px 0 0}.in-duel .phase-display h2{display:none}.in-duel .phase-display .phase-list{display:flex;flex-direction:column;gap:7px;font-size:14px}.in-duel .phase-display .phase-list span{padding:10px 9px;background:#fff;border:1px solid #d3d3d3;border-radius:5px;color:#535353;white-space:nowrap}.in-duel .phase-display .phase-list .current{background:#df1d2c;color:white;border-color:#df1d2c;font-weight:700}
-.in-duel .playerbar.player-hud{width:150px;max-width:150px;padding:10px;gap:0;min-height:0;scale:1;background:white;border:1px solid #ccc;border-radius:6px;box-shadow:none}.in-duel .player-hud.opponent{top:18px;right:14px;border-top:2px solid #df1d2c}.in-duel .player-hud.you{bottom:200px;right:14px;left:auto;border-bottom:2px solid #007c9e}.in-duel .fighter-portrait{display:none}.in-duel .player-hud .identity{min-width:0;line-height:1.2}.in-duel .player-hud .identity strong{font-size:13px}.in-duel .player-hud .identity small{font-size:10px;margin-top:3px}.in-duel .hud-stats{display:grid;grid-template-columns:1fr 1fr;gap:5px 8px;margin-top:10px;line-height:1}.in-duel .player-hud .stat{gap:4px}.in-duel .player-hud .stat b{font-size:25px;line-height:1}.in-duel .player-hud .stat span,.in-duel .hud-count span{font-size:9px}.in-duel .hud-count{font-size:15px;min-height:22px}.in-duel .opponent-hand{left:auto;right:24px;top:165px;transform:none;width:130px;display:flex;flex-wrap:wrap;gap:3px}.in-duel .opponent-hand img{width:29px;height:41px;margin-left:0;box-shadow:none}.in-duel .arena-tools{right:14px;bottom:78px;width:150px;display:flex;flex-direction:row;flex-wrap:wrap;gap:6px}.in-duel .arena-tools button{font-size:10px;min-height:30px;padding:5px 8px;flex:1}.in-duel .arena-tools .exit-fight{flex:0 0 100%;order:-1;min-height:38px;font-size:13px;color:#bd1421;border-color:#bd1421;background:#fff}.in-duel .online-status{left:16px;bottom:14px;transform:none;font-size:10px}
-.in-duel .hand-dock{position:absolute;inset:auto 0 0;height:auto;max-height:52dvh;padding:0;border:0;background:transparent;overflow:visible;z-index:5;pointer-events:none}.in-duel .hand-header{margin:0;padding:0 186px 0 122px;display:flex;justify-content:space-between;align-items:center;height:18px;pointer-events:none}.in-duel .hand-header h2{font-size:10px}.in-duel .hand-header>span{font-size:10px}.in-duel .hand{height:182px;min-height:0;margin:0;padding:17px 186px 9px 122px;gap:0;justify-content:safe center;align-items:flex-end;overflow-x:auto;overflow-y:hidden;perspective:850px;pointer-events:auto;scrollbar-width:thin}.in-duel .hand-card{flex:0 0 114px;margin:0 -8px;position:relative;border:2px solid transparent;border-radius:6px;background:#fff;overflow:hidden;transform:translateY(var(--lift,0px)) rotate(var(--fan,0deg)) rotateX(7deg);transform-origin:50% 110%;box-shadow:0 8px 13px #0003;transition:transform 200ms ease-out,border-color 160ms ease-out;z-index:1}.in-duel .hand-card img{width:100%;height:150px;object-fit:contain;background:#fff}.in-duel .hand-card .card-title{display:none}.in-duel .hand-card .cost{font-size:10px;top:4px;right:4px}.in-duel .hand-card:hover:not(:disabled),.in-duel .hand-card.chosen{transform:translateY(-15px) rotate(0deg) rotateX(0deg);z-index:3;border-color:#007c9e;box-shadow:0 12px 20px #0003}.in-duel .hand-card:active:not(:disabled){transform:translateY(-15px) scale(.97);transition:none}.in-duel .actionbar{position:relative;bottom:auto;background:#fff;backdrop-filter:none;border:0;border-top:1px solid #ccc;border-radius:0;margin:0;padding:9px 16px;min-height:56px;pointer-events:auto;box-shadow:none;gap:12px}.in-duel .actionbar .prompt{font-size:12px}.in-duel .actionbar .prompt small{font-size:10px}.in-duel .actionbar .actions{flex-wrap:wrap;gap:6px}.in-duel .actionbar button{min-height:35px;font-size:12px}.in-duel .response-panel{pointer-events:auto;margin:0 186px 8px 122px;padding:10px 12px;background:#fff0f1;max-height:28dvh;overflow:auto;box-shadow:0 4px 14px #0002}.in-duel .response-panel h3{font-size:21px}.in-duel .response-panel p{font-size:12px}
-/* Card details are a read-only compact viewer; the X is the sole control. */
-#dialog:has(.compact-card){width:min(690px,calc(100vw - 32px));padding:24px;max-height:88dvh}.compact-card{display:grid;grid-template-columns:minmax(140px,240px) minmax(0,1fr);gap:24px;align-items:start}.compact-card>img{width:100%;height:auto;max-height:65dvh;object-fit:contain;border-radius:5px}.compact-card h2{font-size:28px;line-height:1.1;margin:7px 20px 10px 0}.compact-card .detail-type{font-size:12px;color:#565b60;margin-bottom:17px}.compact-card .card-description{white-space:pre-line;font-size:14px;line-height:1.6;margin:0}.card-play-actions{display:none}
-@media(min-height:900px) and (min-width:900px){.in-duel .battle-stage .mat{bottom:205px}.in-duel .hand{height:210px}.in-duel .hand-card{flex-basis:136px}.in-duel .hand-card img{height:180px}.in-duel .player-hud.you{bottom:228px}.in-duel .arena-tools{bottom:98px}}
-@media(max-width:900px) and (min-width:601px){.in-duel .battle-stage .mat{left:104px;right:158px;bottom:164px}.in-duel .playerbar.player-hud{width:134px;max-width:134px}.in-duel .arena-tools{width:134px}.in-duel .opponent-hand{right:18px;width:125px}.in-duel .hand{padding-left:106px;padding-right:164px;height:165px}.in-duel .hand-card{flex-basis:104px}.in-duel .hand-card img{height:139px}.in-duel .hand-header{padding-inline:106px 164px}.in-duel .response-panel{margin-inline:106px 164px}.in-duel .phase-display{width:80px;max-width:80px}.in-duel .phase-display .phase-list{font-size:12px}.in-duel .actionbar .prompt small{display:none}}
-@media(max-width:600px){.trial-lobby{padding:26px 12px 20px;justify-content:flex-start}.in-duel .topbar{left:7px;top:8px;width:78px}.in-duel .official-brand,.in-duel .official-brand img{width:78px;height:47px}.in-duel .battle-stage{bottom:78px}.in-duel .battle-stage .mat{inset:102px 6px 153px 57px;gap:5px}.in-duel .phase-display{left:5px;top:125px;width:45px;max-width:45px}.in-duel .phase-display p{font-size:7px;margin-bottom:12px}.in-duel .phase-display p b{font-size:22px}.in-duel .phase-display .phase-list{display:flex;gap:5px;font-size:9px}.in-duel .phase-display .phase-list span{padding:8px 3px;text-align:center}.in-duel .playerbar.player-hud{top:9px;bottom:auto;max-width:126px;width:126px;padding:6px;min-height:0}.in-duel .player-hud.you{left:92px;right:auto;border-bottom:2px solid #007c9e}.in-duel .player-hud.opponent{right:7px}.in-duel .player-hud .identity strong{font-size:10px}.in-duel .player-hud .identity small{font-size:8px;max-width:110px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.in-duel .hud-stats{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}.in-duel .player-hud .stat b{font-size:17px}.in-duel .stat span,.in-duel .hud-count span{font-size:7px}.in-duel .hud-count{font-size:11px;min-height:15px}.in-duel .opponent-hand{top:75px;left:55%;right:auto;transform:translateX(-50%);width:auto;flex-wrap:nowrap;gap:0}.in-duel .opponent-hand img{width:19px;height:27px;margin-left:-4px}.in-duel .zone-name{font-size:14px}.in-duel .zone-kind{font-size:8px}.in-duel .field .zone .zone-label{font-size:7px}.in-duel .field .pile-zone strong,.in-duel .field .gauge-label{font-size:8px}.in-duel .field .gauge-cards{inset:23px 1px 21px}.in-duel .arena-tools{bottom:127px;right:8px;left:60px;width:auto;justify-content:flex-end;gap:5px}.in-duel .arena-tools button{flex:0 0 auto;min-height:25px;font-size:9px;padding:3px 7px}.in-duel .arena-tools .exit-fight{flex:0 0 auto;order:1;min-height:28px;font-size:11px}.in-duel .online-status{bottom:157px;left:6px;font-size:8px}.in-duel .hand-header{padding:0 10px;height:17px}.in-duel .hand-header>span{display:none}.in-duel .hand{height:141px;padding:12px 12px 6px;justify-content:flex-start;overflow-x:auto}.in-duel .hand-card{flex-basis:88px;margin-inline:-4px}.in-duel .hand-card:first-child{margin-left:0}.in-duel .hand-card img{height:119px}.in-duel .hand-card:hover:not(:disabled),.in-duel .hand-card.chosen{transform:translateY(-7px) rotate(0deg)}.in-duel .actionbar{padding:7px 9px;min-height:78px;gap:6px;flex-direction:column;align-items:stretch}.in-duel .actionbar .prompt{font-size:11px}.in-duel .actionbar .prompt small{display:none}.in-duel .actionbar .actions{justify-content:flex-end;gap:5px}.in-duel .actionbar button{min-height:31px;font-size:11px}.in-duel .response-panel{margin:0 8px 7px;max-height:25dvh}.in-duel .response-panel .responses button{font-size:11px}.compact-card{grid-template-columns:minmax(100px,43%) minmax(0,1fr);gap:14px}.compact-card h2{font-size:23px}.compact-card .card-description{font-size:12px;line-height:1.5}.compact-card .detail-type{font-size:10px;margin-bottom:10px}#dialog:has(.compact-card){padding:18px 15px}.compact-card>img{margin-top:7px;max-height:55dvh}}
-@media(max-height:600px) and (min-width:601px){.in-duel .battle-stage .mat{bottom:133px;top:12px}.in-duel .hand{height:135px}.in-duel .hand-card{flex-basis:88px}.in-duel .hand-card img{height:116px}.in-duel .hand-header{display:none}.in-duel .phase-display{top:82px}.in-duel .phase-display .phase-list span{padding:7px}.in-duel .player-hud.you{bottom:168px}.in-duel .arena-tools{bottom:48px}.in-duel .actionbar .prompt small{display:none}}
-@media(prefers-reduced-motion:reduce){.in-duel .hand-card{transition:none;transform:translateY(var(--lift,0px)) rotate(var(--fan,0deg))}.in-duel .hand-card:hover:not(:disabled),.in-duel .hand-card.chosen{transform:none}}
-
-@media(max-width:600px){.in-duel .arena-tools{flex-direction:row}.in-duel .opponent-hand{left:8px;top:74px;right:auto;transform:none;width:77px;overflow:hidden;justify-content:flex-start}.in-duel .opponent-hand img{margin-left:-8px}.in-duel .opponent-hand img:first-child{margin-left:0}}
-
-/* White is a neutral backdrop under multiply: retain the exact supplied logo pixels. */
+/* Browser table layout. One set of dimensions owns both halves and their controls. */
+body.in-duel{
+ --table-gutter:clamp(124px,14vw,180px);--table-top:18px;--table-bottom:124px;
+ --rail-width:calc(var(--table-gutter) - 28px);--tool-clearance:22px;--hand-height:128px;--hand-card-width:102.6px;--hand-image-height:135px;
+ overflow:hidden;
+}
+.in-duel #app,.in-duel .game-layout.simulator-layout{height:100dvh;width:100%;margin:0;padding:0;max-width:none}
+.in-duel .simulator-layout .arena{height:100dvh;min-height:0;display:block;position:relative;overflow:hidden;background:var(--mat)}
+.in-duel .topbar{position:absolute;inset:12px auto auto 14px;z-index:9;width:96px;height:auto;padding:0;border:0;background:none;display:block}
+.in-duel .topbar .edition,.in-duel .topbar nav{display:none}
+.in-duel .official-brand,.in-duel .official-brand img{width:96px;height:56px;object-fit:contain;background:transparent}
 .in-duel .topbar{mix-blend-mode:multiply}
-
-/* The floating hand must not intercept controls in the surrounding arena. */
-.in-duel .hand{pointer-events:none}.in-duel .hand-card{pointer-events:auto}
-
-/* Shorter hand lane returns space to the mat; raised cards overlap it. */
-.in-duel .battle-stage .mat{bottom:124px}.in-duel .player-hud.you{bottom:146px}
-.in-duel .hand{height:127.4px;padding-top:0;overflow:visible}.in-duel .hand-card{flex-basis:102.6px}.in-duel .hand-card img{height:135px}
-.in-duel .hand-card:hover:not(:disabled),.in-duel .hand-card.chosen{transform:translateY(-16px) rotate(0deg) rotateX(0deg) scale(1.1111)}
+.in-duel .official-brand img{mix-blend-mode:normal}
+.in-duel .battle-stage{position:absolute;inset:0 0 56px;min-height:0;height:auto;background:var(--mat);overflow:visible}
+.in-duel .battle-stage::before{display:none}
+.in-duel .battle-stage .mat{inset:var(--table-top) var(--table-gutter) var(--table-bottom);gap:8px;align-items:stretch;min-width:0}
+.in-duel .battle-stage .field{flex:1 1 0;min-height:0;width:100%;height:auto;margin:0;transform-origin:50% 50%}
+.in-duel .table-seam{height:1px;flex:none;background:var(--line)}
+.in-duel .table-seam span{background:var(--mat);font-size:10px;padding-inline:12px}
+/* The front row and flag share x=50%; the opponent rotates around that same axis. */
+.in-duel .field .zone{top:17%;width:17%;height:46.5%}
+.in-duel .field .zone-left{left:20.7%}
+.in-duel .field .zone-center{left:41%;top:3.5%;width:18%;height:46.7%}
+.in-duel .field .zone-right{left:62.3%}
+.in-duel .zone-name{font-size:clamp(19px,2vw,30px)}
+.in-duel .zone-kind{font-size:11px}
+.in-duel .field .zone .field-card{height:92%;margin-bottom:8px;max-width:96%;filter:none;box-shadow:0 3px 7px #0002}
+.in-duel .field .zone.rested .field-card{height:68%}
+.in-duel .field .zone .zone-label{font-size:11px;bottom:-2px;padding:3px}
+.in-duel .field .fighter-area{left:41.5%;top:65%;width:17%;height:33%}
+.in-duel .field .flag-zone{inset:0;width:100%}
+.in-duel .flag-card{height:96%}
+.in-duel .field .buddy-zone{left:66.8%;top:73%;width:11.2%;height:25%;padding-bottom:10px}
+.in-duel .buddy-zone img{height:96%}
+.in-duel .field .fighter-area:has(.item-zone) .flag-zone{right:auto;width:50%}
+.in-duel .field .fighter-area .item-zone{left:50%;top:0;width:50%;height:100%;padding-bottom:0}
+.in-duel .field .fighter-area .item-zone .field-card{height:92%;max-width:96%}
+.in-duel .field .fighter-area:has(.extra-item){left:39%;width:22%}
+.in-duel .field .fighter-area:has(.extra-item) .flag-zone{width:30%}
+.in-duel .field .fighter-area:has(.extra-item) .item-zone{left:35%;width:30%}
+.in-duel .field .fighter-area .item-zone.extra-item{left:70%;width:30%}
+.in-duel .field .item-label,.in-duel .buddy-zone span,.in-duel .fighter-area-label{font-size:10px;background:#fff;color:var(--ink);padding:1px 3px;border-radius:3px}
+.in-duel .fighter-area-label{background:transparent;padding:0;bottom:-2px}
+.in-duel .field .pile-back,.in-duel .field .gauge-back{background-size:contain}
+.in-duel .field .gauge-cards{inset:28px 4px 24px}
+/* The outer rails use the same width; the status cards straddle the mat seam. */
+.in-duel .phase-display{left:14px;top:100px;width:var(--rail-width);max-width:none}
+.in-duel .phase-display p{font-size:11px;line-height:1.3;margin-bottom:12px;text-transform:none;letter-spacing:0}
+.in-duel .phase-display p b{display:block;font:700 30px/1.1 Barlow,sans-serif;margin-top:4px}
+.in-duel .phase-display h2{display:none}
+.in-duel .phase-display .phase-list{display:flex;flex-direction:column;gap:6px;font-size:13px}
+.in-duel .phase-display .phase-list span{padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:6px;color:var(--muted);white-space:nowrap}
+.in-duel .phase-display .phase-list .current{background:var(--red);color:#fff;border-color:var(--red);font-weight:700}
+.in-duel .status-rail{position:absolute;right:14px;top:calc((100% + var(--table-top) - var(--table-bottom)) / 2);transform:translateY(-50%);display:grid;grid-template-rows:repeat(2,1fr);gap:12px;width:var(--rail-width)}
+.in-duel .status-rail .playerbar.player-hud{position:static;inset:auto;width:100%;max-width:none;min-height:0;scale:1;transform:none;padding:10px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:none;gap:0}
+.in-duel .status-rail .player-hud.opponent{border-top:2px solid var(--red)}
+.in-duel .status-rail .player-hud.you{border-bottom:2px solid var(--teal)}
+.in-duel .fighter-portrait,.in-duel .opponent-hand{display:none}
+.in-duel .player-hud .identity{min-width:0;line-height:1.35}
+.in-duel .player-hud .identity strong{font-size:13px}
+.in-duel .player-hud .identity small{font-size:10px;margin-top:3px;white-space:normal}
+.in-duel .hud-stats{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px;line-height:1}
+.in-duel .player-hud .stat{gap:4px}
+.in-duel .player-hud .stat b{font-size:clamp(20px,1.9vw,25px);line-height:1}
+.in-duel .player-hud .stat span,.in-duel .hud-count span{font-size:9px}
+.in-duel .hud-count{font-size:15px;min-height:22px}
+.in-duel .hand-summary{grid-column:1/-1;display:flex;align-items:center;gap:7px;margin-top:4px;font-size:11px;line-height:1.3}
+.in-duel .hand-summary img{width:23px;height:32px;object-fit:contain;flex:none}
+.in-duel .arena-tools{right:14px;top:auto;bottom:var(--tool-clearance);width:var(--rail-width);display:flex;flex-direction:row;flex-wrap:wrap;gap:6px}
+.in-duel .arena-tools button{font-size:11px;min-height:32px;padding:5px 8px;flex:1}
+.in-duel .arena-tools .exit-fight{flex:0 0 100%;order:0;min-height:36px;font-size:12px;color:#bd1421;border-color:#bd1421;background:#fff}
+.in-duel .hand-count{flex:0 0 100%;font:600 11px 'Segoe UI',sans-serif;margin:0;text-align:right}
+.in-duel .recent-log{position:absolute;left:14px;top:350px;bottom:auto;width:var(--rail-width);max-height:calc(100% - 366px);padding:10px;background:#fff;border:1px solid var(--line);border-radius:8px;overflow-y:auto;scrollbar-width:thin}
+.in-duel .recent-log h2{font:600 12px 'Segoe UI',sans-serif;margin:0 0 9px}
+.in-duel .recent-log ol{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.in-duel .recent-log li{display:block;font-size:11px;line-height:1.5;overflow:visible;overflow-wrap:anywhere;white-space:normal;text-overflow:clip;-webkit-line-clamp:unset}
+.in-duel .recent-log li span{display:block;color:var(--muted);font-size:10px;margin-bottom:3px}
+.in-duel .online-status{left:14px;bottom:12px;transform:none;font-size:10px}
+/* Cards, responses and the playing surface use the same horizontal bounds. */
+.in-duel .hand-dock{position:absolute;inset:auto 0 0;height:auto;max-height:none;padding:0;border:0;background:transparent;overflow:visible;z-index:5;pointer-events:none}
+.in-duel .hand-header{display:none}
+.in-duel .hand{height:var(--hand-height);min-height:0;margin:0;padding:0 calc(var(--table-gutter) + 4px) 9px;gap:0;justify-content:safe center;align-items:flex-end;overflow:visible;perspective:850px;pointer-events:auto}
+.in-duel .hand-card{flex:0 0 var(--hand-card-width);margin:0 -8px;position:relative;border:2px solid transparent;border-radius:6px;background:#fff;overflow:hidden;transform:translateY(var(--lift,0px)) rotate(var(--fan,0deg)) rotateX(7deg);transform-origin:50% 100%;box-shadow:0 5px 12px #0002;z-index:1}
+.in-duel .hand-card img{width:100%;height:var(--hand-image-height);object-fit:contain;background:#fff}
+.in-duel .hand-card .card-title{display:none}
+.in-duel .hand-card .cost{font-size:10px;top:4px;right:4px}
+.in-duel .hand-card:hover:not(:disabled),.in-duel .hand-card.chosen{transform:translateY(-16px) rotate(0deg) rotateX(0deg) scale(1.1111);z-index:3;border-color:var(--teal)}
 .in-duel .hand-card:active:not(:disabled){transform:translateY(-16px) scale(1.0778);transition:none}
-.in-duel .arena-tools{bottom:48px}.in-duel .arena-tools .exit-fight{order:0}.in-duel .hand-count{flex:0 0 100%;font:600 12px 'Segoe UI',sans-serif;margin:0 0 3px;text-align:right}.in-duel .hand-count span{color:#565b60}
-.in-duel .recent-log{position:absolute;left:14px;top:390px;bottom:36px;width:88px;max-height:245px;padding:9px 8px;background:#fff;border:1px solid #d5d5d5;border-radius:5px;overflow:hidden}.in-duel .recent-log h2{font:600 11px 'Segoe UI',sans-serif;margin:0 0 9px}.in-duel .recent-log ol{list-style:none;padding:0;margin:0;display:grid;gap:9px}.in-duel .recent-log li{font-size:10px;line-height:1.4;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.in-duel .recent-log li span{display:block;color:#565b60;font-size:9px;margin-bottom:2px}
-.in-duel .hand:has(.hand-card:nth-child(n+9)){overflow-x:auto;overflow-y:hidden;height:177.4px;margin-top:-50px;padding-top:40px}
-@media(min-height:900px) and (min-width:900px){.in-duel .battle-stage .mat{bottom:142px}.in-duel .hand{height:147px}.in-duel .hand-card{flex-basis:122.4px}.in-duel .hand-card img{height:162px}.in-duel .player-hud.you{bottom:165px}.in-duel .arena-tools{bottom:58px}.in-duel .hand:has(.hand-card:nth-child(n+9)){height:197px}}
-@media(max-width:900px) and (min-width:601px){.in-duel .battle-stage .mat{bottom:115px}.in-duel .hand{height:115.5px}.in-duel .hand-card{flex-basis:93.6px}.in-duel .hand-card img{height:125.1px}.in-duel .recent-log{width:80px}.in-duel .hand:has(.hand-card:nth-child(n+9)){height:165.5px}}
-@media(max-width:600px){.in-duel .battle-stage .mat{bottom:107px}.in-duel .hand{height:98.7px;padding-top:0}.in-duel .hand-card{flex-basis:79.2px}.in-duel .hand-card img{height:107.1px}.in-duel .arena-tools{bottom:76px;left:60px;right:8px;flex-direction:row}.in-duel .arena-tools .exit-fight{order:0}.in-duel .hand-count{font-size:10px;margin-bottom:0}.in-duel .recent-log{left:5px;top:320px;bottom:118px;width:45px;padding:6px 4px}.in-duel .recent-log h2{font-size:8px;margin-bottom:6px}.in-duel .recent-log li{font-size:8px;-webkit-line-clamp:5}.in-duel .recent-log li span{font-size:7px}.in-duel .recent-log ol{gap:7px}.in-duel .hand:has(.hand-card:nth-child(n+5)){overflow-x:auto;overflow-y:hidden;height:148.7px;margin-top:-50px;padding-top:30px}}
-
-@media(max-width:600px){.in-duel .player-hud.you{bottom:auto}.in-duel .arena-tools{top:75px;bottom:auto;left:92px;right:8px;flex-wrap:nowrap;align-items:center;z-index:6}.in-duel .hand-count{flex:1;margin:0;text-align:left;font-size:9px}.in-duel .arena-tools .exit-fight{font-size:9px;min-height:25px}.in-duel .arena-tools button{padding-inline:5px}}
-
-/* Status panels straddle the actual playmat seam, with one public hand marker each. */
-.in-duel .status-rail{position:absolute;right:14px;top:calc(50% - 53px);transform:translateY(-50%);display:flex;flex-direction:column;gap:16px;width:150px}
-.in-duel .status-rail .playerbar.player-hud{position:static;inset:auto;width:100%;max-width:none;transform:none}
-.in-duel .hand-summary{grid-column:1 / -1;display:flex;align-items:center;gap:9px;margin-top:3px;font-size:11px;line-height:1.3}
-.in-duel .hand-summary img{width:27px;height:38px;object-fit:contain;flex:none}
-.in-duel .recent-log{overflow-y:auto;scrollbar-width:thin;height:auto;bottom:auto;max-height:calc(100% - 426px)}
-.in-duel .recent-log li{display:block;-webkit-line-clamp:unset;overflow:visible;white-space:normal;text-overflow:clip}
-@media(min-height:900px) and (min-width:900px){.in-duel .status-rail{top:calc(50% - 62px)}}
-@media(max-width:900px) and (min-width:601px){.in-duel .status-rail{width:134px;top:calc(50% - 48.5px)}}
-@media(max-width:600px){.in-duel .status-rail{left:92px;right:7px;top:9px;width:auto;transform:none;flex-direction:row;gap:8px}.in-duel .status-rail .playerbar.player-hud{width:calc((100% - 8px)/2);max-width:none;padding:5px}.in-duel .hud-stats{margin-top:4px;gap:3px 5px}.in-duel .hand-summary{font-size:8px;gap:4px;margin:0}.in-duel .hand-summary img{width:12px;height:17px}.in-duel .recent-log{max-height:calc(100% - 438px)}.in-duel .arena-tools{left:auto}.in-duel .status-rail .identity small{font-size:7px}}
-
-@media(max-width:600px){.in-duel .arena-tools{top:96px}.in-duel .battle-stage .mat{top:127px}}
-
-/* Battlefield inspection never takes focus, pauses play, or covers action targets. */
-.card-peek[hidden]{display:none}.card-peek{position:fixed;z-index:12;right:14px;top:18px;width:150px;max-height:calc(100dvh - 210px);overflow:auto;padding:12px;background:#fff;border:1px solid #bcbcbc;border-radius:6px;box-shadow:0 8px 24px #0002;scrollbar-width:thin}.card-peek>img{display:block;width:96px;height:134px;object-fit:contain;margin:8px auto 12px}.card-peek h2{font:700 20px/1.1 Barlow,'Segoe UI',sans-serif;margin:0 0 7px;overflow-wrap:anywhere}.card-peek .detail-type{font-size:10px;color:#565b60;margin:0 0 10px}.card-peek .card-description{font-size:12px;line-height:1.5;white-space:pre-line;margin:0}.peek-close{position:absolute;right:2px;top:2px;min-height:26px;width:26px;padding:0;font:20px/1 'Segoe UI',sans-serif;border:0;background:#fff;color:#161616}
-@media(max-width:900px) and (min-width:601px){.card-peek{width:134px}}
-@media(max-width:600px){.card-peek{top:8px;left:92px;right:7px;width:auto;max-height:86px;display:grid;grid-template-columns:46px minmax(0,1fr);gap:8px;padding:6px 23px 6px 6px}.card-peek>img{width:46px;height:65px;margin:0}.card-peek h2{font-size:16px;margin-bottom:3px}.card-peek .detail-type{font-size:9px;margin-bottom:4px}.card-peek .card-description{font-size:10px;line-height:1.4}}
-
-/* Dual-wield cards share the flag/item area. */
-.field .item-zone.extra-item{left:58%;width:10%}.field:has(.extra-item) .fighter-area>.item-zone:not(.extra-item){left:44%;width:10%}
+.in-duel .hand:has(.hand-card:nth-child(n+9)){overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;height:calc(var(--hand-height) + 50px);margin-top:-50px;padding-top:40px}
+.in-duel .actionbar{position:relative;bottom:auto;margin:0;padding:10px 16px;min-height:56px;pointer-events:auto;background:#fff;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;backdrop-filter:none}
+.in-duel .actionbar .prompt{font-size:12px}
+.in-duel .actionbar .prompt small{font-size:11px}
+.in-duel .actionbar button{min-height:36px;font-size:12px}
+.in-duel .response-panel{pointer-events:auto;margin:0 calc(var(--table-gutter) + 4px) 10px;overflow:auto;scrollbar-width:thin}
+.card-peek[hidden],.card-play-actions{display:none}
+.duel-lobby{width:100%;margin-inline:auto}
+.trial-lobby .matchup-stage{margin-inline:auto}
+.trial-lobby{justify-content:center}
+.trial-lobby .lobby-heading,.trial-lobby .lobby-actions,.trial-lobby .lobby-footer{width:100%}
+@media(min-height:900px) and (min-width:900px){body.in-duel{--table-bottom:142px;--hand-height:147px;--hand-card-width:122.4px;--hand-image-height:162px}}
+@media(max-height:650px) and (min-width:601px){body.in-duel{--table-top:12px;--table-bottom:114px;--hand-height:112px;--hand-card-width:93.6px;--hand-image-height:125px}.in-duel .phase-display{top:82px}.in-duel .phase-display p{margin-bottom:9px}.in-duel .phase-display .phase-list span{padding-block:6px}.in-duel .recent-log{top:300px;max-height:calc(100% - 316px)}}
+@media(max-width:900px) and (min-width:601px){body.in-duel{--table-bottom:115px;--hand-height:115px;--hand-card-width:93.6px;--hand-image-height:125px}.in-duel .player-hud .stat b{font-size:21px}.in-duel .phase-display .phase-list{font-size:12px}.in-duel .hand-summary{font-size:10px}.in-duel .hand-summary img{width:18px;height:26px}}
+@media(max-width:600px){
+ body.in-duel{--table-gutter:48px;--table-top:162px;--table-bottom:107px;--rail-width:34px;--hand-height:99px;--hand-card-width:79.2px;--hand-image-height:107px}
+ .in-duel .battle-stage{bottom:78px}
+ .in-duel .battle-stage .mat{gap:5px}
+ .in-duel .topbar{left:7px;top:8px;width:78px}
+ .in-duel .official-brand,.in-duel .official-brand img{width:78px;height:47px}
+ .in-duel .phase-display{left:6px;top:140px}
+ .in-duel .phase-display p{font-size:8px;margin-bottom:10px}
+ .in-duel .phase-display p b{font-size:22px}
+ .in-duel .phase-display .phase-list{gap:5px;font-size:9px}
+ .in-duel .phase-display .phase-list span{padding:8px 1px;text-align:center}
+ .in-duel .status-rail{left:92px;right:7px;top:9px;width:auto;transform:none;grid-template-columns:1fr 1fr;grid-template-rows:1fr;gap:6px}
+ .in-duel .status-rail .playerbar.player-hud{padding:6px;min-width:0}
+ .in-duel .player-hud .identity strong{font-size:11px}
+ .in-duel .player-hud .identity small{font-size:8px}
+ .in-duel .hud-stats{margin-top:6px;gap:4px}
+ .in-duel .player-hud .stat b{font-size:17px}
+ .in-duel .player-hud .stat span,.in-duel .hud-count span{font-size:7px}
+ .in-duel .hud-count{font-size:11px;min-height:16px}
+ .in-duel .hand-summary{font-size:8px;gap:4px;margin:0}
+ .in-duel .hand-summary img{width:12px;height:17px}
+ .in-duel .arena-tools{top:132px;left:92px;right:7px;bottom:auto;width:auto;flex-wrap:nowrap;gap:4px;align-items:center;z-index:6}
+ .in-duel .arena-tools button,.in-duel .arena-tools .exit-fight{flex:1;min-height:25px;font-size:9px;padding:4px}
+ .in-duel .hand-count{font-size:9px;flex:1;text-align:left}
+ .in-duel .zone-name{font-size:16px}.in-duel .zone-kind{font-size:8px}
+ .in-duel .field .gauge-cards{inset:24px 2px 20px}
+ .in-duel .field .gauge-label,.in-duel .field .pile-zone strong{font-size:9px}
+ .in-duel .field .buddy-zone span,.in-duel .field .item-label,.in-duel .fighter-area-label{font-size:8px}
+ .in-duel .recent-log{left:6px;top:340px;padding:5px 3px;max-height:calc(100% - 370px);border-radius:5px}
+ .in-duel .recent-log h2{font-size:8px}.in-duel .recent-log li{font-size:8px}.in-duel .recent-log li span{font-size:7px}
+ .in-duel .hand{padding-inline:48px}
+ .in-duel .hand:has(.hand-card:nth-child(n+5)){overflow-x:auto;overflow-y:hidden;height:149px;margin-top:-50px;padding-top:30px}
+ .in-duel .response-panel{margin-inline:12px}
+}
+@media(prefers-reduced-motion:reduce){.in-duel .hand-card:hover:not(:disabled),.in-duel .hand-card.chosen,.in-duel .hand-card:active:not(:disabled){transform:none}}

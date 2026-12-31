@@ -1,7 +1,7 @@
 /* Inspection is separate from play: never issue a game command from this module. */
 function cardStatBadges(card,stats=card,size=card?.size,compact=false){
  if(!card||!['Monster','Item','Impact Monster'].includes(card.type))return '';
- const values=[...(size!==undefined?[['Size',size]]:[]),['PWR',stats.power],['CRIT',stats.critical],...(stats.defense!==undefined?[['DEF',stats.defense]]:[])].filter(([,v])=>v!==undefined);
+ const values=[...(size!==undefined?[['Size',size]]:[]),['Power',stats.power],['Critical',stats.critical],...(stats.defense!==undefined&&card.type!=='Item'?[['Defense',stats.defense]]:[])].filter(([,v])=>v!==undefined);
  return `<span class="live-card-stats">${values.map(([label,value])=>`<span><small>${label}</small><b>${compact&&value>=1000?Number(value)/1000+'k':Number(value).toLocaleString('en-US')}</b></span>`).join('')}</span>`;
 }
 
@@ -61,4 +61,4 @@ document.addEventListener('keydown',event=>{
 
 // Touch users can inspect the selected card without a secondary mouse button.
 const cardInteractionSummary=selectionSummary;
-selectionSummary=function(){return cardInteractionSummary().replace('</div>',`<button class="inspect-selected" data-action="enlarge" title="Right-click any face-up card, or focus it and press I">Details <span aria-hidden="true">↗</span></button></div>`);};
+selectionSummary=function(){return cardInteractionSummary().replace('</div>',`<button class="inspect-selected" data-action="enlarge" title="Right-click any face-up card, or focus it and press I">Card details</button></div>`);};

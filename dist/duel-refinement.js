@@ -49,7 +49,6 @@ field=function(owner){
 const refinementResponse=trialResponse;
 trialResponse=function(){
  let html=refinementResponse();if(!html)return html;
- html=html.replace(/(<section class="response-panel[^"]*"[^>]*>)/,'$1<div class="response-kicker">Your response</div>');
  // Reaction cards remain inspectable while the redundant hand fan is tucked away.
  html=html.replace(/(<button[^>]*data-action="(?:counter|secret)"[^>]*data-uid="(\d+)"[^>]*>)/g,(all,tag,uid)=>{
   const card=game.p(0).hand.find(c=>c.uid===Number(uid))||game.p(0).sets.find(c=>c.uid===Number(uid));
