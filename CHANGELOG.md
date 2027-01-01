@@ -4,12 +4,16 @@ Meaningful updates to Buddyfight Duel Simulator: what changed for players, why I
 
 ## Unreleased
 
+No updates recorded here yet.
+
+## 2027-01-01 — Battlefield frontend and inspection-test reliability
+
 ### Clearer battlefield decisions
 
 - **Changed:** Centered the opposing playmat, enlarged field cards, placed gauge cards horizontally, separated fighter names from buddy artwork, and refined the command dock, Counter panels and card inspector. Placement and attack targets now stand out without obscuring combat values; compact layouts keep controls reachable.
 - **Why:** Player feedback identified a cramped battlefield, competing controls, overlapping artwork and text, and unclear targeting.
-- **Checked:** Local browser scenarios covered multi-target attacks, Counter choices, card inspection, placement and cancellation, results and saved-duel recovery. Portrait and landscape checks covered 1280 × 720, 390 × 844 and 844 × 390. The frontend regression run passed 553 tests; a fresh two-client online smoke test has not been performed for this presentation release.
-- **Evidence:** [Frontend audit commit 149b69b](https://github.com/AlbieTan/buddyfight-duel-simulator/commit/149b69b).
+- **Checked:** Local browser scenarios covered multi-target attacks, Counter choices, card inspection, placement and cancellation, results and saved-duel recovery. Portrait and landscape checks covered 1280 × 720, 390 × 844 and 844 × 390. The frontend regression run passed 553 tests. After publication, a production practice check confirmed select attacker → right-click inspection → close details → declare attack, with selection preserved. A fresh two-client online smoke test has not been performed for this presentation release.
+- **Evidence:** [Published commit f1de5f0](https://github.com/AlbieTan/buddyfight-duel-simulator/commit/f1de5f0) and [frontend audit commit 149b69b](https://github.com/AlbieTan/buddyfight-duel-simulator/commit/149b69b).
 
 ### Card-inspection regression investigation
 
