@@ -67,3 +67,14 @@ render=function(){
 document.addEventListener('keydown',event=>{
  if(event.repeat&&event.target?.closest?.('[data-action="next"]'))event.preventDefault();
 },true);
+
+// Occupied cards keep decision captions with their stats, rather than floating
+// captions over the opposite-facing Defense value. Empty placement zones retain theirs.
+const decisionCaptionField=field;
+field=function(owner){
+ return decisionCaptionField(owner).replace(/<button\b[^>]*>[\s\S]*?<\/button>/g,button=>{
+  const cue=button.match(/<span class="zone-cue">[\s\S]*?<\/span>/)?.[0];
+  if(!cue||!button.includes('class="field-stat-preview'))return button;
+  return button.replace(cue,'').replace(/(<span class="field-stat-preview[^"]*"[^>]*>)/,'$1'+cue);
+ });
+};

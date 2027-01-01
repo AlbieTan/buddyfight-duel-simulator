@@ -22,3 +22,20 @@ test('legal reactions have inspectable thumbnails and repeated phase keys are su
  assert.match(h.run('trialResponse()'),/Incoming attack/);assert.match(h.run('trialResponse()'),/response-card-thumb/);
  let prevented=false;h.listeners.keydown({key:'Enter',repeat:true,target:{closest:selector=>selector==='[data-action="next"]'?{}:null},preventDefault(){prevented=true;}});assert.ok(prevented);
 });
+
+test('target captions stay inside the stat badge without losing the Defense value',()=>{
+ const h=controller();h.run("legacyStart(0);game.pending=null;game.phase='attack';game.p(0).field[0]={id:'drum',uid:10001,souls:[],rest:false};game.p(1).field[1]={id:'jack',uid:10002,souls:[],rest:false};chosen=[0];");
+ const before=h.run('JSON.stringify(game)'),html=h.run('field(1)');
+ assert.match(html,/<span class="field-stat-preview[^>]*><span class="zone-cue">/);
+ assert.match(html,/<small>Defense<\/small><b>[\d,]+<\/b>/);
+ assert.equal(h.run('JSON.stringify(game)'),before);
+});
+
+test('render exposes finite decision states without changing cards or resources',()=>{
+ const h=controller();h.run('legacyStart(0);game.pending=null');
+ for(const [setup,decision]of [['selected=null;placing=false;chosen=[]','idle'],['selected=game.p(0).hand[0].uid','selection'],['placing=true','placement'],['placing=false;chosen=[0]','target']]){
+  h.run(setup);const before=h.run('JSON.stringify(game)');h.run('render()');
+  assert.match(h.el('#app').innerHTML,new RegExp('data-decision="'+decision+'"'));
+  assert.equal(h.run('JSON.stringify(game)'),before);
+ }
+});
