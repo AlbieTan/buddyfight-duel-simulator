@@ -304,3 +304,19 @@ body.in-duel{--table-top:28px;--table-bottom:132px;--mat:#000;--table-edge:#caca
  .in-duel .field .zone.rested:hover .field-card{transform:translateY(-5px) rotate(90deg)}
 }
 @media(prefers-reduced-motion:reduce){.in-duel .battle-stage .mat{transform:none}.in-duel .hand-card,.in-duel .hand-card:hover:not(:disabled),.in-duel .hand-card.chosen{transform:none;transition:none}.in-duel .field .zone .field-card,.in-duel .field .zone:hover .field-card{transform:none;transition:none}.in-duel .field .zone.rested .field-card,.in-duel .field .zone.rested:hover .field-card{transform:rotate(90deg)}}
+
+/* Recovery uses the existing command prompt and tool dock, keeping the table clear. */
+.in-duel .arena-tools .reconnect-button{grid-column:1/-1;background:#fff;color:#171717;border:2px solid #00738f;font-weight:700}
+.in-duel .online-status{max-width:calc(var(--rail-width,160px));white-space:normal;line-height:1.35}
+.online-lobby>.reconnect-button{display:block;margin:16px auto;min-height:44px}
+
+.in-duel .actionbar.connection-paused .selection-summary{display:none}
+.in-duel .actionbar.connection-paused .prompt{flex:1;min-width:0;max-width:none}
+.in-duel .actionbar.connection-paused .prompt small{white-space:normal;overflow-wrap:anywhere}
+
+.in-duel .hand-dock .actionbar.connection-paused .prompt{visibility:visible;display:block;flex:1 1 100%}
+.in-duel .hand-dock .actionbar.connection-paused .actions{display:none}
+.in-duel .hand-dock .actionbar.connection-paused{padding:10px 16px;min-height:66px}
+
+.in-duel .hand-dock .actionbar.connection-paused .prompt strong{font-size:18px;line-height:1.2}
+.in-duel .hand-dock .actionbar.connection-paused .prompt small{font-size:12px;line-height:1.4;color:#cacaca}

@@ -4,7 +4,13 @@ Meaningful updates to Buddyfight Duel Simulator: what changed for players, why I
 
 ## Unreleased
 
-No pending software updates recorded here.
+### Multiplayer connection feedback and safe recovery
+
+- **Changed:** Online duels distinguish Connected, Offline, Reconnecting, Sending and Confirming states. Interrupted actions pause gameplay controls while inspection stays available; the command prompt explains recovery and offers Retry connection. A saved guest seat has a direct Rejoin duel button on the home page. Successful polling, returning online and refocusing the browser refresh the authoritative match without rebuilding unchanged healthy positions.
+- **Why:** A failed poll could leave the interface stuck on Reconnecting after a successful refresh. A lost command response left its acceptance uncertain, and an in-flight response could leave Offline feedback stale after the browser returned online. Recovery instructions were also hidden by the existing response-panel layout on compact windows.
+- **Reliability:** Calls, attacks and impacts retain their original command ID and version until confirmed, including across a same-tab refresh. Recovery uses the existing server deduplication; stale unaccepted moves are not replayed against a new position. Duplicate clicks are blocked while confirmation is pending, requests have a bounded timeout, and late responses cannot revive a room after leaving. Server gameplay rules and private-card projections are unchanged.
+- **Checked:** `npm run build` and `npm test` passed (567/567, no skips). New tests cover lost replies, same-ID recovery, reload/rejoin, stale versions, concurrent retry clicks, offline/online races, timeouts, unchanged polling, selection preservation and server-side exactly-once call/attack/impact acceptance. Two isolated Chromium identities used the local frontend against the existing live Supabase server: interrupted call, attack and impact submissions recovered; opponent call/attack/impact responses survived offline/online transitions; the interrupted attack survived refresh/rejoin; a paid Dragonic Punisher response survived defender refresh/rejoin and resolved to matching victory/defeat. A rematch started normally. Recovery feedback and separate rail/tool bounds were checked at 1254×564, 1024×600 and 844×390; runtime-error lists were empty.
+- **Evidence and limits:** Local screenshots and a reproduction report are in `artifacts/recovery/` (not published). Browser submission failures were simulated before server acceptance; deterministic client/server tests separately cover an accepted move whose reply is lost. This does not establish separate-device/network coverage or every card interaction. Pending software update only; no production or Supabase deployment was made. `dist/multiplayer.js` is the intentional generated bundle change; generated card data and shared rules have no content changes.
 
 ## 2027-01-02 — Compact duel layout and multiplayer verification
 
