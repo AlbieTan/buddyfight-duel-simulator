@@ -69,7 +69,37 @@ render();save();resume();
 }`);}catch(e){throw Error(left+' vs '+right+' run '+repeat+': '+e.message,{cause:e});}}});
 test('online adapter sends moves to the server and never mutates a projected match locally',async()=>{const api=await import('../supabase/functions/_shared/match.mjs');let room=api.newRoom('alice',crypto.randomUUID(),'Alice','td01');room=api.joinRoom(room,'bob','Bob');for(const user of ['alice','bob'])room=api.applyCommand(room,user,{id:crypto.randomUUID(),version:room.version,method:'ready',args:[true]},()=>.4).room;while(room.state.pending?.startGate){const user=room.state.pending.owner===0?'alice':'bob';room=api.applyCommand(room,user,{id:crypto.randomUUID(),version:room.version,method:'decline',args:[]}).room;}const actor=room.state.active===0?'alice':'bob';const calls=[];const online={room:api.projectRoom(room,actor),busy:false,connected:true,error:'',onChange(){},disconnect(){this.room=null;},async command(method,args=[]){calls.push({method,args});room=api.applyCommand(room,actor,{id:crypto.randomUUID(),version:room.version,method,args}).room;while(room.state.pending?.startGate){const user=room.state.pending.owner===0?'alice':'bob';room=api.applyCommand(room,user,{id:crypto.randomUUID(),version:room.version,method:'decline',args:[]}).room;}this.room=api.projectRoom(room,actor);this.onChange(this.room);}};const h=controller(online);h.run('onlineScreen=true;onlineRoomChange(network.room)');assert.equal(h.run('game.active'),0);assert.match(h.el('#app').innerHTML,/Online match/);const before=h.run('game.p(0).deck.length');await h.run('onlineRun(()=>game.charge(game.p(0).hand[0].uid))');assert.equal(calls[0].method,'charge');assert.equal(h.run('game.phase'),'main');assert.equal(h.run('game.p(0).deck.length'),before-1);assert.equal(h.storage.has('buddyfight-dragon-duel-v1'),false);assert.ok(h.run('game.p(1).hand.every(c=>c.id===null)'));});
 
- test('card inspection does not interrupt attacker selection or the next gameplay action',()=>{const h=controller();h.run("legacyStart(0);game.charge(null);game.p(0).field[0]=game.p(0).hand.find(c=>C[c.id].type==='Monster');game.phase='attack';zone(0,0)");assert.equal(h.run('chosen.includes(0)'),true);assert.equal(h.el('#dialog').open,false);assert.notEqual(h.el('#card-peek').hidden,false);h.run('run(()=>game.attack(chosen,"fighter"))');assert.equal(h.run('game.pending.type'),'attack');assert.equal(h.el('#card-peek').hidden,true);assert.equal(h.el('#dialog').open,false);});
+test('card inspection does not interrupt attacker selection or the next gameplay action',()=>{
+ const h=controller();
+ // Seed 92 reproduced the old setup failure with an all-spell opening hand.
+ // Move a known physical card from the deck, rather than assuming a random hand has a monster.
+ h.run(`{let state=92;Math.random=()=>((state=(state*1664525+1013904223)>>>0)/4294967296);}
+  legacyStart(0);game.charge(null);
+  {const p=game.p(0),index=p.deck.findIndex(c=>c.id==='drum');
+   if(index<0)throw Error('Inspection fixture requires Drum Bunker Dragon in the deck');
+   p.field[0]=p.deck.splice(index,1)[0];}
+  game.phase='attack';`);
+ assert.equal(h.run('game.attackers().some(a=>a.slot===0)'),true);
+ h.run('zone(0,0)');
+ assert.equal(h.run('chosen.includes(0)'),true);
+ assert.equal(h.el('#dialog').open,false);
+ assert.notEqual(h.el('#card-peek').hidden,false);
+ const before=h.run('JSON.stringify(game.toJSON())');
+ h.run('enlarge(game.p(0).field[0].id)');
+ assert.equal(h.el('#dialog').open,true);
+ assert.equal(h.run('JSON.stringify(chosen)'),'[0]');
+ assert.equal(h.run('JSON.stringify(game.toJSON())'),before);
+ h.run('closeModal()');
+ assert.equal(h.el('#dialog').open,false);
+ assert.equal(h.run('JSON.stringify(chosen)'),'[0]');
+ assert.equal(h.run('JSON.stringify(game.toJSON())'),before);
+ h.run('run(()=>game.attack(chosen,"fighter"))');
+ assert.equal(h.run('game.pending.type'),'attack');
+ assert.equal(h.run('game.attacks'),1);
+ assert.equal(h.run('game.p(0).field[0].rest'),true);
+ assert.equal(h.el('#card-peek').hidden,true);
+ assert.equal(h.el('#dialog').open,false);
+});
 
 test('saved drafts duplicate faithfully and invalid selections never start an unrelated legacy deck',()=>{const h=controller();h.run("BuddyDeckStore.save({id:'custom-draft',name:'Work in progress',flag:DECKS.td05.flag,buddy:DECKS.td05.buddy,recipe:[]});selections=['custom-draft','td03'];welcome()");assert.equal(h.run('selections[0]'),'td01');assert.equal(h.run("builderClone('custom-draft').recipe.length"),0);assert.equal(h.run("builderClone('custom-draft').flag"),h.run('DECKS.td05.flag'));h.run("game=null;start(0,['missing-custom','td03'])");assert.equal(h.run('game'),null);assert.match(h.el('#toast').textContent,/no longer available/);});
 
