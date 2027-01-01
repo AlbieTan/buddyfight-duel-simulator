@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" preserveAspectRatio="none">
+ <path d="M12 0H988L1000 15V285L985 300H15L0 285V15Z" fill="#f3f3f3" stroke="#cacaca"/>
+ <path d="M150 0V300M850 0V300" fill="none" stroke="#cacaca"/>
+ <g fill="#cacaca">
+  <path d="M292 55L377 81V168L292 194L207 168V81Z"/>
+  <path d="M500 14L590 44V124L500 154L410 124V44Z"/>
+  <path d="M708 55L793 81V168L708 194L623 168V81Z"/>
+ </g>
+ <g fill="#fff" stroke="#cacaca">
+  <path d="M292 51L377 77V164L292 190L207 164V77Z"/>
+  <path d="M500 10L590 40V120L500 150L410 120V40Z"/>
+  <path d="M708 51L793 77V164L708 190L623 164V77Z"/>
+ </g>
+ <g fill="#fff" stroke="#cacaca">
+  <rect x="29" y="19" width="117" height="262" rx="5"/>
+  <rect x="890" y="24" width="84" height="116" rx="5"/>
+  <rect x="890" y="162" width="84" height="116" rx="5"/>
+  <path d="M420 196H580L610 220V292H390V220Z"/>
+  <rect x="668" y="219" width="112" height="73" rx="3"/>
+ </g>
+ <g fill="none" stroke="#cacaca"><path d="M34 277H141M895 136H969M895 274H969M395 288H605M673 288H775"/></g>
+</svg>
