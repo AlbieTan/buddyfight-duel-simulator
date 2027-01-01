@@ -173,6 +173,12 @@ body.in-duel{--table-top:28px;--table-bottom:132px;--mat:#000;--table-edge:#caca
 }
 @media(max-width:1050px) and (min-width:601px){.in-duel .player-hud .hud-body{padding:9px}.in-duel .player-hud .stat.life b{font-size:32px}.in-duel .player-hud .stat b{font-size:23px}.in-duel .hud-stats{gap:7px 3px}.in-duel .phase-display .phase-list .current{font-size:19px}.in-duel .fighter-portrait{right:8px;top:9px}.in-duel .recent-log{top:362px;max-height:calc(100% - 386px)}}
 @media(max-height:650px) and (min-width:601px){body.in-duel{--table-top:20px;--table-bottom:122px}.in-duel .battle-stage .mat{transform:perspective(1800px) rotateX(5deg)}.in-duel .phase-display{top:86px}.in-duel .phase-display p{margin-bottom:10px}.in-duel .phase-display p b{font-size:30px}.in-duel .phase-display .phase-list span{padding-block:6px}.in-duel .phase-display .phase-list .current{font-size:18px;padding-block:8px}.in-duel .recent-log{top:300px;max-height:calc(100% - 324px)}.in-duel .player-hud .hud-body{padding:8px}.in-duel .player-hud .stat.life b{font-size:29px}.in-duel .hud-stats{margin-top:7px;gap:5px}.in-duel .fighter-portrait{right:8px;top:8px}.in-duel .actionbar{padding-block:9px;min-height:56px}.in-duel .actionbar .prompt strong{font-size:18px}}
+/* Keep both fighter summaries above the dock on short desktop windows. */
+@media(max-height:650px) and (min-width:601px){
+ .in-duel .status-rail{top:8px;transform:none;gap:8px;grid-template-rows:repeat(2,max-content);max-height:calc(100% - var(--tool-clearance) - var(--arena-tools-height,120px) - 16px);overflow-y:auto;scrollbar-width:thin}
+ .in-duel .arena-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+ .in-duel .arena-tools>.audio-inline,.in-duel .arena-tools>button:last-child{grid-column:1/-1}
+}
 @media(max-height:500px) and (min-width:601px){
  .in-duel .actionbar{padding:8px 12px;gap:10px}
  .in-duel .actionbar .prompt{flex-basis:160px;min-width:140px}
