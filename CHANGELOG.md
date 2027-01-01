@@ -4,7 +4,12 @@ Meaningful updates to Buddyfight Duel Simulator: what changed for players, why I
 
 ## Unreleased
 
-No pending software updates recorded here.
+### Deck-builder usability
+
+- **Changed:** Added exact attribute, monster-size and printed gauge-cost filters, grouped under an expandable section with an active-filter count. Copy-limit and incompatible-world explanations appear beside catalogue cards; incomplete decks show the checks needed before fighting. Ready decks are explicitly labelled for computer and multiplayer use.
+- **Editing and saved decks:** Recipe quantities can be entered directly (zero removes a card), with atomic validation and undo/redo for quantities, names, flags and buddy selection. Save feedback distinguishes the current draft from the saved deck, including after resuming an edited draft. Saved decks can be searched by name/world and filtered by readiness; draft issues expand inline. Deletion has an inline confirmation and a clearly limited session undo that preserves the original recipe.
+- **Why:** Disabled add controls gave little explanation, edits had no reversal, and the saved-deck list lacked search/readiness filtering. Browser review also showed that displaying every filter at once pushed the catalogue down; advanced filters now collapse without discarding their values. A resumed draft was compared against itself instead of its saved counterpart; this is now checked against the actual saved recipe.
+- **Checked:** Focused tests cover combined filters (including size/cost zero and exact attributes), printing/name limits, off-world Omni Lord and My Buddy limits, rejected atomic quantity changes, undo/redo, flag/buddy restoration, saved-baseline state, draft exclusion from fights, searching/filtering and delete/restore with failed writes or identity conflicts. Local Chromium UI checks exercised saving, quantity changes, Undo/Redo, combined filters, draft readiness, deletion cancellation and restoration. Desktop and 390×844 mobile layouts were inspected; the mobile editor had no horizontal overflow. Original artwork, gameplay rules and multiplayer commands are unchanged. `npm run build` passed and `npm test` passed 577/577 with no skips. A keyboard regression also checks that quantity commits retain the native input instead of dropping focus. A repaired saved deck started a computer fight through the UI; existing multiplayer custom-recipe tests passed. The build produced no generated-rule or card-data content changes. Evidence: local report and screenshots in `artifacts/builder-usability/` (not published).
 
 ## 2027-01-02 — Multiplayer connection feedback and safe recovery
 

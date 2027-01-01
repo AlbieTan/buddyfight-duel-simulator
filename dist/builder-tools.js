@@ -30,9 +30,22 @@ function comparator(sort='name'){const name=(a,b)=>a.name.localeCompare(b.name)|
  return name(a,b);
 };}
 function printing(id,set='All'){return (set!=='All'?(printings.get(id)||[]).find(p=>p.number.startsWith(set+'/')):null)||C[id];}
-function catalogue({query='',type='All',set='All',world='',effect='All',sort='name',flag,compatibleOnly=true}={}){
+const attributes=c=>String(c.attribute||'').normalize('NFKC').split(/\s*\/\s*/).map(s=>s.trim()).filter(s=>s&&s!=='-');
+function addReason(id,deck){
+ const c=C[id];if(!c||c.type==='Flag')return 'Choose an available draw card.';
+ if(!rules.compatible(id,deck.flag))return 'Not playable with '+(C[deck.flag]?.name||'this flag')+'.';
+ const count=deck.recipe.reduce((n,r)=>n+(rules.nameKey(C[r.id]?.name)===rules.nameKey(c.name)?r.count:0),0);
+ if(c.rules?.omniLord&&c.world!==C[deck.flag]?.world&&count>=1)return 'Off-world Omni Lord: one copy per name.';
+ if(c.effect==='mybuddy'&&count>=1)return 'My Buddy! is limited to one draw-deck copy.';
+ if(count>=4)return 'Four-copy limit reached across all printings; the separate buddy is excluded.';
+ const buddyCount=deck.recipe.reduce((n,r)=>n+(rules.nameKey(C[r.id]?.name)===rules.nameKey(C[deck.buddy]?.name)?r.count:0),0),myBuddy=deck.recipe.some(r=>C[r.id]?.effect==='mybuddy'&&r.count>0);
+ if(c.effect==='mybuddy'&&buddyCount>=4)return 'My Buddy! needs fewer than four draw-deck copies of your buddy.';
+ if(myBuddy&&rules.nameKey(c.name)===rules.nameKey(C[deck.buddy]?.name)&&count>=3)return 'With My Buddy!, keep fewer than four draw-deck copies of your buddy.';
+ return '';
+}
+function catalogue({query='',type='All',set='All',world='',effect='All',attribute='',size='All',cost='All',sort='name',flag,compatibleOnly=true}={}){
  const words=query.trim().toLowerCase().split(/\s+/).filter(Boolean);
- return rules.catalogue.filter(c=>c.type!=='Flag'&&(!compatibleOnly||rules.compatible(c.id,flag))&&(!world||c.world===world||c.world==='Generic')&&(type==='All'||c.type===type)&&(set==='All'||(printings.get(c.id)||[]).some(p=>p.number.startsWith(set+'/')))&&effectMatches(c,effect)&&words.every(w=>[c.name,c.attribute,c.text,...(printings.get(c.id)||[]).map(p=>p.number)].join(' ').toLowerCase().includes(w))).sort(sort==='number'?(a,b)=>comparator(sort)(printing(a.id,set),printing(b.id,set)):comparator(sort));
+ return rules.catalogue.filter(c=>c.type!=='Flag'&&(!compatibleOnly||rules.compatible(c.id,flag))&&(!world||c.world===world||c.world==='Generic')&&(type==='All'||c.type===type)&&(set==='All'||(printings.get(c.id)||[]).some(p=>p.number.startsWith(set+'/')))&&effectMatches(c,effect)&&(!attribute||attributes(c).includes(attribute))&&(size==='All'||c.type==='Monster'&&(size==='3+'?c.size>=3:c.size===Number(size)))&&(cost==='All'||(cost==='3+'?(c.cost||0)>=3:(c.cost||0)===Number(cost)))&&words.every(w=>[c.name,c.attribute,c.text,...(printings.get(c.id)||[]).map(p=>p.number)].join(' ').toLowerCase().includes(w))).sort(sort==='number'?(a,b)=>comparator(sort)(printing(a.id,set),printing(b.id,set)):comparator(sort));
 }
 function statistics(recipe){
  const types={Monster:0,Spell:0,Item:0,Impact:0},sizes=[0,0,0,0],costs=[0,0,0,0];let total=0,gauge=0;
@@ -57,6 +70,6 @@ function serialize(deck){
  const file={format,version:1,deck:{name:deck.name?.trim()||'Untitled deck',flag:deck.flag,buddy:deck.buddy||'',recipe:deck.recipe.map(r=>({id:r.id,number:C[r.id]?.number,count:r.count}))}};
  const text=JSON.stringify(file,null,2);parse(text);return text;
 }
-const api={effects,comparator,printing,catalogue,statistics,parse,serialize,MAX_IMPORT_BYTES};
+const api={effects,attributes,addReason,comparator,printing,catalogue,statistics,parse,serialize,MAX_IMPORT_BYTES};
 if(typeof module!=='undefined')module.exports=api;else root.BuddyBuilderTools=api;
 })(typeof window!=='undefined'?window:globalThis);
