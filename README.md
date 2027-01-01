@@ -34,6 +34,8 @@ This is my personal project, which I developed with AI assistance across the gam
 
 I'm continuing to expand this project in my free time. Next, I want to add more cards, improve the gameplay and polish the overall experience. I'm also exploring whether integrating a game engine could make the visuals, animations and interactions more engaging. That is a possible future direction, rather than part of the current implementation.
 
+See the [release history](CHANGELOG.md) for meaningful updates, why I made them and how I checked them.
+
 ## What you can do
 
 - Duel against the computer or invite a friend to a private room.
