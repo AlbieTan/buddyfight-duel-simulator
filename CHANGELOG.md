@@ -4,14 +4,19 @@ Meaningful updates to Buddyfight Duel Simulator: what changed for players, why I
 
 ## Unreleased
 
+No pending software updates recorded here.
+
+## 2027-01-02 — Compact duel layout and multiplayer verification
+
 ### Ride, Omni Lord and impact verification; compact-window dock fix
 
-- **Changed:** On short desktop windows, the control dock uses a compact grid and the fighter-status rail reserves its measured height. Long names can scroll within the rail rather than placing deck/hand information behind the dock. This fix is local and has not been deployed.
+- **Changed:** On short desktop windows, the control dock uses a compact grid and the fighter-status rail reserves its measured height. Long names can scroll within the rail rather than placing deck/hand information behind the dock.
 - **Why:** Two production attempts to open the own-status deck button were blocked by the overlapping control dock at 1254×564. An online check with long names showed that compacting buttons alone still left an overlap, so the reservation uses the actual dock height, including Concede.
 - **Checked live:** A legal custom Hero World deck tested Card Burn Ride from hand (two gauge, opponent Counter, equip as item, 4,000-power / one-critical attack and rest); an off-world Variable Cord call (one chosen hand card into soul, two gauge, opponent Counter) and Penetrate destroying a center monster and dealing three damage; and Winning Formula rejected without costs at four opposing life, then legally cast in Final with its Superhero/no-opposing-monster conditions met. The paid impact survived opponent refresh/rejoin and resolved to matching lethal results. No gameplay or Supabase rule fix was needed for these paths.
 - **Checked locally:** The layout fix was exercised in computer and online duels. With long online fighter names and Concede present, deck-button clicks and non-overlapping rail/dock bounds passed at 1254×564, 1280×720, 1024×600 and 844×390. Browser runtime-error lists were empty. This does not establish every Ride card, Omni Lord, impact or Counter combination, or separate-device/network coverage.
 - **Build and regression:** `npm run build` passed; `npm test` passed 553/553 with no skipped tests. The build introduced no generated-file content differences. Existing parked prototype files were retained unchanged.
-- **Evidence:** Local report and screenshots in `artifacts/ride-omni-impact/` (not published).
+- **Published checks:** GitHub CI passed for the layout commit. Vercel marked its production deployment Ready. After publication, the public site served the compact grid and measured tool height; the own-status deck button opened at 1254×564 and 844×390, with no rail/dock overlap or browser runtime errors.
+- **Evidence:** [Layout commit b9bc038](https://github.com/AlbieTan/buddyfight-duel-simulator/commit/b9bc038515c7df2eefd5231efc1e38010768e350), [production deployment](https://vercel.com/albie5/buddyfight-duel-simulator/CvHzkLUNqzmBNWpJDLK2ck3v38Xk), and local report/screenshots in `artifacts/ride-omni-impact/` (not published).
 
 ### Hundred multiplayer verification (no gameplay change)
 
@@ -19,7 +24,7 @@ Meaningful updates to Buddyfight Duel Simulator: what changed for players, why I
 - **Why:** Extend the original-deck online checks to Hundred's starter presets and their additional mechanics.
 - **Checked:** All four presets started with their correct flags and buddies. Checks covered invalid and legal Greatest General call costs, individual soul-material selection, buddy gift, call-over replacement, Maintenance Kid's automatic-ability Counter window, Vier Transform, Launch! Buddy Police, Maxstorm combat, both combat Counter opportunities, Soulguard with refresh/rejoin and a chosen soul discard, mixed-world Hundred Demons calls and equipment, Cavalier Crossnize into Astrojet, and Ryubokushihai destroying that monster and its soul before Basin's interrupted call resumed. Both clients agreed on resource changes and results. These two desktop matchups do not establish exhaustive card, Ride, Omni Lord, impact, mobile or separate-network coverage.
 - **Local checks:** `npm run build` passed; `npm test` passed 553/553 with no skipped tests. The build introduced no generated-file content differences.
-- **Evidence:** Local report and screenshots in `artifacts/hundred-multiplayer/` (not published). Verification only; no software release is announced.
+- **Evidence:** Local report and screenshots in `artifacts/hundred-multiplayer/` (not published). Verification only; no gameplay changes were made for this check.
 
 ### Live two-player verification (no gameplay change)
 
@@ -27,7 +32,7 @@ Meaningful updates to Buddyfight Duel Simulator: what changed for players, why I
 - **Why:** Verify the redesigned battlefield against real online room, priority and recovery interactions before further feature work.
 - **Checked:** TD01 versus TD03 covered invite/join, concurrent Ready recovery, start-phase exchanges, charge/draw, call-response Dragon Breath, inspection preserving attacker selection, Green Dragon Shield, first-turn attack limits, refresh/rejoin (including a pending attack), temporary offline command failure and retry, concession, results, rematch resource reset and two distinct local-history records. The attacker-side Counter window was observed, but its boost was not cast. This desktop Chromium check does not establish mobile, separate-network or exhaustive card-effect coverage.
 - **Local checks:** `npm run build` passed; `npm test` passed 553/553 with no skipped tests. The build introduced no generated-file content differences.
-- **Evidence:** Local report and screenshots in `artifacts/multiplayer-live-2027-01-01/` (not published). Verification only; no new software release is announced by this entry.
+- **Evidence:** Local report and screenshots in `artifacts/multiplayer-live-2027-01-01/` (not published). Verification only; no gameplay changes were made for this check.
 
 ## 2027-01-01 — Battlefield frontend and inspection-test reliability
 
